@@ -1,0 +1,826 @@
+{
+  "script": "1_1_baseline.py",
+  "created_utc": "2026-11-07T01:13:21.814103+00:00",
+  "source_csv": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\PolymerBenchmark2026\\stage0_2_outputs\\0_2_master.csv",
+  "n_rows": 46300,
+  "n_graph_valid": 46300,
+  "n_equal_weight_proxy": 36969,
+  "split_counts": {
+    "val": 4630,
+    "train": 37040,
+    "test": 4630
+  },
+  "architecture_counts": {
+    "alternating": 27802,
+    "homopolymer": 1800,
+    "random": 9331,
+    "unspecified": 7367
+  },
+  "rdkit_version": "2026.09.1",
+  "configuration": {
+    "data": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\PolymerBenchmark2026\\stage0_2_outputs\\0_2_master.csv",
+    "out": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\PolymerBenchmark2026\\stage1_1_outputs",
+    "seed": 42,
+    "bits": 1024,
+    "radius": 2,
+    "jobs": 8,
+    "trees": 120,
+    "mlp_epochs": 140,
+    "quick": false,
+    "only": null,
+    "skip_mlp": false,
+    "skip_rf": false,
+    "no_cache": false
+  },
+  "tasks": {
+    "Cp": {
+      "status": "trained",
+      "sizes": {
+        "train": 31095,
+        "val": 3941,
+        "test": 3897
+      },
+      "train_y_mean": 2734.724792280733,
+      "train_y_std": 463.26131098817444
+    },
+    "Cv": {
+      "status": "trained",
+      "sizes": {
+        "train": 1413,
+        "val": 184,
+        "test": 191
+      },
+      "train_y_mean": 1.1161853669086352,
+      "train_y_std": 0.15819610987141128
+    },
+    "Rg": {
+      "status": "trained",
+      "sizes": {
+        "train": 31095,
+        "val": 3941,
+        "test": 3897
+      },
+      "train_y_mean": 17.905372962446034,
+      "train_y_std": 7.534257103113902
+    },
+    "density": {
+      "status": "trained",
+      "sizes": {
+        "train": 31095,
+        "val": 3941,
+        "test": 3897
+      },
+      "train_y_mean": 1.2222350680175142,
+      "train_y_std": 0.1322581495508234
+    },
+    "refractive_index": {
+      "status": "trained",
+      "sizes": {
+        "train": 29802,
+        "val": 3795,
+        "test": 3746
+      },
+      "train_y_mean": 1.5650285255816954,
+      "train_y_std": 0.11618910915386466
+    },
+    "Tg_K": {
+      "status": "trained",
+      "sizes": {
+        "train": 5945,
+        "val": 689,
+        "test": 733
+      },
+      "train_y_mean": 417.20861648444065,
+      "train_y_std": 112.71914760506178
+    }
+  },
+  "scores": [
+    {
+      "property": "Cp",
+      "model": "Dummy",
+      "split": "train",
+      "n": 31095,
+      "MAE": 350.92035104000723,
+      "RMSE": 463.26131098817444,
+      "R2": 0.0,
+      "fit_seconds": 0.06352720013819635
+    },
+    {
+      "property": "Cp",
+      "model": "Dummy",
+      "split": "val",
+      "n": 3941,
+      "MAE": 355.0257859985408,
+      "RMSE": 467.20112095903204,
+      "R2": -1.5116116507396526e-06,
+      "fit_seconds": 0.06352720013819635
+    },
+    {
+      "property": "Cp",
+      "model": "Dummy",
+      "split": "test",
+      "n": 3897,
+      "MAE": 355.49015678542287,
+      "RMSE": 473.30144327381527,
+      "R2": -0.0006590020432235555,
+      "fit_seconds": 0.06352720013819635
+    },
+    {
+      "property": "Cp",
+      "model": "Ridge",
+      "split": "train",
+      "n": 31095,
+      "MAE": 153.75712334244974,
+      "RMSE": 206.65065655266332,
+      "R2": 0.8010144613052453,
+      "fit_seconds": 2.1733864000998437
+    },
+    {
+      "property": "Cp",
+      "model": "Ridge",
+      "split": "val",
+      "n": 3941,
+      "MAE": 166.33218094547436,
+      "RMSE": 219.78818258242032,
+      "R2": 0.7786897238921442,
+      "fit_seconds": 2.1733864000998437
+    },
+    {
+      "property": "Cp",
+      "model": "Ridge",
+      "split": "test",
+      "n": 3897,
+      "MAE": 167.96845144103622,
+      "RMSE": 223.2917014482322,
+      "R2": 0.7772818476603593,
+      "fit_seconds": 2.1733864000998437
+    },
+    {
+      "property": "Cp",
+      "model": "RF",
+      "split": "train",
+      "n": 31095,
+      "MAE": 66.11638153459262,
+      "RMSE": 91.92604508227805,
+      "R2": 0.9606245900698288,
+      "fit_seconds": 61.22090690000914
+    },
+    {
+      "property": "Cp",
+      "model": "RF",
+      "split": "val",
+      "n": 3941,
+      "MAE": 129.55834954638962,
+      "RMSE": 172.21314027065296,
+      "R2": 0.8641294052608375,
+      "fit_seconds": 61.22090690000914
+    },
+    {
+      "property": "Cp",
+      "model": "RF",
+      "split": "test",
+      "n": 3897,
+      "MAE": 130.79797726746799,
+      "RMSE": 176.59000467224593,
+      "R2": 0.860702704291737,
+      "fit_seconds": 61.22090690000914
+    },
+    {
+      "property": "Cp",
+      "model": "MLP",
+      "split": "train",
+      "n": 31095,
+      "MAE": 29.39369672400149,
+      "RMSE": 50.41906957861216,
+      "R2": 0.9881549311236688,
+      "fit_seconds": 168.72201669984497
+    },
+    {
+      "property": "Cp",
+      "model": "MLP",
+      "split": "val",
+      "n": 3941,
+      "MAE": 99.08355350467393,
+      "RMSE": 129.55604248143237,
+      "R2": 0.9231032029387897,
+      "fit_seconds": 168.72201669984497
+    },
+    {
+      "property": "Cp",
+      "model": "MLP",
+      "split": "test",
+      "n": 3897,
+      "MAE": 102.51929877003327,
+      "RMSE": 135.99213687856454,
+      "R2": 0.9173889684581695,
+      "fit_seconds": 168.72201669984497
+    },
+    {
+      "property": "Cv",
+      "model": "Dummy",
+      "split": "train",
+      "n": 1413,
+      "MAE": 0.13013757109905003,
+      "RMSE": 0.15819610987141128,
+      "R2": 0.0,
+      "fit_seconds": 0.012497999938204885
+    },
+    {
+      "property": "Cv",
+      "model": "Dummy",
+      "split": "val",
+      "n": 184,
+      "MAE": 0.14273974153559946,
+      "RMSE": 0.17291060255819188,
+      "R2": -0.000685950511411626,
+      "fit_seconds": 0.012497999938204885
+    },
+    {
+      "property": "Cv",
+      "model": "Dummy",
+      "split": "test",
+      "n": 191,
+      "MAE": 0.13715585871549396,
+      "RMSE": 0.16466151005537066,
+      "R2": -0.001084522332429838,
+      "fit_seconds": 0.012497999938204885
+    },
+    {
+      "property": "Cv",
+      "model": "Ridge",
+      "split": "train",
+      "n": 1413,
+      "MAE": 0.018178025405077916,
+      "RMSE": 0.024294908787371203,
+      "R2": 0.976414833512688,
+      "fit_seconds": 0.04439470008946955
+    },
+    {
+      "property": "Cv",
+      "model": "Ridge",
+      "split": "val",
+      "n": 184,
+      "MAE": 0.07650444988295473,
+      "RMSE": 0.10222059696715342,
+      "R2": 0.6502712144760187,
+      "fit_seconds": 0.04439470008946955
+    },
+    {
+      "property": "Cv",
+      "model": "Ridge",
+      "split": "test",
+      "n": 191,
+      "MAE": 0.07171145766998727,
+      "RMSE": 0.10186098508776527,
+      "R2": 0.6169086879966937,
+      "fit_seconds": 0.04439470008946955
+    },
+    {
+      "property": "Cv",
+      "model": "RF",
+      "split": "train",
+      "n": 1413,
+      "MAE": 0.019049324515919015,
+      "RMSE": 0.029437336359796746,
+      "R2": 0.9653737531309591,
+      "fit_seconds": 0.8302166999783367
+    },
+    {
+      "property": "Cv",
+      "model": "RF",
+      "split": "val",
+      "n": 184,
+      "MAE": 0.03409556387372895,
+      "RMSE": 0.04715943405291188,
+      "R2": 0.9255625095407031,
+      "fit_seconds": 0.8302166999783367
+    },
+    {
+      "property": "Cv",
+      "model": "RF",
+      "split": "test",
+      "n": 191,
+      "MAE": 0.03360790737609226,
+      "RMSE": 0.052947589396109336,
+      "R2": 0.8964908019886153,
+      "fit_seconds": 0.8302166999783367
+    },
+    {
+      "property": "Cv",
+      "model": "MLP",
+      "split": "train",
+      "n": 1413,
+      "MAE": 0.016902658951695838,
+      "RMSE": 0.033867967714519394,
+      "R2": 0.9541661145837205,
+      "fit_seconds": 2.5473587000742555
+    },
+    {
+      "property": "Cv",
+      "model": "MLP",
+      "split": "val",
+      "n": 184,
+      "MAE": 0.07617001048733164,
+      "RMSE": 0.10498552273149067,
+      "R2": 0.6310959833565639,
+      "fit_seconds": 2.5473587000742555
+    },
+    {
+      "property": "Cv",
+      "model": "MLP",
+      "split": "test",
+      "n": 191,
+      "MAE": 0.07138424753059892,
+      "RMSE": 0.0963798461542969,
+      "R2": 0.6570277231351496,
+      "fit_seconds": 2.5473587000742555
+    },
+    {
+      "property": "Rg",
+      "model": "Dummy",
+      "split": "train",
+      "n": 31095,
+      "MAE": 5.185340122006213,
+      "RMSE": 7.534257103113902,
+      "R2": 0.0,
+      "fit_seconds": 0.0635051999706775
+    },
+    {
+      "property": "Rg",
+      "model": "Dummy",
+      "split": "val",
+      "n": 3941,
+      "MAE": 5.325011977750609,
+      "RMSE": 7.706746297035758,
+      "R2": -0.00017248170787054207,
+      "fit_seconds": 0.0635051999706775
+    },
+    {
+      "property": "Rg",
+      "model": "Dummy",
+      "split": "test",
+      "n": 3897,
+      "MAE": 5.15231315991569,
+      "RMSE": 7.3954654253826755,
+      "R2": -0.0002572939239475769,
+      "fit_seconds": 0.0635051999706775
+    },
+    {
+      "property": "Rg",
+      "model": "Ridge",
+      "split": "train",
+      "n": 31095,
+      "MAE": 2.8770153171770763,
+      "RMSE": 4.300685432892588,
+      "R2": 0.6741674379195697,
+      "fit_seconds": 2.288864300120622
+    },
+    {
+      "property": "Rg",
+      "model": "Ridge",
+      "split": "val",
+      "n": 3941,
+      "MAE": 3.0613525127078995,
+      "RMSE": 4.530921375799989,
+      "R2": 0.6542948665028536,
+      "fit_seconds": 2.288864300120622
+    },
+    {
+      "property": "Rg",
+      "model": "Ridge",
+      "split": "test",
+      "n": 3897,
+      "MAE": 2.973998274187373,
+      "RMSE": 4.3905296915469725,
+      "R2": 0.6474550144461177,
+      "fit_seconds": 2.288864300120622
+    },
+    {
+      "property": "Rg",
+      "model": "RF",
+      "split": "train",
+      "n": 31095,
+      "MAE": 1.4437405704150152,
+      "RMSE": 2.796283444811961,
+      "R2": 0.8622532025345493,
+      "fit_seconds": 67.4704986999277
+    },
+    {
+      "property": "Rg",
+      "model": "RF",
+      "split": "val",
+      "n": 3941,
+      "MAE": 2.1908652744629373,
+      "RMSE": 3.773354506114883,
+      "R2": 0.7602337810659421,
+      "fit_seconds": 67.4704986999277
+    },
+    {
+      "property": "Rg",
+      "model": "RF",
+      "split": "test",
+      "n": 3897,
+      "MAE": 2.090255245843108,
+      "RMSE": 3.5864644711481732,
+      "R2": 0.7647585916885244,
+      "fit_seconds": 67.4704986999277
+    },
+    {
+      "property": "Rg",
+      "model": "MLP",
+      "split": "train",
+      "n": 31095,
+      "MAE": 0.4893348635028521,
+      "RMSE": 0.8619419137063923,
+      "R2": 0.9869119445308192,
+      "fit_seconds": 163.1819647999946
+    },
+    {
+      "property": "Rg",
+      "model": "MLP",
+      "split": "val",
+      "n": 3941,
+      "MAE": 1.4320414158444756,
+      "RMSE": 2.070679115619463,
+      "R2": 0.9277964778729244,
+      "fit_seconds": 163.1819647999946
+    },
+    {
+      "property": "Rg",
+      "model": "MLP",
+      "split": "test",
+      "n": 3897,
+      "MAE": 1.443273471680262,
+      "RMSE": 2.0898810191620116,
+      "R2": 0.9201226169333194,
+      "fit_seconds": 163.1819647999946
+    },
+    {
+      "property": "density",
+      "model": "Dummy",
+      "split": "train",
+      "n": 31095,
+      "MAE": 0.09826431264627455,
+      "RMSE": 0.1322581495508234,
+      "R2": 0.0,
+      "fit_seconds": 0.06839230004698038
+    },
+    {
+      "property": "density",
+      "model": "Dummy",
+      "split": "val",
+      "n": 3941,
+      "MAE": 0.0981758655066993,
+      "RMSE": 0.13234462095876026,
+      "R2": -7.511807718230123e-05,
+      "fit_seconds": 0.06839230004698038
+    },
+    {
+      "property": "density",
+      "model": "Dummy",
+      "split": "test",
+      "n": 3897,
+      "MAE": 0.09964439086583594,
+      "RMSE": 0.13355996130323133,
+      "R2": -0.0003107427795712159,
+      "fit_seconds": 0.06839230004698038
+    },
+    {
+      "property": "density",
+      "model": "Ridge",
+      "split": "train",
+      "n": 31095,
+      "MAE": 0.04783816237101894,
+      "RMSE": 0.06552511342905831,
+      "R2": 0.7545456808395423,
+      "fit_seconds": 2.036787600023672
+    },
+    {
+      "property": "density",
+      "model": "Ridge",
+      "split": "val",
+      "n": 3941,
+      "MAE": 0.050591980686953524,
+      "RMSE": 0.06829051403902904,
+      "R2": 0.7337186213614695,
+      "fit_seconds": 2.036787600023672
+    },
+    {
+      "property": "density",
+      "model": "Ridge",
+      "split": "test",
+      "n": 3897,
+      "MAE": 0.05215737806393847,
+      "RMSE": 0.06986606451974367,
+      "R2": 0.7262747097143927,
+      "fit_seconds": 2.036787600023672
+    },
+    {
+      "property": "density",
+      "model": "RF",
+      "split": "train",
+      "n": 31095,
+      "MAE": 0.020611566547581714,
+      "RMSE": 0.029275474504472713,
+      "R2": 0.951003731976431,
+      "fit_seconds": 59.93377500004135
+    },
+    {
+      "property": "density",
+      "model": "RF",
+      "split": "val",
+      "n": 3941,
+      "MAE": 0.04025204056326655,
+      "RMSE": 0.054111106117581846,
+      "R2": 0.8328167141625248,
+      "fit_seconds": 59.93377500004135
+    },
+    {
+      "property": "density",
+      "model": "RF",
+      "split": "test",
+      "n": 3897,
+      "MAE": 0.041679157894188607,
+      "RMSE": 0.05633391873811991,
+      "R2": 0.8220400439787561,
+      "fit_seconds": 59.93377500004135
+    },
+    {
+      "property": "density",
+      "model": "MLP",
+      "split": "train",
+      "n": 31095,
+      "MAE": 0.008287314110230107,
+      "RMSE": 0.014379357108392603,
+      "R2": 0.988179548791274,
+      "fit_seconds": 152.8782377000898
+    },
+    {
+      "property": "density",
+      "model": "MLP",
+      "split": "val",
+      "n": 3941,
+      "MAE": 0.02823231456301317,
+      "RMSE": 0.037441737226137875,
+      "R2": 0.9199554043289042,
+      "fit_seconds": 152.8782377000898
+    },
+    {
+      "property": "density",
+      "model": "MLP",
+      "split": "test",
+      "n": 3897,
+      "MAE": 0.028059256295336794,
+      "RMSE": 0.03725756634007786,
+      "R2": 0.9221584758954829,
+      "fit_seconds": 152.8782377000898
+    },
+    {
+      "property": "refractive_index",
+      "model": "Dummy",
+      "split": "train",
+      "n": 29802,
+      "MAE": 0.08999707101172792,
+      "RMSE": 0.11618910915386466,
+      "R2": 0.0,
+      "fit_seconds": 0.06749360007233918
+    },
+    {
+      "property": "refractive_index",
+      "model": "Dummy",
+      "split": "val",
+      "n": 3795,
+      "MAE": 0.09046357097835965,
+      "RMSE": 0.11592376237742703,
+      "R2": -0.0002465648751053262,
+      "fit_seconds": 0.06749360007233918
+    },
+    {
+      "property": "refractive_index",
+      "model": "Dummy",
+      "split": "test",
+      "n": 3746,
+      "MAE": 0.08776122196477225,
+      "RMSE": 0.11285002527330062,
+      "R2": -8.921748597101598e-05,
+      "fit_seconds": 0.06749360007233918
+    },
+    {
+      "property": "refractive_index",
+      "model": "Ridge",
+      "split": "train",
+      "n": 29802,
+      "MAE": 0.06761926801883741,
+      "RMSE": 0.09325575757327235,
+      "R2": 0.3558003787148525,
+      "fit_seconds": 1.8700159001164138
+    },
+    {
+      "property": "refractive_index",
+      "model": "Ridge",
+      "split": "val",
+      "n": 3795,
+      "MAE": 0.07225991145669476,
+      "RMSE": 0.10076015871344526,
+      "R2": 0.244316711050949,
+      "fit_seconds": 1.8700159001164138
+    },
+    {
+      "property": "refractive_index",
+      "model": "Ridge",
+      "split": "test",
+      "n": 3746,
+      "MAE": 0.07024791240994915,
+      "RMSE": 0.09622421466280513,
+      "R2": 0.2728832083520333,
+      "fit_seconds": 1.8700159001164138
+    },
+    {
+      "property": "refractive_index",
+      "model": "RF",
+      "split": "train",
+      "n": 29802,
+      "MAE": 0.03631974226036229,
+      "RMSE": 0.04961982076971858,
+      "R2": 0.8176190226511938,
+      "fit_seconds": 67.27157520013861
+    },
+    {
+      "property": "refractive_index",
+      "model": "RF",
+      "split": "val",
+      "n": 3795,
+      "MAE": 0.06469695429445546,
+      "RMSE": 0.09325563701311539,
+      "R2": 0.3526899964984176,
+      "fit_seconds": 67.27157520013861
+    },
+    {
+      "property": "refractive_index",
+      "model": "RF",
+      "split": "test",
+      "n": 3746,
+      "MAE": 0.061218310661489354,
+      "RMSE": 0.08749367245328774,
+      "R2": 0.39884188292381906,
+      "fit_seconds": 67.27157520013861
+    },
+    {
+      "property": "refractive_index",
+      "model": "MLP",
+      "split": "train",
+      "n": 29802,
+      "MAE": 0.013974790859198819,
+      "RMSE": 0.031953435027782306,
+      "R2": 0.9243682306619443,
+      "fit_seconds": 162.91048639989458
+    },
+    {
+      "property": "refractive_index",
+      "model": "MLP",
+      "split": "val",
+      "n": 3795,
+      "MAE": 0.06149389533665769,
+      "RMSE": 0.09430246176008474,
+      "R2": 0.33807590119579756,
+      "fit_seconds": 162.91048639989458
+    },
+    {
+      "property": "refractive_index",
+      "model": "MLP",
+      "split": "test",
+      "n": 3746,
+      "MAE": 0.059173551274997516,
+      "RMSE": 0.08882292345487201,
+      "R2": 0.38043689180297224,
+      "fit_seconds": 162.91048639989458
+    },
+    {
+      "property": "Tg_K",
+      "model": "Dummy",
+      "split": "train",
+      "n": 5945,
+      "MAE": 95.20861665915693,
+      "RMSE": 112.71914760506178,
+      "R2": 0.0,
+      "fit_seconds": 0.02134430012665689
+    },
+    {
+      "property": "Tg_K",
+      "model": "Dummy",
+      "split": "val",
+      "n": 689,
+      "MAE": 91.73725425129481,
+      "RMSE": 110.3145650463172,
+      "R2": -5.235172938267141e-06,
+      "fit_seconds": 0.02134430012665689
+    },
+    {
+      "property": "Tg_K",
+      "model": "Dummy",
+      "split": "test",
+      "n": 733,
+      "MAE": 96.34034990482331,
+      "RMSE": 114.71173211597491,
+      "R2": -0.00011440392557471313,
+      "fit_seconds": 0.02134430012665689
+    },
+    {
+      "property": "Tg_K",
+      "model": "Ridge",
+      "split": "train",
+      "n": 5945,
+      "MAE": 28.239016210319267,
+      "RMSE": 37.68412845167571,
+      "R2": 0.8882309501259384,
+      "fit_seconds": 0.1791425000410527
+    },
+    {
+      "property": "Tg_K",
+      "model": "Ridge",
+      "split": "val",
+      "n": 689,
+      "MAE": 35.7801968937377,
+      "RMSE": 49.57446207112505,
+      "R2": 0.798045943718966,
+      "fit_seconds": 0.1791425000410527
+    },
+    {
+      "property": "Tg_K",
+      "model": "Ridge",
+      "split": "test",
+      "n": 733,
+      "MAE": 37.36780614816222,
+      "RMSE": 51.05556782480382,
+      "R2": 0.801883690957913,
+      "fit_seconds": 0.1791425000410527
+    },
+    {
+      "property": "Tg_K",
+      "model": "RF",
+      "split": "train",
+      "n": 5945,
+      "MAE": 15.83702994300675,
+      "RMSE": 23.026214803296472,
+      "R2": 0.958269872504675,
+      "fit_seconds": 5.28296500002034
+    },
+    {
+      "property": "Tg_K",
+      "model": "RF",
+      "split": "val",
+      "n": 689,
+      "MAE": 28.665911852541182,
+      "RMSE": 42.204380535090536,
+      "R2": 0.8536301526030878,
+      "fit_seconds": 5.28296500002034
+    },
+    {
+      "property": "Tg_K",
+      "model": "RF",
+      "split": "test",
+      "n": 733,
+      "MAE": 28.46188976110834,
+      "RMSE": 40.97907115117005,
+      "R2": 0.8723683958857416,
+      "fit_seconds": 5.28296500002034
+    },
+    {
+      "property": "Tg_K",
+      "model": "MLP",
+      "split": "train",
+      "n": 5945,
+      "MAE": 8.782399314028162,
+      "RMSE": 16.222847303876648,
+      "R2": 0.9792862481537962,
+      "fit_seconds": 18.938505199970677
+    },
+    {
+      "property": "Tg_K",
+      "model": "MLP",
+      "split": "val",
+      "n": 689,
+      "MAE": 30.643495303493516,
+      "RMSE": 45.4419154262072,
+      "R2": 0.83031251307357,
+      "fit_seconds": 18.938505199970677
+    },
+    {
+      "property": "Tg_K",
+      "model": "MLP",
+      "split": "test",
+      "n": 733,
+      "MAE": 30.95309040599804,
+      "RMSE": 44.862826577550855,
+      "R2": 0.8470296456757265,
+      "fit_seconds": 18.938505199970677
+    }
+  ],
+  "notes": [
+    "Different tasks have different units; compare within each target only.",
+    "Tg originates from a different label source than MD properties.",
+    "Structure split prevents exact identity leakage, not chemical-family leakage.",
+    "Missing monomer fractions are represented by equal weights; proxies are counted.",
+    "Architecture and source are correlated; interpret pooled scores cautiously."
+  ]
+}

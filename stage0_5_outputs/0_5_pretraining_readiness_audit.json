@@ -1,0 +1,1303 @@
+{
+  "stage": "0.5",
+  "created_utc": "2026-11-08T01:36:04.765751+00:00",
+  "purpose": "Pre-Stage1 GPU retraining readiness; read-only and no target leakage",
+  "files": {
+    "BCPs": {
+      "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\BCPs.xlsx",
+      "sha256": "5e6cf0d77a7d42a0d8a846850589bd5f7546c25790909c8b4f6947c700a10b38"
+    },
+    "SelfAssembly": {
+      "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\Enabling data-driven design of block copolymer self-assembly - Database.csv",
+      "sha256": "6b34775b4cfb7d0d051d056be2d16165fe149ec48657ef602bb1f1dc1a1b3c69"
+    },
+    "SpinDB": {
+      "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\Cogni-e-SpinDB 1.0.csv",
+      "sha256": "6df5198653b7dfad83dd002fc582cc84de137a7aea45366ae349cdcd209a7dc5"
+    }
+  },
+  "audits": {
+    "BCPs": {
+      "rows": 5386,
+      "columns": 151,
+      "all_columns": [
+        "ind",
+        "ORCID",
+        "DOI",
+        "phase1",
+        "phase2",
+        "phase_method",
+        "T",
+        "T_meas",
+        "T_anneal",
+        "T_alt",
+        "T_describe",
+        "notes",
+        "BigSMILES",
+        "Mn",
+        "Mn_method",
+        "Mw",
+        "Mw_method",
+        "D",
+        "D_method",
+        "N",
+        "N_method",
+        "name1",
+        "Mn1",
+        "Mn1_method",
+        "Mw1",
+        "Mw1_method",
+        "D1",
+        "D1_method",
+        "N1",
+        "N1_method",
+        "f1",
+        "f1_method",
+        "f_tot1",
+        "f_tot1_method",
+        "w1",
+        "w1_method",
+        "rho1",
+        "rho1_method",
+        "name2",
+        "Mn2",
+        "Mn2_method",
+        "Mw2",
+        "Mw2_method",
+        "D2",
+        "D2_method",
+        "N2",
+        "N2_method",
+        "f2",
+        "f2_method",
+        "f_tot2",
+        "f_tot2_method",
+        "w2",
+        "w2_method",
+        "rho2",
+        "rho2_method",
+        "Tstd",
+        "measstd",
+        "annealstd",
+        "Taltstd",
+        "Mnstd",
+        "Mwstd",
+        "Dstd",
+        "Nstd",
+        "Mn1std",
+        "Mw1std",
+        "D1std",
+        "N1std",
+        "f1std",
+        "ftot1std",
+        "w1std",
+        "rho1std",
+        "Mn2std",
+        "Mw2std",
+        "D2std",
+        "N2std",
+        "f2std",
+        "ftot2std",
+        "w2std",
+        "rho2std",
+        "Tse",
+        "measse",
+        "annealse",
+        "Taltse",
+        "Mnse",
+        "Mwse",
+        "Dse",
+        "Nse",
+        "Mn1se",
+        "Mw1se",
+        "D1se",
+        "N1se",
+        "f1se",
+        "ftot1se",
+        "w1se",
+        "rho1se",
+        "Mn2se",
+        "Mw2se",
+        "D2se",
+        "N2se",
+        "f2se",
+        "ftot2se",
+        "w2se",
+        "rho2se",
+        "Tunc",
+        "Tdesc",
+        "measunc",
+        "measdesc",
+        "annealunc",
+        "annealdesc",
+        "Taltunc",
+        "Taltdesc",
+        "Mnunc",
+        "Mndesc",
+        "Mwunc",
+        "Mwdesc",
+        "Dunc",
+        "Ddesc",
+        "Nunc",
+        "Ndesc",
+        "Mn1unc",
+        "Mn1desc",
+        "Mw1unc",
+        "Mw1desc",
+        "D1unc",
+        "D1desc",
+        "N1unc",
+        "N1desc",
+        "f1unc",
+        "f1desc",
+        "ftot1unc",
+        "ftot1desc",
+        "w1unc",
+        "w1desc",
+        "rho1unc",
+        "rho1desc",
+        "Mn2unc",
+        "Mn2desc",
+        "Mw2unc",
+        "Mw2desc",
+        "D2unc",
+        "D2desc",
+        "N2unc",
+        "N2desc",
+        "f2unc",
+        "f2desc",
+        "ftot2unc",
+        "ftot2desc",
+        "w2unc",
+        "w2desc",
+        "rho2unc",
+        "rho2desc"
+      ],
+      "required_column_coverage": {
+        "BigSMILES": 1.0,
+        "f1": 1.0,
+        "f2": 1.0,
+        "Mn": 1.0,
+        "T": 1.0,
+        "phase1": 1.0
+      },
+      "overall_exact_duplicate_rows": 0,
+      "unique_input_configurations": 5352,
+      "duplicate_input_rows": 34,
+      "same_input_different_target": {},
+      "structure_groups": 80,
+      "group_label": "BigSMILES",
+      "largest_group_rows": 694,
+      "largest_group_fraction": 0.12885258076494616,
+      "singletons": 22,
+      "groups_with_at_least_min_rows": 50,
+      "effective_group_count": 26.953973637248964,
+      "top_groups": [
+        {
+          "key": "CCC(C){[$][$]CCCC[$],[$]CC(CC)[$][$]}{[$][$]CCCC[$],[$]CC(CC)[$][]}",
+          "n": 694
+        },
+        {
+          "key": "{[][$]C\\C=C(C)/C[$],[$]C\\C=C(C)\\C[$],[$]CC(C(C)=C)[$],[$]CC(C)(C=C)[$][$]}{[$][$]CC(C1CCCCC1)[$][]}",
+          "n": 650
+        },
+        {
+          "key": "{[][<]CCO[>][<]}{[$][$]CCCC[$],[$]CC(CC)[$][]}",
+          "n": 474
+        },
+        {
+          "key": "CCC(C){[$][$]CCC(C)C[$],[$]CC(C(C)C)[$],[$]CC(C)(CC)[$][$]}{[>][<][SI](C)(C)O[>][<]}[SI](C)(C)(C)",
+          "n": 288
+        },
+        {
+          "key": "[H]{[>][>]CCO[<][<]}{[$][$]C\\C=C(C)/C[$],[$]C\\C=C(C)\\C[$],[$]CC(C(C)=C)[$],[$]CC(C)(C=C)[$][$]}C(C)CC",
+          "n": 266
+        },
+        {
+          "key": "CCC(C){[$][$]CC(C1CCCCC1)[$][$]}{[$][$]CCCC[$],[$]CC(CC)[$][$]}[H]",
+          "n": 239
+        },
+        {
+          "key": "CCC(C){[$][$]CC(C1CCCCC1)[$][$]}{[$][$]CC(C1NCCCC1)[$][$]}[H]",
+          "n": 232
+        },
+        {
+          "key": "CCC(C){[$][$]C\\C=C(C)/C[$],[$]C\\C=C(C)\\C[$],[$]CC(C(C)=C)[$],[$]CC(C)(C=C)[$][$]}{[>][<]CCO[>][<]}[H]",
+          "n": 211
+        },
+        {
+          "key": "{[][<]C(C)C(=O)O[>][<]}{[$][$]CCC(C)C[$],[$]CC(C(C)C)[$],[$]CC(C)(CC)[$][]}",
+          "n": 201
+        },
+        {
+          "key": "CCC(C){[$][$]C\\C=C(C)/C[$],[$]C\\C=C(C)\\C[$],[$]CC(C(C)=C)[$],[$]CC(C)(C=C)[$][$]}{[>][<][SI](C)(C)O[>][<]}[SI](C)(C)(C)",
+          "n": 183
+        }
+      ],
+      "structure_column_unique_values": {
+        "BigSMILES": 80
+      },
+      "target_statistics": {
+        "phase1": {
+          "available": true,
+          "numeric_fraction": 0.0,
+          "distinct_numeric": 0,
+          "outlier_3IQR": 0,
+          "quantiles": null,
+          "nonpositive": 0
+        }
+      },
+      "process_statistics": {
+        "f1": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 288,
+          "outlier_3IQR": 0,
+          "quantiles": [
+            0.06,
+            0.252,
+            0.46,
+            0.52,
+            0.65,
+            0.72,
+            0.92
+          ],
+          "nonpositive": 0
+        },
+        "f2": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 288,
+          "outlier_3IQR": 0,
+          "quantiles": [
+            0.07999999999999996,
+            0.28,
+            0.35,
+            0.48,
+            0.54,
+            0.748,
+            0.94
+          ],
+          "nonpositive": 0
+        },
+        "Mn": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 464,
+          "outlier_3IQR": 48,
+          "quantiles": [
+            1020.0,
+            3890.0,
+            8700.0,
+            14700.0,
+            36800.0,
+            55600.0,
+            1030000.0
+          ],
+          "nonpositive": 0
+        },
+        "T": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 2792,
+          "outlier_3IQR": 0,
+          "quantiles": [
+            -48.0,
+            25.0,
+            108.0,
+            152.66265861141602,
+            194.43896223105452,
+            257.6525794409195,
+            340.0
+          ],
+          "nonpositive": 95
+        }
+      },
+      "structure_lexical_audit": {
+        "counts": {
+          "two_object_lexically_balanced_not_grammar_verified": 5384,
+          "no_stochastic_object": 1,
+          "unbalanced_delimiters": 1
+        },
+        "max_raw_chars": 186,
+        "chars_exceed_256": 0,
+        "warning": "Not a true grammar parse or Stage1 token-length test; requires authoritative BigSMILES adapter"
+      },
+      "split_risk": {
+        "random_two_rows_share_group": 0.0574496071351118,
+        "approx_fraction_rows_with_same_group_on_other_side_80_20": 0.9903079364211077,
+        "group_disjoint_split_required": true,
+        "five_fold_group_split_possible": true,
+        "small_group_warning": 30,
+        "interpretation": "Heuristic probability, not an actual stratified/group-held-out fold"
+      }
+    },
+    "SelfAssembly": {
+      "rows": 1747,
+      "columns": 95,
+      "all_columns": [
+        "Unnamed: 0",
+        "Sample_name",
+        "Substrate",
+        "Substrate_Thickness_nm",
+        "Substrate_Neutralization",
+        "RCP_Solvent",
+        "RCP_A",
+        "RCP_B",
+        "RCP_C",
+        "Molecular_weight_RCP_A_g_over_mol",
+        "Molecular_weight_RCP_B_g_over_mol",
+        "Molecular_weight_RCP_C_g_over_mol",
+        "RCP_Grafting_Temperature_C",
+        "RCP_Grafting_Time_s",
+        "RCP_Thermal_Ramp_C_over_s",
+        "RCP_thickness_nm",
+        "Neat_or_Blend",
+        "Homopolymer_A",
+        "Homopolymer_B",
+        "Homopolymer_C",
+        "Molecular_weight_homopolymer_A_g_over_mol",
+        "Molecular_weight_homopolymer_B_g_over_mol",
+        "Molecular_weight_homopolymer_C_g_over_mol",
+        "Weight_fraction_homopolymer_A_percentage",
+        "Weight_fraction_homopolymer_B_percentage",
+        "Weight_fraction_homopolymer_C_percentage",
+        "Polymer_A",
+        "Polymer_B",
+        "Polymer_C",
+        "Molecular_weight_A_g_over_mol",
+        "Molecular_weight_B_g_over_mol",
+        "Molecular_weight_C_g_over_mol",
+        "BCP_Solvent",
+        "BCP_Thickness_nm",
+        "BCP_Process_Type",
+        "BCP_Annealing_Temperature_C",
+        "BCP_Annealing_Time_s",
+        "BCP_Thermal_Ramp_C_over_s",
+        "Morphology",
+        "Orientation",
+        "Infiltration",
+        "Metal",
+        "PDI_BCP",
+        "Image",
+        "SEM",
+        "brightness",
+        "contrast",
+        "InvResolution",
+        "l0",
+        "sl0",
+        "d",
+        "sd",
+        "Image_Name",
+        "nm_over_pixel",
+        "wfft_Period_nm",
+        "Width_final",
+        "Height_final",
+        "opa_Hermans",
+        "correlation_length_nm",
+        "correlation_length_linear_nm",
+        "LER_sigma_avg_nm",
+        "LWR_sigma_avg_nm",
+        "Pos_Terminals-Edge",
+        "Neg_Terminals-Edge",
+        "Pos_Terminals",
+        "Neg_Terminals",
+        "Pos_Dots-Edge",
+        "Neg_Dots-Edge",
+        "Pos_Dots",
+        "Neg_Dots",
+        "Pos_Junctions3",
+        "Neg_Junctions3",
+        "Pos_Junctions4",
+        "Neg_Junctions4",
+        "Pos_Junctionsx",
+        "Neg_Junctionsx",
+        "Pos_Defects",
+        "Neg_Defects",
+        "Total_Defects",
+        "Total_Area_nm",
+        "Defect_Density_nm",
+        "Defect_Density_um",
+        "Molecular_weight_Copolymer_g_over_mol",
+        "relative_uncertainty",
+        "LER_over_d",
+        "LWR_over_d",
+        "Terminals-Edge_Density_um",
+        "Terminals_Density_um",
+        "Dots-Edge_Density_um",
+        "Dots_Density_um",
+        "Junctions3_Density_um",
+        "Junctions4_Density_um",
+        "Junctionsx_Density_um",
+        "binarization_check",
+        "System"
+      ],
+      "required_column_coverage": {
+        "Polymer_A": 1.0,
+        "Polymer_B": 1.0,
+        "Molecular_weight_A_g_over_mol": 1.0,
+        "Molecular_weight_B_g_over_mol": 1.0,
+        "BCP_Solvent": 1.0,
+        "BCP_Thickness_nm": 1.0,
+        "BCP_Process_Type": 1.0,
+        "BCP_Annealing_Temperature_C": 1.0,
+        "BCP_Annealing_Time_s": 1.0,
+        "Neat_or_Blend": 1.0,
+        "RCP_Grafting_Temperature_C": 1.0,
+        "wfft_Period_nm": 1.0,
+        "correlation_length_nm": 0.8757870635374928,
+        "LER_sigma_avg_nm": 0.884373211219233,
+        "LWR_sigma_avg_nm": 0.8838008013737836,
+        "Defect_Density_um": 1.0,
+        "opa_Hermans": 0.8757870635374928
+      },
+      "overall_exact_duplicate_rows": 0,
+      "unique_input_configurations": 334,
+      "duplicate_input_rows": 1413,
+      "same_input_different_target": {
+        "wfft_Period_nm": {
+          "n_input_configs_with_nonzero_target_range": 303,
+          "largest_target_range": 80.0302
+        },
+        "correlation_length_nm": {
+          "n_input_configs_with_nonzero_target_range": 294,
+          "largest_target_range": 16289.877499999999
+        },
+        "LER_sigma_avg_nm": {
+          "n_input_configs_with_nonzero_target_range": 289,
+          "largest_target_range": 19.2482
+        },
+        "LWR_sigma_avg_nm": {
+          "n_input_configs_with_nonzero_target_range": 289,
+          "largest_target_range": 39.5299
+        },
+        "Defect_Density_um": {
+          "n_input_configs_with_nonzero_target_range": 306,
+          "largest_target_range": 926.3646
+        },
+        "opa_Hermans": {
+          "n_input_configs_with_nonzero_target_range": 292,
+          "largest_target_range": 1.4531
+        }
+      },
+      "structure_groups": 2,
+      "group_label": "Polymer_A+Polymer_B",
+      "largest_group_rows": 1629,
+      "largest_group_fraction": 0.9324556382369776,
+      "singletons": 0,
+      "groups_with_at_least_min_rows": 2,
+      "effective_group_count": 1.2804865837242287,
+      "top_groups": [
+        {
+          "key": "PS (POLYSTYRENE) || PMMA",
+          "n": 1629
+        },
+        {
+          "key": "PS (POLYSTYRENE) || P(DMS-R-VMS)",
+          "n": 118
+        }
+      ],
+      "structure_column_unique_values": {
+        "Polymer_A": 1,
+        "Polymer_B": 2
+      },
+      "target_statistics": {
+        "wfft_Period_nm": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 460,
+          "outlier_3IQR": 51,
+          "quantiles": [
+            14.7725,
+            21.1075,
+            26.9665,
+            36.0057,
+            40.96,
+            71.1111,
+            99.805
+          ],
+          "nonpositive": 0
+        },
+        "correlation_length_nm": {
+          "available": true,
+          "numeric_fraction": 0.8757870635374928,
+          "distinct_numeric": 1528,
+          "outlier_3IQR": 132,
+          "quantiles": [
+            18.8395,
+            55.998055,
+            108.43845,
+            163.3135,
+            300.469475,
+            1719.4324399999975,
+            16337.1673
+          ],
+          "nonpositive": 0
+        },
+        "LER_sigma_avg_nm": {
+          "available": true,
+          "numeric_fraction": 0.884373211219233,
+          "distinct_numeric": 1470,
+          "outlier_3IQR": 70,
+          "quantiles": [
+            0.5598,
+            0.9244199999999999,
+            1.2342,
+            1.6909,
+            2.1196,
+            4.393419999999998,
+            20.1768
+          ],
+          "nonpositive": 0
+        },
+        "LWR_sigma_avg_nm": {
+          "available": true,
+          "numeric_fraction": 0.8838008013737836,
+          "distinct_numeric": 1503,
+          "outlier_3IQR": 82,
+          "quantiles": [
+            0.8558,
+            1.1672900000000002,
+            1.6692,
+            2.31955,
+            2.9604,
+            6.908509999999998,
+            40.7053
+          ],
+          "nonpositive": 0
+        },
+        "Defect_Density_um": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 1715,
+          "outlier_3IQR": 65,
+          "quantiles": [
+            0.0,
+            0.7520000000000002,
+            24.86205,
+            60.1467,
+            108.79375,
+            312.5338,
+            927.7537
+          ],
+          "nonpositive": 1
+        },
+        "opa_Hermans": {
+          "available": true,
+          "numeric_fraction": 0.8757870635374928,
+          "distinct_numeric": 1305,
+          "outlier_3IQR": 25,
+          "quantiles": [
+            -0.4922,
+            -0.004629999999999998,
+            0.199825,
+            0.2977,
+            0.38317500000000004,
+            0.6284649999999998,
+            0.9899
+          ],
+          "nonpositive": 80
+        }
+      },
+      "process_statistics": {
+        "Molecular_weight_A_g_over_mol": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 6,
+          "outlier_3IQR": 171,
+          "quantiles": [
+            15800.0,
+            15800.0,
+            25000.0,
+            33000.0,
+            33000.0,
+            80000.0,
+            80000.0
+          ],
+          "nonpositive": 0
+        },
+        "Molecular_weight_B_g_over_mol": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 6,
+          "outlier_3IQR": 171,
+          "quantiles": [
+            6200.0,
+            6200.0,
+            26000.0,
+            33000.0,
+            33000.0,
+            80000.0,
+            80000.0
+          ],
+          "nonpositive": 0
+        },
+        "BCP_Solvent": {
+          "available": true,
+          "numeric_fraction": 0.0,
+          "distinct_numeric": 0,
+          "outlier_3IQR": 0,
+          "quantiles": null,
+          "nonpositive": 0
+        },
+        "BCP_Thickness_nm": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 295,
+          "outlier_3IQR": 52,
+          "quantiles": [
+            18.09,
+            21.195,
+            25.61,
+            34.09,
+            40.79,
+            55.02,
+            430.46
+          ],
+          "nonpositive": 0
+        },
+        "BCP_Process_Type": {
+          "available": true,
+          "numeric_fraction": 0.0,
+          "distinct_numeric": 0,
+          "outlier_3IQR": 0,
+          "quantiles": null,
+          "nonpositive": 0
+        },
+        "BCP_Annealing_Temperature_C": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 13,
+          "outlier_3IQR": 73,
+          "quantiles": [
+            190.0,
+            190.0,
+            230.0,
+            250.0,
+            250.0,
+            310.0,
+            350.0
+          ],
+          "nonpositive": 0
+        },
+        "BCP_Annealing_Time_s": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 20,
+          "outlier_3IQR": 0,
+          "quantiles": [
+            1.0,
+            1.0,
+            60.0,
+            300.0,
+            600.0,
+            1200.0,
+            1500.0
+          ],
+          "nonpositive": 0
+        },
+        "Neat_or_Blend": {
+          "available": true,
+          "numeric_fraction": 0.0,
+          "distinct_numeric": 0,
+          "outlier_3IQR": 0,
+          "quantiles": null,
+          "nonpositive": 0
+        },
+        "RCP_Grafting_Temperature_C": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 11,
+          "outlier_3IQR": 25,
+          "quantiles": [
+            0.0,
+            250.0,
+            270.0,
+            290.0,
+            290.0,
+            310.0,
+            350.0
+          ],
+          "nonpositive": 21
+        }
+      },
+      "name_mapping_inventory": [
+        {
+          "dataset": "SelfAssembly",
+          "column": "Polymer_A",
+          "name": "PS (POLYSTYRENE)",
+          "rows": 1747,
+          "candidate": "*CC(*)c1ccccc1",
+          "status": "candidate_needs_manual_review",
+          "issue": "nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SelfAssembly",
+          "column": "Polymer_B",
+          "name": "PMMA",
+          "rows": 1629,
+          "candidate": "*CC(*)(C)C(=O)OC",
+          "status": "candidate_needs_manual_review",
+          "issue": "nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SelfAssembly",
+          "column": "Polymer_B",
+          "name": "P(DMS-R-VMS)",
+          "rows": 118,
+          "candidate": null,
+          "status": "unmapped",
+          "issue": "random_copolymer_composition_and_connectivity_missing",
+          "approved_for_training": false
+        }
+      ],
+      "provisional_name_to_psmiles_row_slot_rate": 0.9662278191184889,
+      "warning": "Candidate mapping not chemically reviewed; do not treat provisional mapping as ground truth",
+      "split_risk": {
+        "random_two_rows_share_group": 0.8739636136174532,
+        "approx_fraction_rows_with_same_group_on_other_side_80_20": 0.9999999999996901,
+        "group_disjoint_split_required": true,
+        "five_fold_group_split_possible": false,
+        "small_group_warning": 0,
+        "interpretation": "Heuristic probability, not an actual stratified/group-held-out fold"
+      }
+    },
+    "SpinDB": {
+      "rows": 809,
+      "columns": 20,
+      "all_columns": [
+        "doi",
+        "polymer(s)",
+        "is_solvent_blend",
+        "solvent(s)",
+        "solvent_components",
+        "solution_concentration",
+        "solution_concentration_unit",
+        "needle_type",
+        "needle_diameter_g",
+        "collector_type",
+        "rotation_speed_rpm",
+        "voltage_kv",
+        "flow_rate_ml/h",
+        "tip_collector_distance_cm",
+        "temperature_c",
+        "humidity_%",
+        "was_formation_stable",
+        "fiber_diameter_nm",
+        "fiber_diameter_variation_nm",
+        "tail_observation"
+      ],
+      "required_column_coverage": {
+        "polymer(s)": 1.0,
+        "solution_concentration": 1.0,
+        "solution_concentration_unit": 1.0,
+        "solvent(s)": 1.0,
+        "rotation_speed_rpm": 0.31396786155747836,
+        "voltage_kv": 1.0,
+        "flow_rate_ml/h": 1.0,
+        "tip_collector_distance_cm": 1.0,
+        "temperature_c": 0.7354758961681088,
+        "humidity_%": 0.9888751545117429,
+        "needle_type": 1.0,
+        "collector_type": 1.0,
+        "fiber_diameter_nm": 0.9604449938195303,
+        "fiber_diameter_variation_nm": 0.4264524103831891,
+        "was_formation_stable": 1.0
+      },
+      "overall_exact_duplicate_rows": 161,
+      "unique_input_configurations": 537,
+      "duplicate_input_rows": 272,
+      "same_input_different_target": {
+        "fiber_diameter_nm": {
+          "n_input_configs_with_nonzero_target_range": 53,
+          "largest_target_range": 9959.0
+        },
+        "fiber_diameter_variation_nm": {
+          "n_input_configs_with_nonzero_target_range": 20,
+          "largest_target_range": 311.0
+        },
+        "was_formation_stable": {
+          "n_input_configs_with_nonzero_target_range": 0,
+          "largest_target_range": 0.0
+        }
+      },
+      "structure_groups": 12,
+      "group_label": "polymer(s)",
+      "largest_group_rows": 351,
+      "largest_group_fraction": 0.4338689740420272,
+      "singletons": 0,
+      "groups_with_at_least_min_rows": 12,
+      "effective_group_count": 6.185004486020912,
+      "top_groups": [
+        {
+          "key": "PVDF",
+          "n": 351
+        },
+        {
+          "key": "PVA",
+          "n": 141
+        },
+        {
+          "key": "PVP",
+          "n": 95
+        },
+        {
+          "key": "PAN",
+          "n": 62
+        },
+        {
+          "key": "PS",
+          "n": 45
+        },
+        {
+          "key": "PCL",
+          "n": 26
+        },
+        {
+          "key": "PMMA",
+          "n": 20
+        },
+        {
+          "key": "Y_PGA",
+          "n": 18
+        },
+        {
+          "key": "PDLLA",
+          "n": 16
+        },
+        {
+          "key": "CA",
+          "n": 15
+        }
+      ],
+      "structure_column_unique_values": {
+        "polymer(s)": 12
+      },
+      "target_statistics": {
+        "fiber_diameter_nm": {
+          "available": true,
+          "numeric_fraction": 0.9604449938195303,
+          "distinct_numeric": 499,
+          "outlier_3IQR": 26,
+          "quantiles": [
+            55.0,
+            100.0,
+            228.56,
+            335.6,
+            625.0,
+            1394.999999999999,
+            13080.0
+          ],
+          "nonpositive": 0
+        },
+        "fiber_diameter_variation_nm": {
+          "available": true,
+          "numeric_fraction": 0.4264524103831891,
+          "distinct_numeric": 251,
+          "outlier_3IQR": 23,
+          "quantiles": [
+            4.0,
+            20.0,
+            30.0,
+            48.0,
+            116.0,
+            413.8,
+            812.0
+          ],
+          "nonpositive": 0
+        },
+        "was_formation_stable": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 2,
+          "outlier_3IQR": 0,
+          "quantiles": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "nonpositive": 32
+        }
+      },
+      "process_statistics": {
+        "solution_concentration": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 47,
+          "outlier_3IQR": 0,
+          "quantiles": [
+            5.0,
+            7.0,
+            10.0,
+            15.0,
+            20.0,
+            27.5,
+            30.3
+          ],
+          "nonpositive": 0
+        },
+        "solution_concentration_unit": {
+          "available": true,
+          "numeric_fraction": 0.0,
+          "distinct_numeric": 0,
+          "outlier_3IQR": 0,
+          "quantiles": null,
+          "nonpositive": 0
+        },
+        "solvent(s)": {
+          "available": true,
+          "numeric_fraction": 0.0,
+          "distinct_numeric": 0,
+          "outlier_3IQR": 0,
+          "quantiles": null,
+          "nonpositive": 0
+        },
+        "rotation_speed_rpm": {
+          "available": true,
+          "numeric_fraction": 0.31396786155747836,
+          "distinct_numeric": 17,
+          "outlier_3IQR": 0,
+          "quantiles": [
+            20.0,
+            20.0,
+            100.0,
+            180.0,
+            1000.0,
+            2174.9999999999973,
+            3000.0
+          ],
+          "nonpositive": 0
+        },
+        "voltage_kv": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 31,
+          "outlier_3IQR": 14,
+          "quantiles": [
+            5.0,
+            6.0,
+            14.0,
+            16.0,
+            20.0,
+            30.0,
+            50.0
+          ],
+          "nonpositive": 0
+        },
+        "flow_rate_ml/h": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 39,
+          "outlier_3IQR": 85,
+          "quantiles": [
+            0.1,
+            0.2,
+            0.3,
+            0.7,
+            1.08,
+            5.645999999999963,
+            22.0
+          ],
+          "nonpositive": 0
+        },
+        "tip_collector_distance_cm": {
+          "available": true,
+          "numeric_fraction": 1.0,
+          "distinct_numeric": 27,
+          "outlier_3IQR": 16,
+          "quantiles": [
+            2.0,
+            10.0,
+            12.0,
+            15.0,
+            18.0,
+            27.7,
+            50.0
+          ],
+          "nonpositive": 0
+        },
+        "temperature_c": {
+          "available": true,
+          "numeric_fraction": 0.7354758961681088,
+          "distinct_numeric": 11,
+          "outlier_3IQR": 8,
+          "quantiles": [
+            18.0,
+            20.0,
+            20.0,
+            22.0,
+            23.0,
+            27.0,
+            50.0
+          ],
+          "nonpositive": 0
+        },
+        "humidity_%": {
+          "available": true,
+          "numeric_fraction": 0.9048207663782447,
+          "distinct_numeric": 17,
+          "outlier_3IQR": 118,
+          "quantiles": [
+            13.0,
+            30.0,
+            43.0,
+            45.0,
+            45.0,
+            50.0,
+            60.0
+          ],
+          "nonpositive": 0
+        },
+        "needle_type": {
+          "available": true,
+          "numeric_fraction": 0.0,
+          "distinct_numeric": 0,
+          "outlier_3IQR": 0,
+          "quantiles": null,
+          "nonpositive": 0
+        },
+        "collector_type": {
+          "available": true,
+          "numeric_fraction": 0.0,
+          "distinct_numeric": 0,
+          "outlier_3IQR": 0,
+          "quantiles": null,
+          "nonpositive": 0
+        }
+      },
+      "name_mapping_inventory": [
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "PVDF",
+          "rows": 351,
+          "candidate": "*CC(F)(F)*",
+          "status": "candidate_needs_manual_review",
+          "issue": "nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "PVA",
+          "rows": 141,
+          "candidate": "*CC(*)O",
+          "status": "candidate_needs_manual_review",
+          "issue": "nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "PVP",
+          "rows": 95,
+          "candidate": "*CC(*)N1CCCC1=O",
+          "status": "candidate_needs_manual_review",
+          "issue": "nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "PAN",
+          "rows": 62,
+          "candidate": "*CC(*)C#N",
+          "status": "candidate_needs_manual_review",
+          "issue": "nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "PS",
+          "rows": 45,
+          "candidate": "*CC(*)c1ccccc1",
+          "status": "candidate_needs_manual_review",
+          "issue": "nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "PCL",
+          "rows": 26,
+          "candidate": null,
+          "status": "unmapped",
+          "issue": "manual_chemistry_mapping_required",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "PMMA",
+          "rows": 20,
+          "candidate": "*CC(*)(C)C(=O)OC",
+          "status": "candidate_needs_manual_review",
+          "issue": "nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "Y_PGA",
+          "rows": 18,
+          "candidate": null,
+          "status": "unmapped",
+          "issue": "manual_chemistry_mapping_required",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "PDLLA",
+          "rows": 16,
+          "candidate": null,
+          "status": "unmapped",
+          "issue": "manual_chemistry_mapping_required",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "CA",
+          "rows": 15,
+          "candidate": null,
+          "status": "unmapped",
+          "issue": "manual_chemistry_mapping_required",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "PET",
+          "rows": 12,
+          "candidate": null,
+          "status": "unmapped",
+          "issue": "manual_chemistry_mapping_required",
+          "approved_for_training": false
+        },
+        {
+          "dataset": "SpinDB",
+          "column": "polymer(s)",
+          "name": "PLA",
+          "rows": 8,
+          "candidate": null,
+          "status": "unmapped",
+          "issue": "manual_chemistry_mapping_required",
+          "approved_for_training": false
+        }
+      ],
+      "provisional_name_to_psmiles_row_slot_rate": 0.8825710754017305,
+      "warning": "Candidate mapping not chemically reviewed; do not treat provisional mapping as ground truth",
+      "split_risk": {
+        "random_two_rows_share_group": 0.2436328923374414,
+        "approx_fraction_rows_with_same_group_on_other_side_80_20": 0.9941588672864874,
+        "group_disjoint_split_required": true,
+        "five_fold_group_split_possible": true,
+        "small_group_warning": 0,
+        "interpretation": "Heuristic probability, not an actual stratified/group-held-out fold"
+      }
+    }
+  },
+  "readiness": {
+    "BCPs": {
+      "status": "PROVISIONAL_REVIEW_REQUIRED",
+      "issues": [
+        {
+          "severity": "medium",
+          "issue": "repeated_input_configs",
+          "n": 34
+        }
+      ],
+      "cannot_certify": {
+        "BigSMILES_full_grammar": true,
+        "Stage1_token_OOV": true,
+        "chemical_repeat_unit_correctness": true
+      }
+    },
+    "SelfAssembly": {
+      "status": "HOLD_FOR_REVIEW",
+      "issues": [
+        {
+          "severity": "high",
+          "issue": "low_effective_structural_diversity",
+          "effective_groups": 1.2804865837242287
+        },
+        {
+          "severity": "high",
+          "issue": "dominant_chemistry_overrepresented",
+          "fraction": 0.9324556382369776
+        },
+        {
+          "severity": "medium",
+          "issue": "candidate_repeat_units_not_chemistry_approved"
+        },
+        {
+          "severity": "medium",
+          "issue": "repeated_input_configs",
+          "n": 1413
+        }
+      ],
+      "cannot_certify": {
+        "BigSMILES_full_grammar": true,
+        "Stage1_token_OOV": true,
+        "chemical_repeat_unit_correctness": true
+      }
+    },
+    "SpinDB": {
+      "status": "HOLD_FOR_REVIEW",
+      "issues": [
+        {
+          "severity": "high",
+          "issue": "low_effective_structural_diversity",
+          "effective_groups": 6.185004486020912
+        },
+        {
+          "severity": "high",
+          "issue": "dominant_chemistry_overrepresented",
+          "fraction": 0.4338689740420272
+        },
+        {
+          "severity": "high",
+          "issue": "name_to_repeat_unit_mapping_incomplete",
+          "mapping_rate": 0.8825710754017305
+        },
+        {
+          "severity": "medium",
+          "issue": "candidate_repeat_units_not_chemistry_approved"
+        },
+        {
+          "severity": "medium",
+          "issue": "repeated_input_configs",
+          "n": 272
+        }
+      ],
+      "cannot_certify": {
+        "BigSMILES_full_grammar": true,
+        "Stage1_token_OOV": true,
+        "chemical_repeat_unit_correctness": true
+      }
+    }
+  },
+  "high_priority_next_actions": [
+    "Validate BigSMILES grammar and stochastic connectivity with the existing hierarchical parser, not delimiter counts",
+    "Chemist-approve named-polymer-to-repeat-unit candidates; retain unresolved identities as missing",
+    "Deduplicate only genuine duplicate records, retain legitimate repeated measurements with provenance",
+    "Define chemical group-disjoint splits before Stage1 training and Stage2 evaluation",
+    "Compute Stage1 tokenizer OOV, sequence truncation and masked-token coverage once actual vocab/config is available",
+    "Pre-register Stage1 representation probes (effective rank, nearest-group retrieval, linear probe and random-encoder control)"
+  ],
+  "limitations": [
+    "Distinct group count is a proxy, not molecular fingerprint diversity",
+    "Named-polymer mapping is provisional and not certified",
+    "Structural syntax check is lexical, not a BigSMILES parser",
+    "Output does not decide by itself whether a structure is chemically correct",
+    "No Stage1 checkpoint is loaded, so no OOV or actual representation-rank claims"
+  ]
+}

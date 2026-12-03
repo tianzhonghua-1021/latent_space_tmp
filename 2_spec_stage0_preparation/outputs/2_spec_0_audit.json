@@ -1,0 +1,53 @@
+{
+  "benchmark": "Jafari et al. (2026), Journal of Membrane Science, 760, 126184",
+  "source": {
+    "bath": "https://researchdata.bath.ac.uk/1709/",
+    "ftir": "https://github.com/gorkemanil/Temperature-Prediction-of-Polymers-using-IR-Spectra-and-Fingerprint-Method"
+  },
+  "n_metadata_rows": 204,
+  "n_unique_metadata_polymers": 204,
+  "n_mapping_rows": 860,
+  "n_unique_mapped_spectra": 860,
+  "n_ftir_csv": 860,
+  "n_common_spectrum_ids": 860,
+  "n_missing_spectrum_ids": 0,
+  "n_prior_mapping_ids": 860,
+  "n_mapping_id_overlap_with_prior": 860,
+  "n_mapping_polymer_assignment_disagreement": 52,
+  "n_unmatched_polymer_records": 6,
+  "n_missing_smiles": 1,
+  "n_polymer_id_duplicates": 0,
+  "target_coverage": {
+    "CO2": {
+      "spectral_records": 854,
+      "unique_polymers": 129
+    },
+    "H2": {
+      "spectral_records": 854,
+      "unique_polymers": 129
+    },
+    "N2": {
+      "spectral_records": 854,
+      "unique_polymers": 129
+    },
+    "O2": {
+      "spectral_records": 854,
+      "unique_polymers": 129
+    },
+    "CH4": {
+      "spectral_records": 843,
+      "unique_polymers": 128
+    },
+    "He (Barrer)": {
+      "spectral_records": 854,
+      "unique_polymers": 129
+    }
+  },
+  "methodology_warnings": [
+    "Published notebook fits PCA to all spectra before cross-validation; strict pipeline must fit PCA within each training fold.",
+    "Published notebook uses KFold rather than explicit GroupKFold on polymer identity; test leakage must be audited.",
+    "Paper's reported applicability-domain score is not directly equivalent to full out-of-fold evaluation.",
+    "SMILES strings may need normalization before Stage1 tokenizer compatibility is established."
+  ],
+  "invalid_ftir_csv_ids": []
+}

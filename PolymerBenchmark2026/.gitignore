@@ -1,0 +1,48 @@
+# Operating-system and editor artifacts
+.DS_Store
+*.steady10
+
+# Python caches and local environments
+**/__pycache__/
+*.pyc
+/Datasets/Dataset_construction_scripts/.venv/
+/Datasets/Dataset_construction_scripts/polyBERT_env/
+/Models/polymer_chemprop/.venv/
+/Models/polymer_periodic_graph/.venv/
+/Models/RDKit_RF/.venv/
+/Models/polyBERT/.venv/
+
+# Training outputs, checkpoints, and transient logs
+model.pt
+*.log
+*scores.csv
+!/Datasets/task4_architecture_transfer/task4_all_model_scores.csv
+**args.json
+/Models/polymer_chemprop/**/fold*/**
+/Models/polymer_periodic_graph/**/fold*/**
+/Models/RDKit_RF/**/fold*/**
+/Models/polyBERT/**/fold*/**
+/Models/*/scaling_results/
+/Models/RDKit_RF/PolyMetriX/
+/Models/polyBERT/pSMILES_pBERT_dict.pkl
+/Models/polymer_periodic_graph/Polymer_Model/chemprop/web
+/Models/polymer_periodic_graph/Polymer_Model/chemprop.egg-info
+/Datasets/Dataset_construction_scripts/files/PSMILES_pBERT_dict.pkl
+
+# Derived dataset representations. Recreate these with the documented scripts.
+/Datasets/polyBERT/
+/Datasets/wPSMILES/
+/Datasets/RDKit_descriptors/
+/Datasets/scaling_splits/
+
+# Large or derived PSMILES datasets. The compact public source inputs remain tracked.
+/Datasets/PSMILES/Vipea/
+/Datasets/PSMILES/MD_300/
+/Datasets/PSMILES/MD_5000/
+/Datasets/PSMILES/MD_DP/
+/Datasets/PSMILES/Tg_combined/
+/Datasets/PSMILES/PolyInfo/
+/Datasets/**/Tg_combined/
+/Datasets/**/PolyInfo/
+/Datasets/PSMILES/PolyMetriX/Tg_*/
+

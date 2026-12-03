@@ -1,0 +1,16 @@
+﻿dataset,column,name,rows,candidate,status,issue,approved_for_training
+SelfAssembly,Polymer_A,PS (POLYSTYRENE),1747,*CC(*)c1ccccc1,candidate_needs_manual_review,"nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",False
+SelfAssembly,Polymer_B,PMMA,1629,*CC(*)(C)C(=O)OC,candidate_needs_manual_review,"nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",False
+SelfAssembly,Polymer_B,P(DMS-R-VMS),118,,unmapped,random_copolymer_composition_and_connectivity_missing,False
+SpinDB,polymer(s),PVDF,351,*CC(F)(F)*,candidate_needs_manual_review,"nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",False
+SpinDB,polymer(s),PVA,141,*CC(*)O,candidate_needs_manual_review,"nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",False
+SpinDB,polymer(s),PVP,95,*CC(*)N1CCCC1=O,candidate_needs_manual_review,"nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",False
+SpinDB,polymer(s),PAN,62,*CC(*)C#N,candidate_needs_manual_review,"nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",False
+SpinDB,polymer(s),PS,45,*CC(*)c1ccccc1,candidate_needs_manual_review,"nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",False
+SpinDB,polymer(s),PCL,26,,unmapped,manual_chemistry_mapping_required,False
+SpinDB,polymer(s),PMMA,20,*CC(*)(C)C(=O)OC,candidate_needs_manual_review,"nominal_repeat_unit_only; stereochemistry, endgroups, grades and molecular-weight distribution unknown",False
+SpinDB,polymer(s),Y_PGA,18,,unmapped,manual_chemistry_mapping_required,False
+SpinDB,polymer(s),PDLLA,16,,unmapped,manual_chemistry_mapping_required,False
+SpinDB,polymer(s),CA,15,,unmapped,manual_chemistry_mapping_required,False
+SpinDB,polymer(s),PET,12,,unmapped,manual_chemistry_mapping_required,False
+SpinDB,polymer(s),PLA,8,,unmapped,manual_chemistry_mapping_required,False

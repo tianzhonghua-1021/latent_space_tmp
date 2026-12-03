@@ -1,0 +1,213 @@
+{
+  "script": "1_2_transformer.py",
+  "generated_utc": "2026-11-07T01:25:56.290833+00:00",
+  "input": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\PolymerBenchmark2026\\stage0_2_outputs\\0_2_master.csv",
+  "output": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\stage1_2_transformer_quick",
+  "checkpoint": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\stage1_2_transformer_quick\\1_2_best.pt",
+  "device": "cpu",
+  "pytorch": "2.15.0+cpu",
+  "n_records": 6600,
+  "n_chemical_groups": 6600,
+  "split_counts": {
+    "train": 5000,
+    "val": 800,
+    "test": 800
+  },
+  "tokenization": {
+    "type": "polymer-aware SMILES tokens + architecture + quantized fractions",
+    "vocab_size": 171,
+    "max_len": 160,
+    "truncated": 1812,
+    "truncation_rate": 0.27454545454545454,
+    "unknown_fraction_rows": 5283
+  },
+  "model": {
+    "d_model": 128,
+    "layers": 2,
+    "heads": 4,
+    "ffn": 256,
+    "dropout": 0.15,
+    "n_parameters": 308358
+  },
+  "training": {
+    "seed": 42,
+    "requested_epochs": 4,
+    "epochs_run": 4,
+    "best_epoch": 4,
+    "best_macro_val_nrmse": 0.5990496625502905,
+    "patience": 3,
+    "min_delta": 0.002,
+    "batch_size": 96,
+    "lr": 0.0003,
+    "weight_decay": 0.02,
+    "elapsed_seconds": 164.26238529989496,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.7459480598449707,
+        "val_nrmse": 0.6898978451887766,
+        "val_per_task_nrmse": {
+          "Cp": 0.6228392124176025,
+          "Cv": 0.4915228486061096,
+          "Rg": 0.7073643207550049,
+          "density": 0.7439606189727783,
+          "refractive_index": 0.8818178772926331,
+          "Tg_K": 0.6918821930885315
+        },
+        "lr": 0.0003
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5623821019172669,
+        "val_nrmse": 0.6351816107829412,
+        "val_per_task_nrmse": {
+          "Cp": 0.5036163926124573,
+          "Cv": 0.45574548840522766,
+          "Rg": 0.7027491927146912,
+          "density": 0.594261109828949,
+          "refractive_index": 0.8795639872550964,
+          "Tg_K": 0.6751534938812256
+        },
+        "lr": 0.0003
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.5190676835536957,
+        "val_nrmse": 0.613184779882431,
+        "val_per_task_nrmse": {
+          "Cp": 0.4747261106967926,
+          "Cv": 0.4311140477657318,
+          "Rg": 0.695655107498169,
+          "density": 0.5592721700668335,
+          "refractive_index": 0.8780620098114014,
+          "Tg_K": 0.640279233455658
+        },
+        "lr": 0.0003
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.471981985282898,
+        "val_nrmse": 0.5990496625502905,
+        "val_per_task_nrmse": {
+          "Cp": 0.48850271105766296,
+          "Cv": 0.36458635330200195,
+          "Rg": 0.6931973695755005,
+          "density": 0.5581559538841248,
+          "refractive_index": 0.8691919445991516,
+          "Tg_K": 0.6206636428833008
+        },
+        "lr": 0.0003
+      }
+    ]
+  },
+  "train_target_scaling": {
+    "Cp": {
+      "mean": 2734.440843611929,
+      "std": 460.7548946029244
+    },
+    "Cv": {
+      "mean": 1.1187626508327284,
+      "std": 0.16528040076562808
+    },
+    "Rg": {
+      "mean": 17.943292734080714,
+      "std": 7.59559928889957
+    },
+    "density": {
+      "mean": 1.2207933034932847,
+      "std": 0.13185532224231525
+    },
+    "refractive_index": {
+      "mean": 1.5644059480639612,
+      "std": 0.1179176776124851
+    },
+    "Tg_K": {
+      "mean": 417.45734767025084,
+      "std": 114.53271864344623
+    }
+  },
+  "val": {
+    "Cp": {
+      "n": 681,
+      "R2": 0.7654338785232147,
+      "MAE": 162.75403273477932,
+      "RMSE": 225.08001160410748
+    },
+    "Cv": {
+      "n": 32,
+      "R2": 0.8566790521069044,
+      "MAE": 0.04498744770440176,
+      "RMSE": 0.06025897651605431
+    },
+    "Rg": {
+      "n": 681,
+      "R2": 0.47322142983698867,
+      "MAE": 3.502181681231177,
+      "RMSE": 5.2652494937297245
+    },
+    "density": {
+      "n": 681,
+      "R2": 0.6805238668683151,
+      "MAE": 0.05505119210569339,
+      "RMSE": 0.07359583775048553
+    },
+    "refractive_index": {
+      "n": 653,
+      "R2": 0.17882311347174262,
+      "MAE": 0.07724678851032245,
+      "RMSE": 0.10249309232353945
+    },
+    "Tg_K": {
+      "n": 119,
+      "R2": 0.5853095476911483,
+      "MAE": 55.84363308902004,
+      "RMSE": 71.08628784626902
+    }
+  },
+  "test": {
+    "Cp": {
+      "n": 674,
+      "R2": 0.7864301419945066,
+      "MAE": 164.37707984494332,
+      "RMSE": 219.05904217528507
+    },
+    "Cv": {
+      "n": 35,
+      "R2": 0.7676127056662224,
+      "MAE": 0.05490333539499551,
+      "RMSE": 0.08231089189171331
+    },
+    "Rg": {
+      "n": 674,
+      "R2": 0.46501204948578856,
+      "MAE": 3.6044277838316496,
+      "RMSE": 5.296188033146656
+    },
+    "density": {
+      "n": 674,
+      "R2": 0.7013780684722726,
+      "MAE": 0.0554444488956242,
+      "RMSE": 0.0725382155834457
+    },
+    "refractive_index": {
+      "n": 649,
+      "R2": 0.16436370669535494,
+      "MAE": 0.08128173167422642,
+      "RMSE": 0.11113953463404457
+    },
+    "Tg_K": {
+      "n": 126,
+      "R2": 0.5816576928169085,
+      "MAE": 64.52157507445443,
+      "RMSE": 78.3630233312414
+    }
+  },
+  "limitations": [
+    "Validation is used for early stopping; test is evaluated only after restoring best checkpoint.",
+    "Chemical group split does not guarantee scaffold-family generalization.",
+    "This is supervised multitask learning; not an unsupervised language model.",
+    "Tg is experimental whereas other labels are MD-derived; model may learn source-specific signals.",
+    "Missing copolymer fractions use [RATIO_UNKNOWN], not assumed physical ratios.",
+    "Tokenized repeat units are not full polymer chains or BigSMILES."
+  ]
+}

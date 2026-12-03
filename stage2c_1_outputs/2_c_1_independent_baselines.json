@@ -1,0 +1,1635 @@
+{
+  "stage": "2C.1_independent_downstream_baselines",
+  "created_utc": "2026-11-07T12:38:20.266638+00:00",
+  "seed": 42,
+  "quick": false,
+  "input": {
+    "BCPs": {
+      "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\BCPs.xlsx",
+      "sha256": "5e6cf0d77a7d42a0d8a846850589bd5f7546c25790909c8b4f6947c700a10b38"
+    },
+    "SelfAssembly": {
+      "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\Enabling data-driven design of block copolymer self-assembly - Database.csv",
+      "sha256": "6b34775b4cfb7d0d051d056be2d16165fe149ec48657ef602bb1f1dc1a1b3c69"
+    },
+    "SpinDB": {
+      "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\Cogni-e-SpinDB 1.0.csv",
+      "sha256": "6df5198653b7dfad83dd002fc582cc84de137a7aea45366ae349cdcd209a7dc5"
+    }
+  },
+  "tasks": {
+    "BCPs": {
+      "name": "BCPs",
+      "task": "classification",
+      "split_policy": "canonical_block_repeat_unit_sets + GroupShuffleSplit",
+      "split": {
+        "train": {
+          "rows": 3537,
+          "unique_groups": 35,
+          "labels": {
+            "0": 645,
+            "1": 241,
+            "2": 465,
+            "3": 251,
+            "4": 1791,
+            "5": 56,
+            "6": 88
+          }
+        },
+        "val": {
+          "rows": 772,
+          "unique_groups": 9,
+          "labels": {
+            "0": 186,
+            "1": 37,
+            "2": 94,
+            "3": 7,
+            "4": 386,
+            "5": 53,
+            "6": 9
+          }
+        },
+        "test": {
+          "rows": 1018,
+          "unique_groups": 11,
+          "labels": {
+            "0": 140,
+            "1": 130,
+            "2": 107,
+            "3": 41,
+            "4": 581,
+            "5": 7,
+            "6": 12
+          }
+        }
+      },
+      "feature_sets": {
+        "process_only": {
+          "numeric": [
+            "f1",
+            "f2",
+            "Mn",
+            "T"
+          ],
+          "categorical": [],
+          "missing_fraction": {
+            "f1": 0.0,
+            "f2": 0.0,
+            "Mn": 0.0,
+            "T": 0.0
+          }
+        }
+      },
+      "models": {
+        "Dummy": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "macro_f1": 0.09604247104247103,
+              "accuracy": 0.5063613231552163,
+              "balanced_accuracy": 0.14285714285714285,
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  645,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  241,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  465,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  251,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1791,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  56,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  88,
+                  0,
+                  0
+                ]
+              ],
+              "n": 3537
+            },
+            "val": {
+              "macro_f1": 0.09523809523809523,
+              "accuracy": 0.5,
+              "balanced_accuracy": 0.14285714285714285,
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  186,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  37,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  94,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  7,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  386,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  53,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  9,
+                  0,
+                  0
+                ]
+              ],
+              "n": 772
+            },
+            "test": {
+              "macro_f1": 0.10381488430268918,
+              "accuracy": 0.5707269155206287,
+              "balanced_accuracy": 0.14285714285714285,
+              "confusion_matrix": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  140,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  130,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  107,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  41,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  581,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  7,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  12,
+                  0,
+                  0
+                ]
+              ],
+              "n": 1018
+            }
+          },
+          "fit_warnings": []
+        },
+        "Linear": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "macro_f1": 0.17984365333804828,
+              "accuracy": 0.2589765337856941,
+              "balanced_accuracy": 0.36965690787540034,
+              "confusion_matrix": [
+                [
+                  230,
+                  0,
+                  0,
+                  2,
+                  5,
+                  133,
+                  275
+                ],
+                [
+                  52,
+                  27,
+                  61,
+                  2,
+                  50,
+                  23,
+                  26
+                ],
+                [
+                  155,
+                  0,
+                  0,
+                  0,
+                  96,
+                  213,
+                  1
+                ],
+                [
+                  39,
+                  63,
+                  0,
+                  0,
+                  0,
+                  138,
+                  11
+                ],
+                [
+                  281,
+                  210,
+                  324,
+                  1,
+                  530,
+                  425,
+                  20
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  55,
+                  1
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  12,
+                  74
+                ]
+              ],
+              "n": 3537
+            },
+            "val": {
+              "macro_f1": 0.22444115432655845,
+              "accuracy": 0.3536269430051813,
+              "balanced_accuracy": 0.36561657331142505,
+              "confusion_matrix": [
+                [
+                  0,
+                  1,
+                  38,
+                  0,
+                  70,
+                  75,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  12,
+                  3,
+                  7,
+                  12,
+                  3
+                ],
+                [
+                  2,
+                  0,
+                  69,
+                  0,
+                  11,
+                  12,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0,
+                  5,
+                  0,
+                  1
+                ],
+                [
+                  13,
+                  81,
+                  32,
+                  5,
+                  147,
+                  81,
+                  27
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  53,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  5,
+                  4
+                ]
+              ],
+              "n": 772
+            },
+            "test": {
+              "macro_f1": 0.1735081146995015,
+              "accuracy": 0.32220039292730845,
+              "balanced_accuracy": 0.35475306646265514,
+              "confusion_matrix": [
+                [
+                  5,
+                  1,
+                  0,
+                  0,
+                  7,
+                  104,
+                  23
+                ],
+                [
+                  32,
+                  7,
+                  19,
+                  0,
+                  21,
+                  43,
+                  8
+                ],
+                [
+                  2,
+                  1,
+                  6,
+                  0,
+                  1,
+                  96,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  41,
+                  0
+                ],
+                [
+                  64,
+                  12,
+                  94,
+                  0,
+                  293,
+                  114,
+                  4
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  7,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2,
+                  10
+                ]
+              ],
+              "n": 1018
+            }
+          },
+          "fit_warnings": []
+        },
+        "RF": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "macro_f1": 0.9759714192060526,
+              "accuracy": 0.9869946282160023,
+              "balanced_accuracy": 0.9854778512784802,
+              "confusion_matrix": [
+                [
+                  633,
+                  3,
+                  1,
+                  2,
+                  3,
+                  0,
+                  3
+                ],
+                [
+                  4,
+                  225,
+                  5,
+                  0,
+                  3,
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  0,
+                  463,
+                  0,
+                  0,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  250,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  6,
+                  5,
+                  2,
+                  0,
+                  1776,
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  56,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  88
+                ]
+              ],
+              "n": 3537
+            },
+            "val": {
+              "macro_f1": 0.21655329442301013,
+              "accuracy": 0.48186528497409326,
+              "balanced_accuracy": 0.2747307955219734,
+              "confusion_matrix": [
+                [
+                  36,
+                  1,
+                  14,
+                  1,
+                  107,
+                  0,
+                  27
+                ],
+                [
+                  12,
+                  9,
+                  1,
+                  0,
+                  14,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  47,
+                  12,
+                  0,
+                  35,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0,
+                  0,
+                  5,
+                  0,
+                  0
+                ],
+                [
+                  47,
+                  21,
+                  2,
+                  2,
+                  310,
+                  0,
+                  4
+                ],
+                [
+                  1,
+                  0,
+                  12,
+                  30,
+                  10,
+                  0,
+                  0
+                ],
+                [
+                  3,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ]
+              ],
+              "n": 772
+            },
+            "test": {
+              "macro_f1": 0.3327887482134379,
+              "accuracy": 0.5294695481335953,
+              "balanced_accuracy": 0.35397804483975603,
+              "confusion_matrix": [
+                [
+                  68,
+                  17,
+                  33,
+                  11,
+                  5,
+                  1,
+                  5
+                ],
+                [
+                  15,
+                  5,
+                  18,
+                  16,
+                  74,
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  4,
+                  44,
+                  11,
+                  45,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  41,
+                  0,
+                  0
+                ],
+                [
+                  5,
+                  69,
+                  93,
+                  2,
+                  412,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  3,
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  10
+                ]
+              ],
+              "n": 1018
+            }
+          },
+          "fit_warnings": []
+        },
+        "MLP": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "macro_f1": 0.7517725100541368,
+              "accuracy": 0.848741871642635,
+              "balanced_accuracy": 0.767526222466308,
+              "confusion_matrix": [
+                [
+                  580,
+                  5,
+                  18,
+                  18,
+                  17,
+                  0,
+                  7
+                ],
+                [
+                  26,
+                  17,
+                  7,
+                  2,
+                  183,
+                  1,
+                  5
+                ],
+                [
+                  29,
+                  0,
+                  372,
+                  21,
+                  38,
+                  5,
+                  0
+                ],
+                [
+                  16,
+                  0,
+                  20,
+                  184,
+                  29,
+                  2,
+                  0
+                ],
+                [
+                  5,
+                  1,
+                  25,
+                  46,
+                  1712,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  55,
+                  0
+                ],
+                [
+                  5,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  82
+                ]
+              ],
+              "n": 3537
+            },
+            "val": {
+              "macro_f1": 0.2524348749957327,
+              "accuracy": 0.5090673575129534,
+              "balanced_accuracy": 0.2768729964051138,
+              "confusion_matrix": [
+                [
+                  55,
+                  2,
+                  82,
+                  0,
+                  47,
+                  0,
+                  0
+                ],
+                [
+                  10,
+                  0,
+                  1,
+                  0,
+                  22,
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  0,
+                  11,
+                  0,
+                  63,
+                  20,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  0,
+                  5,
+                  0,
+                  0
+                ],
+                [
+                  9,
+                  0,
+                  43,
+                  1,
+                  308,
+                  1,
+                  24
+                ],
+                [
+                  0,
+                  0,
+                  31,
+                  0,
+                  7,
+                  15,
+                  0
+                ],
+                [
+                  2,
+                  2,
+                  0,
+                  0,
+                  1,
+                  0,
+                  4
+                ]
+              ],
+              "n": 772
+            },
+            "test": {
+              "macro_f1": 0.21903657078309083,
+              "accuracy": 0.4724950884086444,
+              "balanced_accuracy": 0.20898591357757795,
+              "confusion_matrix": [
+                [
+                  53,
+                  22,
+                  39,
+                  10,
+                  9,
+                  2,
+                  5
+                ],
+                [
+                  6,
+                  1,
+                  7,
+                  14,
+                  93,
+                  2,
+                  7
+                ],
+                [
+                  1,
+                  0,
+                  2,
+                  1,
+                  77,
+                  26,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  36,
+                  0,
+                  5,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  119,
+                  1,
+                  421,
+                  38,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  5,
+                  2,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  6,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ]
+              ],
+              "n": 1018
+            }
+          },
+          "fit_warnings": []
+        }
+      },
+      "warnings": [],
+      "selected_by_validation": "MLP",
+      "test_prediction_preview": {
+        "true": [
+          6,
+          0,
+          4,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pred": [
+          1,
+          1,
+          0,
+          4,
+          1,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "labels": [
+        "cylinder",
+        "disordered",
+        "gyroid",
+        "hpl",
+        "lamellar",
+        "pl",
+        "sphere"
+      ]
+    },
+    "SelfAssembly": {
+      "name": "SelfAssembly",
+      "task": "regression",
+      "split_policy": "Sample_name GroupShuffleSplit; SEM image rows from same sample never cross splits",
+      "split": {
+        "train": {
+          "rows": 1293,
+          "unique_groups": 140
+        },
+        "val": {
+          "rows": 177,
+          "unique_groups": 33
+        },
+        "test": {
+          "rows": 277,
+          "unique_groups": 44
+        }
+      },
+      "feature_sets": {
+        "process_only": {
+          "numeric": [
+            "Molecular_weight_A_g_over_mol",
+            "Molecular_weight_B_g_over_mol",
+            "BCP_Thickness_nm",
+            "BCP_Annealing_Temperature_C",
+            "BCP_Annealing_Time_s",
+            "RCP_Grafting_Temperature_C",
+            "RCP_Grafting_Time_s",
+            "RCP_thickness_nm",
+            "PDI_BCP"
+          ],
+          "categorical": [
+            "BCP_Solvent",
+            "BCP_Process_Type",
+            "Neat_or_Blend",
+            "Substrate",
+            "Substrate_Neutralization"
+          ],
+          "missing_fraction": {
+            "Molecular_weight_A_g_over_mol": 0.0,
+            "Molecular_weight_B_g_over_mol": 0.0,
+            "BCP_Thickness_nm": 0.0,
+            "BCP_Annealing_Temperature_C": 0.0,
+            "BCP_Annealing_Time_s": 0.0,
+            "RCP_Grafting_Temperature_C": 0.0,
+            "RCP_Grafting_Time_s": 0.0,
+            "RCP_thickness_nm": 0.0,
+            "PDI_BCP": 0.0,
+            "BCP_Solvent": 0.0,
+            "BCP_Process_Type": 0.0,
+            "Neat_or_Blend": 0.0,
+            "Substrate": 0.0,
+            "Substrate_Neutralization": 0.0
+          }
+        },
+        "process_plus_names": {
+          "numeric": [
+            "Molecular_weight_A_g_over_mol",
+            "Molecular_weight_B_g_over_mol",
+            "BCP_Thickness_nm",
+            "BCP_Annealing_Temperature_C",
+            "BCP_Annealing_Time_s",
+            "RCP_Grafting_Temperature_C",
+            "RCP_Grafting_Time_s",
+            "RCP_thickness_nm",
+            "PDI_BCP"
+          ],
+          "categorical": [
+            "BCP_Solvent",
+            "BCP_Process_Type",
+            "Neat_or_Blend",
+            "Substrate",
+            "Substrate_Neutralization",
+            "Polymer_A",
+            "Polymer_B",
+            "Homopolymer_A",
+            "Homopolymer_B"
+          ],
+          "missing_fraction": {
+            "Molecular_weight_A_g_over_mol": 0.0,
+            "Molecular_weight_B_g_over_mol": 0.0,
+            "BCP_Thickness_nm": 0.0,
+            "BCP_Annealing_Temperature_C": 0.0,
+            "BCP_Annealing_Time_s": 0.0,
+            "RCP_Grafting_Temperature_C": 0.0,
+            "RCP_Grafting_Time_s": 0.0,
+            "RCP_thickness_nm": 0.0,
+            "PDI_BCP": 0.0,
+            "BCP_Solvent": 0.0,
+            "BCP_Process_Type": 0.0,
+            "Neat_or_Blend": 0.0,
+            "Substrate": 0.0,
+            "Substrate_Neutralization": 0.0,
+            "Polymer_A": 0.0,
+            "Polymer_B": 0.0,
+            "Homopolymer_A": 0.0,
+            "Homopolymer_B": 0.0
+          }
+        }
+      },
+      "models": {
+        "Dummy": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "r2": 0.0,
+              "mae": 12.657863235734805,
+              "rmse": 17.356145063139493,
+              "n": 1293
+            },
+            "val": {
+              "r2": -0.004605290429599451,
+              "mae": 9.320281101629375,
+              "rmse": 14.604106216455156,
+              "n": 177
+            },
+            "test": {
+              "r2": -0.004486300609089833,
+              "mae": 10.491307623945655,
+              "rmse": 15.851345177402024,
+              "n": 277
+            }
+          },
+          "fit_warnings": []
+        },
+        "Linear": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "r2": 0.42830241061605634,
+              "mae": 7.646756315091871,
+              "rmse": 13.123100410182984,
+              "n": 1293
+            },
+            "val": {
+              "r2": 0.43514485268933467,
+              "mae": 5.968428490896663,
+              "rmse": 10.95079875252235,
+              "n": 177
+            },
+            "test": {
+              "r2": 0.38649212099577035,
+              "mae": 7.455197506093471,
+              "rmse": 12.388085281358917,
+              "n": 277
+            }
+          },
+          "fit_warnings": []
+        },
+        "RF": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "r2": 0.5366602100480153,
+              "mae": 6.26524916500763,
+              "rmse": 11.814166033662183,
+              "n": 1293
+            },
+            "val": {
+              "r2": 0.4504628413808086,
+              "mae": 5.288221527448548,
+              "rmse": 10.801293929054681,
+              "n": 177
+            },
+            "test": {
+              "r2": 0.3876923267178817,
+              "mae": 7.469315008815121,
+              "rmse": 12.375961941005329,
+              "n": 277
+            }
+          },
+          "fit_warnings": []
+        },
+        "MLP": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "r2": 0.4475633428797352,
+              "mae": 7.464823006367107,
+              "rmse": 12.900142735117178,
+              "n": 1293
+            },
+            "val": {
+              "r2": 0.4357533780519438,
+              "mae": 5.981579290712491,
+              "rmse": 10.944898448223407,
+              "n": 177
+            },
+            "test": {
+              "r2": 0.35782539698173477,
+              "mae": 7.652811408070166,
+              "rmse": 12.674203533429072,
+              "n": 277
+            }
+          },
+          "fit_warnings": []
+        },
+        "RF_plus_names": {
+          "feature_set": "process_plus_names",
+          "scores": {
+            "train": {
+              "r2": 0.5365624169988669,
+              "mae": 6.269365603429956,
+              "rmse": 11.815412723876394,
+              "n": 1293
+            },
+            "val": {
+              "r2": 0.45033097920246024,
+              "mae": 5.360969756990004,
+              "rmse": 10.802589743809676,
+              "n": 177
+            },
+            "test": {
+              "r2": 0.3912349905320349,
+              "mae": 7.445779030501408,
+              "rmse": 12.340107846666578,
+              "n": 277
+            }
+          },
+          "fit_warnings": []
+        }
+      },
+      "warnings": [],
+      "selected_by_validation": "RF",
+      "test_prediction_preview": {
+        "true": [
+          70.137,
+          70.5234,
+          26.3918,
+          26.3918,
+          26.7782,
+          26.556,
+          26.8345,
+          27.0043,
+          26.4189,
+          26.4189,
+          26.0958,
+          25.8586,
+          71.1111,
+          26.4463,
+          25.9109,
+          25.7804,
+          25.9371,
+          26.0162,
+          25.9109,
+          25.9109
+        ],
+        "pred": [
+          73.76403873982346,
+          73.76403873982346,
+          29.157548026199777,
+          29.157548026199777,
+          29.157548026199777,
+          29.157548026199777,
+          29.157548026199777,
+          29.157548026199777,
+          29.157548026199777,
+          29.157548026199777,
+          29.157548026199777,
+          29.157548026199777,
+          74.39885010410886,
+          29.048857661811972,
+          29.048857661811972,
+          29.048857661811972,
+          29.048857661811972,
+          29.048857661811972,
+          29.048857661811972,
+          29.048857661811972
+        ]
+      }
+    },
+    "SpinDB": {
+      "name": "SpinDB",
+      "task": "regression",
+      "split_policy": "DOI GroupShuffleSplit; literature groups do not cross splits",
+      "split": {
+        "train": {
+          "rows": 501,
+          "unique_groups": 34
+        },
+        "val": {
+          "rows": 117,
+          "unique_groups": 9
+        },
+        "test": {
+          "rows": 159,
+          "unique_groups": 11
+        }
+      },
+      "feature_sets": {
+        "process_only": {
+          "numeric": [
+            "solution_concentration",
+            "needle_diameter_g",
+            "rotation_speed_rpm",
+            "voltage_kv",
+            "flow_rate_ml/h",
+            "tip_collector_distance_cm",
+            "temperature_c",
+            "humidity_%"
+          ],
+          "categorical": [
+            "solution_concentration_unit",
+            "needle_type",
+            "collector_type",
+            "is_solvent_blend",
+            "solvent(s)"
+          ],
+          "missing_fraction": {
+            "solution_concentration": 0.0,
+            "needle_diameter_g": 0.36036036036036034,
+            "rotation_speed_rpm": 0.685971685971686,
+            "voltage_kv": 0.0,
+            "flow_rate_ml/h": 0.0,
+            "tip_collector_distance_cm": 0.0,
+            "temperature_c": 0.2651222651222651,
+            "humidity_%": 0.011583011583011582,
+            "solution_concentration_unit": 0.0,
+            "needle_type": 0.0,
+            "collector_type": 0.0,
+            "is_solvent_blend": 0.0,
+            "solvent(s)": 0.0
+          }
+        },
+        "process_plus_names": {
+          "numeric": [
+            "solution_concentration",
+            "needle_diameter_g",
+            "rotation_speed_rpm",
+            "voltage_kv",
+            "flow_rate_ml/h",
+            "tip_collector_distance_cm",
+            "temperature_c",
+            "humidity_%"
+          ],
+          "categorical": [
+            "solution_concentration_unit",
+            "needle_type",
+            "collector_type",
+            "is_solvent_blend",
+            "solvent(s)",
+            "polymer(s)"
+          ],
+          "missing_fraction": {
+            "solution_concentration": 0.0,
+            "needle_diameter_g": 0.36036036036036034,
+            "rotation_speed_rpm": 0.685971685971686,
+            "voltage_kv": 0.0,
+            "flow_rate_ml/h": 0.0,
+            "tip_collector_distance_cm": 0.0,
+            "temperature_c": 0.2651222651222651,
+            "humidity_%": 0.011583011583011582,
+            "solution_concentration_unit": 0.0,
+            "needle_type": 0.0,
+            "collector_type": 0.0,
+            "is_solvent_blend": 0.0,
+            "solvent(s)": 0.0,
+            "polymer(s)": 0.0
+          }
+        }
+      },
+      "models": {
+        "Dummy": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "r2": 0.0,
+              "mae": 422.3333606639018,
+              "rmse": 984.3894281432445,
+              "n": 501
+            },
+            "val": {
+              "r2": -7.3430591439827e-05,
+              "mae": 244.11738386474914,
+              "rmse": 525.5247384119702,
+              "n": 117
+            },
+            "test": {
+              "r2": -0.014094602421351743,
+              "mae": 384.5467817823471,
+              "rmse": 621.6816566940097,
+              "n": 159
+            }
+          },
+          "fit_warnings": []
+        },
+        "Linear": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "r2": 0.272572274610797,
+              "mae": 323.7098267004153,
+              "rmse": 839.57957732567,
+              "n": 501
+            },
+            "val": {
+              "r2": -0.08953455909191343,
+              "mae": 335.5040372923342,
+              "rmse": 548.526640752133,
+              "n": 117
+            },
+            "test": {
+              "r2": 0.2858474925459662,
+              "mae": 330.9837773970697,
+              "rmse": 521.7041607835424,
+              "n": 159
+            }
+          },
+          "fit_warnings": []
+        },
+        "RF": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "r2": 0.733590406984699,
+              "mae": 136.56947098782027,
+              "rmse": 508.09143091228975,
+              "n": 501
+            },
+            "val": {
+              "r2": 0.012036364842886282,
+              "mae": 282.2416220257085,
+              "rmse": 522.3332828275456,
+              "n": 117
+            },
+            "test": {
+              "r2": -0.3031809894303905,
+              "mae": 528.7320675690302,
+              "rmse": 704.7436731494685,
+              "n": 159
+            }
+          },
+          "fit_warnings": []
+        },
+        "MLP": {
+          "feature_set": "process_only",
+          "scores": {
+            "train": {
+              "r2": 0.37986383647225497,
+              "mae": 266.8125860767923,
+              "rmse": 775.1941203319814,
+              "n": 501
+            },
+            "val": {
+              "r2": 0.0907524392706126,
+              "mae": 235.21994917258917,
+              "rmse": 501.09294973423545,
+              "n": 117
+            },
+            "test": {
+              "r2": 0.15124763273407638,
+              "mae": 370.1101854985109,
+              "rmse": 568.7472594601277,
+              "n": 159
+            }
+          },
+          "fit_warnings": []
+        },
+        "RF_plus_names": {
+          "feature_set": "process_plus_names",
+          "scores": {
+            "train": {
+              "r2": 0.7339466962564057,
+              "mae": 136.65008797094052,
+              "rmse": 507.7515630987567,
+              "n": 501
+            },
+            "val": {
+              "r2": 0.028551456068887093,
+              "mae": 285.3164130171453,
+              "rmse": 517.9491454504306,
+              "n": 117
+            },
+            "test": {
+              "r2": -0.3091992032931439,
+              "mae": 525.17706013891,
+              "rmse": 706.369085418482,
+              "n": 159
+            }
+          },
+          "fit_warnings": []
+        }
+      },
+      "warnings": [],
+      "selected_by_validation": "MLP",
+      "test_prediction_preview": {
+        "true": [
+          1346.0,
+          488.0,
+          823.0,
+          452.0,
+          801.0,
+          749.0,
+          666.0,
+          977.0,
+          404.0,
+          1104.0,
+          562.0,
+          1149.0,
+          478.0,
+          756.0,
+          653.0,
+          201.0,
+          496.0,
+          729.0,
+          209.0,
+          374.0
+        ],
+        "pred": [
+          665.6432910037471,
+          323.45141628865514,
+          614.4993150610652,
+          279.93779951836194,
+          581.1670341823228,
+          892.7244085509725,
+          581.1670341823228,
+          848.2711590666565,
+          562.1419041289812,
+          445.66762440887214,
+          392.6284430601112,
+          899.721711160792,
+          189.5675589866873,
+          613.2708175302894,
+          581.1670341823228,
+          294.73698523075666,
+          590.4273688585156,
+          921.2496083697561,
+          294.73698523075666,
+          590.4273688585156
+        ]
+      }
+    }
+  },
+  "data_audits": {
+    "BCPs": {
+      "n_rows": 5327,
+      "n_groups": 55,
+      "target_nonmissing": 5327,
+      "group_top_counts": {
+        "[[\"*C/C=C(/C)C*\", \"*C/C=C(\\\\C)C*\", \"*CC(*)(C)C=C\", \"*CC(*)C(=C)C\"], [\"*CC(*)c1ccccc1\"]]": 872,
+        "[[\"*CC(*)CC\", \"*CCCC*\"], [\"*CC(*)CC\", \"*CCCC*\"]]": 739,
+        "[[\"*C/C=C(/C)C*\", \"*C/C=C(\\\\C)C*\", \"*CC(*)(C)C=C\", \"*CC(*)C(=C)C\"], [\"*CCO*\"]]": 509,
+        "[[\"*CC(*)CC\", \"*CCCC*\"], [\"*CCO*\"]]": 507,
+        "[[\"*CC(*)C1CCCCC1\"], [\"*CC(*)CC\", \"*CCCC*\"]]": 407,
+        "[[\"*CC(*)(C)CC\", \"*CC(*)C(C)C\", \"*CCC(C)C*\"], [\"*O[Si](*)(C)C\"]]": 337,
+        "[[\"*CC(*)c1ccccc1\"], [\"*CC(*)c1ccccn1\"]]": 255,
+        "[[\"*CC(*)(C)CC\", \"*CC(*)C(C)C\", \"*CCC(C)C*\"], [\"*OC(=O)C(*)C\"]]": 201,
+        "[[\"*C/C=C(/C)C*\", \"*C/C=C(\\\\C)C*\", \"*CC(*)(C)C=C\", \"*CC(*)C(=C)C\"], [\"*O[Si](*)(C)C\"]]": 183,
+        "[[\"*CC(*)c1ccccn1\"], [\"*CC(*)c1ccncc1\"]]": 167
+      },
+      "original_rows": 5386,
+      "excluded_rare_phase_rows": 59,
+      "canonical_grouping_fallback": [
+        "[Si]15(O[Si]2(O[Si]4(O[Si]3(O[Si](O[Si](O1)(O[Si](O2)(O3)CCS)CCS)(O[Si](O4)(O5)CCS)CCS)CCS)CCS)CCS)CCS",
+        "{[]C1(CC(C(C1)C(=O)OCC)C(=O)OCC)(C=[$])C=[$][$]}{[$]C1(CC(C(C1)C(=O)O[#A])C(=O)O[#A])(C=[$])C=[$][]}.{#A=CCC(C)CCCC(C)CCCC(C)C"
+      ]
+    },
+    "SelfAssembly": {
+      "n_rows": 1747,
+      "n_groups": 217,
+      "target_nonmissing": 1747,
+      "group_top_counts": {
+        "<missing>": 636,
+        "aa23": 23,
+        "i4": 16,
+        "aa31": 15,
+        "aa24": 14,
+        "ab14": 14,
+        "ab8": 14,
+        "ai2": 13,
+        "aa22": 12,
+        "c9": 12
+      },
+      "original_rows": 1747,
+      "n_unique_sample_name": 216,
+      "n_unique_image_name": 1747
+    },
+    "SpinDB": {
+      "n_rows": 777,
+      "n_groups": 54,
+      "target_nonmissing": 777,
+      "group_top_counts": {
+        "https://doi.org/10.1007/s11814-009-0309-1": 96,
+        "http://dx.doi.org/10.1007/bf03218855": 55,
+        "doi:10.1016/j.compositesb.2019.01.094": 46,
+        "https://doi.org/10.1016/j.memsci.2013.01.023": 46,
+        "https://doi.org/10.1177/00219983221144696": 44,
+        "https://doi.org/10.1007/s12221-015-5263-4": 38,
+        "https://doi.org/10.1016/j.polymer.2008.09.025": 27,
+        "https://doi.org/10.3390/nano10061221": 22,
+        "doi10.1002/app.32569": 20,
+        "https://doi.org/10.1007/s00521-014-1554-8": 20
+      },
+      "original_rows": 809,
+      "concentration_units": {
+        "wt%": 704,
+        "w/v%": 73
+      }
+    }
+  },
+  "selection": "Choose best per dataset ONLY by validation macro-F1 (classification) or MAE (regression); test not used for selection",
+  "limitations": [
+    "BCPs group isolation is based on canonical candidate repeat-unit sets when Stage2B parser is available; does not guarantee scaffold novelty.",
+    "SEM self-assembly images are repeated measures. Sample_name split reduces but may not eliminate overlap among equivalent preparations with different names.",
+    "Self-assembly contains nearly exclusively PS-PMMA; process baseline cannot establish learned chemistry effects.",
+    "SpinDB DOI grouping is strict but can expose severe publication-domain shift. Polymer-held-out study is future work.",
+    "BCPs class imbalance and absence of classes in held-out sets can destabilize macro-F1.",
+    "Concentration values in wt% and w/v% are NOT converted; unit is represented categorically.",
+    "SelfAssembly wfft_Period_nm is derived from SEM FFT; no image-derived measurements are used as inputs.",
+    "One random seed and one split cannot establish statistically stable generalization; repeat grouped splits before making transfer claims.",
+    "This is strictly a CPU supervised baseline; no Stage1 weights, PSMILES mappings or transformer features are used."
+  ],
+  "outputs": {
+    "json": "2_c_1_independent_baselines.json",
+    "png": "2_c_1_independent_baselines.png"
+  }
+}

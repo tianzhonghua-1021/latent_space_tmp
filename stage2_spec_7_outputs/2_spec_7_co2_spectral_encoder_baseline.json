@@ -1,0 +1,1843 @@
+{
+  "stage": "2_spec_7_spectral_encoder_baseline",
+  "target": "CO2",
+  "data_root": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\2_spec_stage1_reproduction",
+  "checkpoint": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\weight\\1r_a_polymer_encoder.pt",
+  "n_spectra": 833,
+  "n_polymers": 128,
+  "n_excluded_missing_smiles": 21,
+  "seeds": [
+    40,
+    42,
+    123,
+    2025,
+    2026
+  ],
+  "catboost_iterations": 400,
+  "neural_epochs_max": 100,
+  "neural_patience": 15,
+  "neural_lr": 0.0008,
+  "weight_decay": 0.01,
+  "batch_size": 64,
+  "inner_val_fraction": 0.2,
+  "spectral_mlp_pca_dim": 32,
+  "spectral_cnn_bins": 512,
+  "polymer_pca_dim": 16,
+  "pls_components": 12,
+  "bootstrap_n": 2000,
+  "bootstrap_seed": 20261110,
+  "encoder_audit": {
+    "checkpoint_path": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\weight\\1r_a_polymer_encoder.pt",
+    "checkpoint_sha256": "ef43577f2c26c47ea7a795319696b402e3430ff882a65c5fd3415f316e4b3b05",
+    "model_config": {
+      "vocab_size": 96,
+      "n_targets": 6,
+      "d_model": 128,
+      "heads": 4,
+      "layers": 2,
+      "ffn": 256,
+      "dropout": 0.15,
+      "max_len": 256
+    },
+    "sequence_mode": "wpsmiles",
+    "embedding_dim": 128,
+    "n_polymers": 128,
+    "proxy_encoding": "Bath SMILES lexical tokens used as proxy for pretrained WPSMILES sequences",
+    "attachment_mode": "indexed",
+    "raw_oov_tokens_before_attachment_conversion": 256,
+    "n_wildcards_converted": 256,
+    "n_missing_or_failed": 0,
+    "failed_polymer_ids": {},
+    "n_oov_polymers": 0,
+    "oov_tokens_total": 0,
+    "n_truncated_polymers": 0,
+    "truncated_polymer_ids": {},
+    "device": "cpu"
+  },
+  "invalid_morgan_polymer_ids": [],
+  "models": {
+    "B0_PCA_CATBOOST": "FTIR-PCA+CB",
+    "B1_PLS_RIDGE": "FTIR-PLS+Ridge",
+    "B2_FTIR_MORGAN": "FTIR+Morgan",
+    "B3_FTIR_POLYMER": "FTIR+Polymer",
+    "N0_MLP": "MLP spectrum",
+    "N1_CNN": "1D-CNN spectrum",
+    "N2_MLP_POLYMER": "MLP+Polymer",
+    "N3_CNN_POLYMER": "CNN+Polymer"
+  },
+  "runs": [
+    {
+      "seed": 40,
+      "model": "B0_PCA_CATBOOST",
+      "R2": 0.023794725143667095,
+      "MAE": 0.9724286248426326,
+      "RMSE": 1.5965585629631194,
+      "polymer_macro_MAE": 0.7212192545296308,
+      "lowest_10pct_MAE": 3.94518149347898
+    },
+    {
+      "seed": 40,
+      "model": "B1_PLS_RIDGE",
+      "R2": -0.0726667532199452,
+      "MAE": 1.0659369348866239,
+      "RMSE": 1.6735808140331452,
+      "polymer_macro_MAE": 0.7376024930704106,
+      "lowest_10pct_MAE": 3.9373584989559225
+    },
+    {
+      "seed": 40,
+      "model": "B2_FTIR_MORGAN",
+      "R2": 0.10979190867901834,
+      "MAE": 0.8687185867752525,
+      "RMSE": 1.5246145043636994,
+      "polymer_macro_MAE": 0.6601148746026606,
+      "lowest_10pct_MAE": 3.9013792218123933
+    },
+    {
+      "seed": 40,
+      "model": "B3_FTIR_POLYMER",
+      "R2": 0.11072240328913274,
+      "MAE": 0.9769546550182411,
+      "RMSE": 1.5238174904418005,
+      "polymer_macro_MAE": 0.7369656953575117,
+      "lowest_10pct_MAE": 3.6667758889194775
+    },
+    {
+      "seed": 40,
+      "model": "N0_MLP",
+      "R2": 0.1241924537606327,
+      "MAE": 0.9517545134618238,
+      "RMSE": 1.5122326825735268,
+      "polymer_macro_MAE": 0.719963785011343,
+      "lowest_10pct_MAE": 3.5040108768732714
+    },
+    {
+      "seed": 40,
+      "model": "N1_CNN",
+      "R2": 0.05294723280042346,
+      "MAE": 0.9325966547046066,
+      "RMSE": 1.5725387902160237,
+      "polymer_macro_MAE": 0.7662964058164725,
+      "lowest_10pct_MAE": 3.7832886080885237
+    },
+    {
+      "seed": 40,
+      "model": "N2_MLP_POLYMER",
+      "R2": 0.0922749886076567,
+      "MAE": 1.0404465511334406,
+      "RMSE": 1.5395416035245757,
+      "polymer_macro_MAE": 0.7796395533819696,
+      "lowest_10pct_MAE": 3.4695098277754246
+    },
+    {
+      "seed": 40,
+      "model": "N3_CNN_POLYMER",
+      "R2": 0.09841004583122637,
+      "MAE": 1.0095308113359232,
+      "RMSE": 1.5343301192106515,
+      "polymer_macro_MAE": 0.8232989098119747,
+      "lowest_10pct_MAE": 3.628158650363504
+    },
+    {
+      "seed": 42,
+      "model": "B0_PCA_CATBOOST",
+      "R2": 0.07753748230514079,
+      "MAE": 0.9607956221228764,
+      "RMSE": 1.5519890139220078,
+      "polymer_macro_MAE": 0.698593076179751,
+      "lowest_10pct_MAE": 3.7928145132412014
+    },
+    {
+      "seed": 42,
+      "model": "B1_PLS_RIDGE",
+      "R2": 0.09680298250614328,
+      "MAE": 1.0286232438530971,
+      "RMSE": 1.5356969644363168,
+      "polymer_macro_MAE": 0.7634617363694413,
+      "lowest_10pct_MAE": 3.258809847866103
+    },
+    {
+      "seed": 42,
+      "model": "B2_FTIR_MORGAN",
+      "R2": 0.22988196040080655,
+      "MAE": 0.8050330091903839,
+      "RMSE": 1.4180545141793484,
+      "polymer_macro_MAE": 0.6501074069920031,
+      "lowest_10pct_MAE": 3.554236620240763
+    },
+    {
+      "seed": 42,
+      "model": "B3_FTIR_POLYMER",
+      "R2": 0.1315054462840537,
+      "MAE": 0.9262734992279822,
+      "RMSE": 1.505905876652582,
+      "polymer_macro_MAE": 0.7058448427404438,
+      "lowest_10pct_MAE": 3.5640787007053225
+    },
+    {
+      "seed": 42,
+      "model": "N0_MLP",
+      "R2": -0.06168509777073994,
+      "MAE": 1.066827086345135,
+      "RMSE": 1.6649919540326945,
+      "polymer_macro_MAE": 0.8117482784303095,
+      "lowest_10pct_MAE": 3.859512676110528
+    },
+    {
+      "seed": 42,
+      "model": "N1_CNN",
+      "R2": 0.060769600813277425,
+      "MAE": 0.9825764996101369,
+      "RMSE": 1.5660309779869694,
+      "polymer_macro_MAE": 0.7409577095857118,
+      "lowest_10pct_MAE": 3.689968045788142
+    },
+    {
+      "seed": 42,
+      "model": "N2_MLP_POLYMER",
+      "R2": -0.05336098863494887,
+      "MAE": 1.1280395708896134,
+      "RMSE": 1.6584519507022497,
+      "polymer_macro_MAE": 0.8907225649367849,
+      "lowest_10pct_MAE": 3.559499460713263
+    },
+    {
+      "seed": 42,
+      "model": "N3_CNN_POLYMER",
+      "R2": 0.021164648679409925,
+      "MAE": 0.9945004921021077,
+      "RMSE": 1.5987078274387927,
+      "polymer_macro_MAE": 0.7570718536969537,
+      "lowest_10pct_MAE": 3.6068671374990267
+    },
+    {
+      "seed": 123,
+      "model": "B0_PCA_CATBOOST",
+      "R2": 0.1005040361274131,
+      "MAE": 0.9499699144724202,
+      "RMSE": 1.5325473020597409,
+      "polymer_macro_MAE": 0.6933010405578895,
+      "lowest_10pct_MAE": 3.825208988576004
+    },
+    {
+      "seed": 123,
+      "model": "B1_PLS_RIDGE",
+      "R2": 0.3129799466637424,
+      "MAE": 0.9533926118161836,
+      "RMSE": 1.3393651216862208,
+      "polymer_macro_MAE": 0.757895063413974,
+      "lowest_10pct_MAE": 3.013753080674717
+    },
+    {
+      "seed": 123,
+      "model": "B2_FTIR_MORGAN",
+      "R2": 0.1981215071077319,
+      "MAE": 0.8601695453018896,
+      "RMSE": 1.447000100030187,
+      "polymer_macro_MAE": 0.6478946446161236,
+      "lowest_10pct_MAE": 3.628889211927193
+    },
+    {
+      "seed": 123,
+      "model": "B3_FTIR_POLYMER",
+      "R2": 0.2506688968843659,
+      "MAE": 0.8697487935671104,
+      "RMSE": 1.3987856175763376,
+      "polymer_macro_MAE": 0.6884537279630095,
+      "lowest_10pct_MAE": 3.3554408343984363
+    },
+    {
+      "seed": 123,
+      "model": "N0_MLP",
+      "R2": 0.05921360959026245,
+      "MAE": 1.0128763608121947,
+      "RMSE": 1.5673276364435635,
+      "polymer_macro_MAE": 0.75041050681145,
+      "lowest_10pct_MAE": 3.6562246462750236
+    },
+    {
+      "seed": 123,
+      "model": "N1_CNN",
+      "R2": 0.003790313240062071,
+      "MAE": 1.0189517053076722,
+      "RMSE": 1.6128339568961596,
+      "polymer_macro_MAE": 0.8241102364372537,
+      "lowest_10pct_MAE": 3.7857158301861453
+    },
+    {
+      "seed": 123,
+      "model": "N2_MLP_POLYMER",
+      "R2": 0.12407797527661957,
+      "MAE": 1.0150830615064181,
+      "RMSE": 1.5123315127611285,
+      "polymer_macro_MAE": 0.8012738119388995,
+      "lowest_10pct_MAE": 3.3592915834226633
+    },
+    {
+      "seed": 123,
+      "model": "N3_CNN_POLYMER",
+      "R2": 0.05493401482205584,
+      "MAE": 1.0182557722850967,
+      "RMSE": 1.5708884428404795,
+      "polymer_macro_MAE": 0.8266944519563806,
+      "lowest_10pct_MAE": 3.630102064977985
+    },
+    {
+      "seed": 2025,
+      "model": "B0_PCA_CATBOOST",
+      "R2": 0.0958656386359027,
+      "MAE": 0.9700378698408441,
+      "RMSE": 1.5364936360525216,
+      "polymer_macro_MAE": 0.6971955737810387,
+      "lowest_10pct_MAE": 3.76633328081473
+    },
+    {
+      "seed": 2025,
+      "model": "B1_PLS_RIDGE",
+      "R2": 0.1645674371140079,
+      "MAE": 1.0167738547643905,
+      "RMSE": 1.4769642314009088,
+      "polymer_macro_MAE": 0.775244307696501,
+      "lowest_10pct_MAE": 3.210707757325031
+    },
+    {
+      "seed": 2025,
+      "model": "B2_FTIR_MORGAN",
+      "R2": 0.16135897420130407,
+      "MAE": 0.8672888178967167,
+      "RMSE": 1.4797976401537634,
+      "polymer_macro_MAE": 0.6319103688820711,
+      "lowest_10pct_MAE": 3.785461311049608
+    },
+    {
+      "seed": 2025,
+      "model": "B3_FTIR_POLYMER",
+      "R2": 0.2270367805948379,
+      "MAE": 0.8681639956613916,
+      "RMSE": 1.4206715808366273,
+      "polymer_macro_MAE": 0.6948438059119834,
+      "lowest_10pct_MAE": 3.40921616583848
+    },
+    {
+      "seed": 2025,
+      "model": "N0_MLP",
+      "R2": -0.021510909058858108,
+      "MAE": 1.012204773923048,
+      "RMSE": 1.633186505753465,
+      "polymer_macro_MAE": 0.7463556417263381,
+      "lowest_10pct_MAE": 4.087951212718518
+    },
+    {
+      "seed": 2025,
+      "model": "N1_CNN",
+      "R2": -0.08538555345433152,
+      "MAE": 1.1094119431931875,
+      "RMSE": 1.6834735479714709,
+      "polymer_macro_MAE": 0.8883472774394171,
+      "lowest_10pct_MAE": 3.901240554355834
+    },
+    {
+      "seed": 2025,
+      "model": "N2_MLP_POLYMER",
+      "R2": 0.001403812883924549,
+      "MAE": 1.0873948301097736,
+      "RMSE": 1.6147646379847753,
+      "polymer_macro_MAE": 0.8422169252010432,
+      "lowest_10pct_MAE": 3.730828858772056
+    },
+    {
+      "seed": 2025,
+      "model": "N3_CNN_POLYMER",
+      "R2": 0.09642935333600111,
+      "MAE": 1.001416407425839,
+      "RMSE": 1.5360145705864554,
+      "polymer_macro_MAE": 0.8410127484512248,
+      "lowest_10pct_MAE": 3.5918445806646653
+    },
+    {
+      "seed": 2026,
+      "model": "B0_PCA_CATBOOST",
+      "R2": 0.156493716609181,
+      "MAE": 0.9629997521247468,
+      "RMSE": 1.4840838512979777,
+      "polymer_macro_MAE": 0.7174895003928702,
+      "lowest_10pct_MAE": 3.6330791153244757
+    },
+    {
+      "seed": 2026,
+      "model": "B1_PLS_RIDGE",
+      "R2": 0.18567713819319598,
+      "MAE": 0.995656849750287,
+      "RMSE": 1.4581848851062034,
+      "polymer_macro_MAE": 0.7667273150164174,
+      "lowest_10pct_MAE": 3.2699285576936994
+    },
+    {
+      "seed": 2026,
+      "model": "B2_FTIR_MORGAN",
+      "R2": 0.21833316592606344,
+      "MAE": 0.8286183057986666,
+      "RMSE": 1.428647616883476,
+      "polymer_macro_MAE": 0.6458226186757157,
+      "lowest_10pct_MAE": 3.6328472304361625
+    },
+    {
+      "seed": 2026,
+      "model": "B3_FTIR_POLYMER",
+      "R2": 0.17040687770907081,
+      "MAE": 0.9213283809970005,
+      "RMSE": 1.4717933958710179,
+      "polymer_macro_MAE": 0.7079514008377094,
+      "lowest_10pct_MAE": 3.485365391536552
+    },
+    {
+      "seed": 2026,
+      "model": "N0_MLP",
+      "R2": 0.1181290399702335,
+      "MAE": 1.0306942596014605,
+      "RMSE": 1.517458417936085,
+      "polymer_macro_MAE": 0.8968644924114395,
+      "lowest_10pct_MAE": 3.560731448531462
+    },
+    {
+      "seed": 2026,
+      "model": "N1_CNN",
+      "R2": 0.09786887283572732,
+      "MAE": 0.9602606717590403,
+      "RMSE": 1.534790535533564,
+      "polymer_macro_MAE": 0.7915858237372958,
+      "lowest_10pct_MAE": 3.604534363519054
+    },
+    {
+      "seed": 2026,
+      "model": "N2_MLP_POLYMER",
+      "R2": 0.01482449288700205,
+      "MAE": 1.0651929109895462,
+      "RMSE": 1.6038770809769007,
+      "polymer_macro_MAE": 0.7913013189546815,
+      "lowest_10pct_MAE": 3.663595975094293
+    },
+    {
+      "seed": 2026,
+      "model": "N3_CNN_POLYMER",
+      "R2": -0.04225218814922749,
+      "MAE": 1.0960988398823721,
+      "RMSE": 1.6496837110231288,
+      "polymer_macro_MAE": 0.8795037092000885,
+      "lowest_10pct_MAE": 3.8762871606738734
+    }
+  ],
+  "summary": {
+    "B0_PCA_CATBOOST": {
+      "R2": {
+        "mean": 0.09083911976426093,
+        "sd": 0.04769980869007355
+      },
+      "MAE": {
+        "mean": 0.963246356680704,
+        "sd": 0.008842645687120067
+      },
+      "RMSE": {
+        "mean": 1.5403344732590736,
+        "sd": 0.040424315448309225
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.7055596890882361,
+        "sd": 0.012809263948963173
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.792523478287079,
+        "sd": 0.11234025125785692
+      }
+    },
+    "B1_PLS_RIDGE": {
+      "R2": {
+        "mean": 0.13747215025142887,
+        "sd": 0.1411322092856403
+      },
+      "MAE": {
+        "mean": 1.0120766990141166,
+        "sd": 0.04156383634421374
+      },
+      "RMSE": {
+        "mean": 1.496758403332559,
+        "sd": 0.12189621315387542
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.7601861831133488,
+        "sd": 0.014102615511855793
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.3381115485030946,
+        "sd": 0.35052629332375457
+      }
+    },
+    "B2_FTIR_MORGAN": {
+      "R2": {
+        "mean": 0.18349750326298486,
+        "sd": 0.048737900774418676
+      },
+      "MAE": {
+        "mean": 0.845965652992582,
+        "sd": 0.028064816484727775
+      },
+      "RMSE": {
+        "mean": 1.4596228751220948,
+        "sd": 0.04323673993549259
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.6471699827537147,
+        "sd": 0.010141437600529825
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.7005627190932238,
+        "sd": 0.1402398346756892
+      }
+    },
+    "B3_FTIR_POLYMER": {
+      "R2": {
+        "mean": 0.1780680809522922,
+        "sd": 0.06006460126600498
+      },
+      "MAE": {
+        "mean": 0.9124938648943453,
+        "sd": 0.04531941882216422
+      },
+      "RMSE": {
+        "mean": 1.464194792275673,
+        "sd": 0.053677391753702994
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.7068118945621316,
+        "sd": 0.01865303455878093
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.4961753962796536,
+        "sd": 0.12369354036310955
+      }
+    },
+    "N0_MLP": {
+      "R2": {
+        "mean": 0.04366781929830612,
+        "sd": 0.08309311869863317
+      },
+      "MAE": {
+        "mean": 1.0148713988287326,
+        "sd": 0.041667099346576
+      },
+      "RMSE": {
+        "mean": 1.579039439347867,
+        "sd": 0.06839640132541909
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.7850685408781761,
+        "sd": 0.070972953118898
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.7336861721017613,
+        "sd": 0.23979178141735769
+      }
+    },
+    "N1_CNN": {
+      "R2": {
+        "mean": 0.02599809324703175,
+        "sd": 0.07071107598021083
+      },
+      "MAE": {
+        "mean": 1.0007594949149285,
+        "sd": 0.06847127101317282
+      },
+      "RMSE": {
+        "mean": 1.5939335617208377,
+        "sd": 0.05724688211794633
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.8022594906032303,
+        "sd": 0.05712648493369799
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.7529494803875396,
+        "sd": 0.11177885196531567
+      }
+    },
+    "N2_MLP_POLYMER": {
+      "R2": {
+        "mean": 0.0358440562040508,
+        "sd": 0.07168536641735505
+      },
+      "MAE": {
+        "mean": 1.0672313849257584,
+        "sd": 0.04343164265435504
+      },
+      "RMSE": {
+        "mean": 1.5857933571899259,
+        "sd": 0.059121685302619235
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.8210308348826757,
+        "sd": 0.04553353137550754
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.55654514115554,
+        "sd": 0.14859974351485036
+      }
+    },
+    "N3_CNN_POLYMER": {
+      "R2": {
+        "mean": 0.04573717490389315,
+        "sd": 0.05868272149011852
+      },
+      "MAE": {
+        "mean": 1.0239604646062677,
+        "sd": 0.04129415239945594
+      },
+      "RMSE": {
+        "mean": 1.5779249342199015,
+        "sd": 0.048186485100477905
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.8255163346233244,
+        "sd": 0.04428805526815929
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.666651918835811,
+        "sd": 0.11825281823169342
+      }
+    }
+  },
+  "folds": [
+    {
+      "seed": 40,
+      "fold": 0,
+      "train_rows": 703,
+      "test_rows": 130,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 30,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 83,
+          "inner_valid_normalized_mse": 0.14868642389774323,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 588,
+          "valid_rows": 115
+        },
+        "N1_CNN": {
+          "best_epoch": 23,
+          "inner_valid_normalized_mse": 12.405426979064941,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 589,
+          "valid_rows": 114
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 11,
+          "inner_valid_normalized_mse": 0.21180765330791473,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 568,
+          "valid_rows": 135
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 2,
+          "inner_valid_normalized_mse": 0.21825067698955536,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 535,
+          "valid_rows": 168
+        }
+      }
+    },
+    {
+      "seed": 40,
+      "fold": 1,
+      "train_rows": 671,
+      "test_rows": 162,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 30,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 97,
+          "inner_valid_normalized_mse": 0.1675497442483902,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 570,
+          "valid_rows": 101
+        },
+        "N1_CNN": {
+          "best_epoch": 41,
+          "inner_valid_normalized_mse": 0.1551148146390915,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 574,
+          "valid_rows": 97
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 11,
+          "inner_valid_normalized_mse": 0.13536152243614197,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 546,
+          "valid_rows": 125
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 68,
+          "inner_valid_normalized_mse": 0.1572486162185669,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 509,
+          "valid_rows": 162
+        }
+      }
+    },
+    {
+      "seed": 40,
+      "fold": 2,
+      "train_rows": 678,
+      "test_rows": 155,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 28,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 7,
+          "inner_valid_normalized_mse": 0.34924739599227905,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 579,
+          "valid_rows": 99
+        },
+        "N1_CNN": {
+          "best_epoch": 51,
+          "inner_valid_normalized_mse": 0.4073670506477356,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 555,
+          "valid_rows": 123
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 35,
+          "inner_valid_normalized_mse": 0.10641708225011826,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 558,
+          "valid_rows": 120
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 58,
+          "inner_valid_normalized_mse": 0.10416515171527863,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 574,
+          "valid_rows": 104
+        }
+      }
+    },
+    {
+      "seed": 40,
+      "fold": 3,
+      "train_rows": 600,
+      "test_rows": 233,
+      "train_groups": 103,
+      "test_groups": 25,
+      "outer_group_overlap": 0,
+      "pca95_dim": 33,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 97,
+          "inner_valid_normalized_mse": 0.5724673271179199,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 489,
+          "valid_rows": 111
+        },
+        "N1_CNN": {
+          "best_epoch": 13,
+          "inner_valid_normalized_mse": 0.43843913078308105,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 504,
+          "valid_rows": 96
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 13,
+          "inner_valid_normalized_mse": 0.6449854969978333,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 422,
+          "valid_rows": 178
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 44,
+          "inner_valid_normalized_mse": 0.5883278846740723,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 495,
+          "valid_rows": 105
+        }
+      }
+    },
+    {
+      "seed": 40,
+      "fold": 4,
+      "train_rows": 680,
+      "test_rows": 153,
+      "train_groups": 103,
+      "test_groups": 25,
+      "outer_group_overlap": 0,
+      "pca95_dim": 29,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 12,
+          "inner_valid_normalized_mse": 0.17202065885066986,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 594,
+          "valid_rows": 86
+        },
+        "N1_CNN": {
+          "best_epoch": 1,
+          "inner_valid_normalized_mse": 0.3346317708492279,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 580,
+          "valid_rows": 100
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 35,
+          "inner_valid_normalized_mse": 0.2960015833377838,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 552,
+          "valid_rows": 128
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 2,
+          "inner_valid_normalized_mse": 0.3057430386543274,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 572,
+          "valid_rows": 108
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 0,
+      "train_rows": 678,
+      "test_rows": 155,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 29,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 7,
+          "inner_valid_normalized_mse": 0.23377089202404022,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 560,
+          "valid_rows": 118
+        },
+        "N1_CNN": {
+          "best_epoch": 59,
+          "inner_valid_normalized_mse": 0.2100304514169693,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 538,
+          "valid_rows": 140
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 48,
+          "inner_valid_normalized_mse": 0.10882844775915146,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 553,
+          "valid_rows": 125
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 55,
+          "inner_valid_normalized_mse": 0.15489596128463745,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 586,
+          "valid_rows": 92
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 1,
+      "train_rows": 656,
+      "test_rows": 177,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 30,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 99,
+          "inner_valid_normalized_mse": 8.866321563720703,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 514,
+          "valid_rows": 142
+        },
+        "N1_CNN": {
+          "best_epoch": 48,
+          "inner_valid_normalized_mse": 0.11427097022533417,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 568,
+          "valid_rows": 88
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 12,
+          "inner_valid_normalized_mse": 0.11475736647844315,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 518,
+          "valid_rows": 138
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 50,
+          "inner_valid_normalized_mse": 0.21213515102863312,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 517,
+          "valid_rows": 139
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 2,
+      "train_rows": 705,
+      "test_rows": 128,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 33,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 6,
+          "inner_valid_normalized_mse": 1.3744913339614868,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 554,
+          "valid_rows": 151
+        },
+        "N1_CNN": {
+          "best_epoch": 10,
+          "inner_valid_normalized_mse": 0.32156768441200256,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 536,
+          "valid_rows": 169
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 3,
+          "inner_valid_normalized_mse": 0.40554991364479065,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 530,
+          "valid_rows": 175
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 33,
+          "inner_valid_normalized_mse": 0.41637006402015686,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 562,
+          "valid_rows": 143
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 3,
+      "train_rows": 670,
+      "test_rows": 163,
+      "train_groups": 103,
+      "test_groups": 25,
+      "outer_group_overlap": 0,
+      "pca95_dim": 29,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 7,
+          "inner_valid_normalized_mse": 0.18270884454250336,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 591,
+          "valid_rows": 79
+        },
+        "N1_CNN": {
+          "best_epoch": 57,
+          "inner_valid_normalized_mse": 10.115215301513672,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 502,
+          "valid_rows": 168
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 1,
+          "inner_valid_normalized_mse": 0.4873601198196411,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 556,
+          "valid_rows": 114
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 5,
+          "inner_valid_normalized_mse": 0.18545478582382202,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 540,
+          "valid_rows": 130
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "fold": 4,
+      "train_rows": 623,
+      "test_rows": 210,
+      "train_groups": 103,
+      "test_groups": 25,
+      "outer_group_overlap": 0,
+      "pca95_dim": 30,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 24,
+          "inner_valid_normalized_mse": 0.10927809774875641,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 478,
+          "valid_rows": 145
+        },
+        "N1_CNN": {
+          "best_epoch": 24,
+          "inner_valid_normalized_mse": 0.15583528578281403,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 443,
+          "valid_rows": 180
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 18,
+          "inner_valid_normalized_mse": 0.18754999339580536,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 495,
+          "valid_rows": 128
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 23,
+          "inner_valid_normalized_mse": 14.949777603149414,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 503,
+          "valid_rows": 120
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "fold": 0,
+      "train_rows": 647,
+      "test_rows": 186,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 29,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 15,
+          "inner_valid_normalized_mse": 0.15114229917526245,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 533,
+          "valid_rows": 114
+        },
+        "N1_CNN": {
+          "best_epoch": 18,
+          "inner_valid_normalized_mse": 0.1425320953130722,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 529,
+          "valid_rows": 118
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 11,
+          "inner_valid_normalized_mse": 0.2591090500354767,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 514,
+          "valid_rows": 133
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 35,
+          "inner_valid_normalized_mse": 0.08860031515359879,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 542,
+          "valid_rows": 105
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "fold": 1,
+      "train_rows": 624,
+      "test_rows": 209,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 33,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 16,
+          "inner_valid_normalized_mse": 0.5998589992523193,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 496,
+          "valid_rows": 128
+        },
+        "N1_CNN": {
+          "best_epoch": 2,
+          "inner_valid_normalized_mse": 0.3244450092315674,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 502,
+          "valid_rows": 122
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 7,
+          "inner_valid_normalized_mse": 0.6754393577575684,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 464,
+          "valid_rows": 160
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 1,
+          "inner_valid_normalized_mse": 0.8911231160163879,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 447,
+          "valid_rows": 177
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "fold": 2,
+      "train_rows": 684,
+      "test_rows": 149,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 30,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 3,
+          "inner_valid_normalized_mse": 0.1579889953136444,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 540,
+          "valid_rows": 144
+        },
+        "N1_CNN": {
+          "best_epoch": 34,
+          "inner_valid_normalized_mse": 0.20359760522842407,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 520,
+          "valid_rows": 164
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 5,
+          "inner_valid_normalized_mse": 0.26525628566741943,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 613,
+          "valid_rows": 71
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 37,
+          "inner_valid_normalized_mse": 0.13837094604969025,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 574,
+          "valid_rows": 110
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "fold": 3,
+      "train_rows": 704,
+      "test_rows": 129,
+      "train_groups": 103,
+      "test_groups": 25,
+      "outer_group_overlap": 0,
+      "pca95_dim": 29,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 9,
+          "inner_valid_normalized_mse": 0.13491974771022797,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 480,
+          "valid_rows": 224
+        },
+        "N1_CNN": {
+          "best_epoch": 3,
+          "inner_valid_normalized_mse": 12.093208312988281,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 566,
+          "valid_rows": 138
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 10,
+          "inner_valid_normalized_mse": 0.3261861205101013,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 578,
+          "valid_rows": 126
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 24,
+          "inner_valid_normalized_mse": 0.10686452686786652,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 581,
+          "valid_rows": 123
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "fold": 4,
+      "train_rows": 673,
+      "test_rows": 160,
+      "train_groups": 103,
+      "test_groups": 25,
+      "outer_group_overlap": 0,
+      "pca95_dim": 29,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 46,
+          "inner_valid_normalized_mse": 0.2698155641555786,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 514,
+          "valid_rows": 159
+        },
+        "N1_CNN": {
+          "best_epoch": 39,
+          "inner_valid_normalized_mse": 0.3864884376525879,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 569,
+          "valid_rows": 104
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 58,
+          "inner_valid_normalized_mse": 0.48240604996681213,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 581,
+          "valid_rows": 92
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 1,
+          "inner_valid_normalized_mse": 0.18454189598560333,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 532,
+          "valid_rows": 141
+        }
+      }
+    },
+    {
+      "seed": 2025,
+      "fold": 0,
+      "train_rows": 626,
+      "test_rows": 207,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 29,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 14,
+          "inner_valid_normalized_mse": 0.15035435557365417,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 459,
+          "valid_rows": 167
+        },
+        "N1_CNN": {
+          "best_epoch": 1,
+          "inner_valid_normalized_mse": 0.3316235840320587,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 503,
+          "valid_rows": 123
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 19,
+          "inner_valid_normalized_mse": 0.10147801041603088,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 545,
+          "valid_rows": 81
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 43,
+          "inner_valid_normalized_mse": 0.2420448511838913,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 528,
+          "valid_rows": 98
+        }
+      }
+    },
+    {
+      "seed": 2025,
+      "fold": 1,
+      "train_rows": 732,
+      "test_rows": 101,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 30,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 1,
+          "inner_valid_normalized_mse": 0.29729682207107544,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 625,
+          "valid_rows": 107
+        },
+        "N1_CNN": {
+          "best_epoch": 1,
+          "inner_valid_normalized_mse": 0.24978524446487427,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 566,
+          "valid_rows": 166
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 1,
+          "inner_valid_normalized_mse": 0.22106656432151794,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 581,
+          "valid_rows": 151
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 31,
+          "inner_valid_normalized_mse": 0.5382536053657532,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 629,
+          "valid_rows": 103
+        }
+      }
+    },
+    {
+      "seed": 2025,
+      "fold": 2,
+      "train_rows": 643,
+      "test_rows": 190,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 33,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 5,
+          "inner_valid_normalized_mse": 2.2030937671661377,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 507,
+          "valid_rows": 136
+        },
+        "N1_CNN": {
+          "best_epoch": 6,
+          "inner_valid_normalized_mse": 0.4998546242713928,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 482,
+          "valid_rows": 161
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 90,
+          "inner_valid_normalized_mse": 0.4484378695487976,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 558,
+          "valid_rows": 85
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 2,
+          "inner_valid_normalized_mse": 1.2955657243728638,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 539,
+          "valid_rows": 104
+        }
+      }
+    },
+    {
+      "seed": 2025,
+      "fold": 3,
+      "train_rows": 689,
+      "test_rows": 144,
+      "train_groups": 103,
+      "test_groups": 25,
+      "outer_group_overlap": 0,
+      "pca95_dim": 29,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 34,
+          "inner_valid_normalized_mse": 0.263139933347702,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 573,
+          "valid_rows": 116
+        },
+        "N1_CNN": {
+          "best_epoch": 2,
+          "inner_valid_normalized_mse": 0.3229726254940033,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 554,
+          "valid_rows": 135
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 4,
+          "inner_valid_normalized_mse": 0.23346005380153656,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 498,
+          "valid_rows": 191
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 1,
+          "inner_valid_normalized_mse": 0.26508569717407227,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 598,
+          "valid_rows": 91
+        }
+      }
+    },
+    {
+      "seed": 2025,
+      "fold": 4,
+      "train_rows": 642,
+      "test_rows": 191,
+      "train_groups": 103,
+      "test_groups": 25,
+      "outer_group_overlap": 0,
+      "pca95_dim": 30,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 98,
+          "inner_valid_normalized_mse": 0.106393963098526,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 489,
+          "valid_rows": 153
+        },
+        "N1_CNN": {
+          "best_epoch": 11,
+          "inner_valid_normalized_mse": 14.048124313354492,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 503,
+          "valid_rows": 139
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 97,
+          "inner_valid_normalized_mse": 10.23029613494873,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 524,
+          "valid_rows": 118
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 2,
+          "inner_valid_normalized_mse": 0.1704118251800537,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 540,
+          "valid_rows": 102
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "fold": 0,
+      "train_rows": 716,
+      "test_rows": 117,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 29,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 1,
+          "inner_valid_normalized_mse": 0.2815284729003906,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 600,
+          "valid_rows": 116
+        },
+        "N1_CNN": {
+          "best_epoch": 29,
+          "inner_valid_normalized_mse": 0.1706552952528,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 621,
+          "valid_rows": 95
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 8,
+          "inner_valid_normalized_mse": 0.22721000015735626,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 556,
+          "valid_rows": 160
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 2,
+          "inner_valid_normalized_mse": 0.218626469373703,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 597,
+          "valid_rows": 119
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "fold": 1,
+      "train_rows": 557,
+      "test_rows": 276,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 32,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 9,
+          "inner_valid_normalized_mse": 3.1262123584747314,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 439,
+          "valid_rows": 118
+        },
+        "N1_CNN": {
+          "best_epoch": 8,
+          "inner_valid_normalized_mse": 0.6719646453857422,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 411,
+          "valid_rows": 146
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 97,
+          "inner_valid_normalized_mse": 0.9456260204315186,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 430,
+          "valid_rows": 127
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 12,
+          "inner_valid_normalized_mse": 0.45669618248939514,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 429,
+          "valid_rows": 128
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "fold": 2,
+      "train_rows": 714,
+      "test_rows": 119,
+      "train_groups": 102,
+      "test_groups": 26,
+      "outer_group_overlap": 0,
+      "pca95_dim": 30,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 6,
+          "inner_valid_normalized_mse": 0.26009559631347656,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 514,
+          "valid_rows": 200
+        },
+        "N1_CNN": {
+          "best_epoch": 6,
+          "inner_valid_normalized_mse": 0.17522931098937988,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 529,
+          "valid_rows": 185
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 6,
+          "inner_valid_normalized_mse": 0.26120832562446594,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 583,
+          "valid_rows": 131
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 13,
+          "inner_valid_normalized_mse": 0.2249915599822998,
+          "train_groups": 81,
+          "valid_groups": 21,
+          "train_rows": 586,
+          "valid_rows": 128
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "fold": 3,
+      "train_rows": 663,
+      "test_rows": 170,
+      "train_groups": 103,
+      "test_groups": 25,
+      "outer_group_overlap": 0,
+      "pca95_dim": 30,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 29,
+          "inner_valid_normalized_mse": 0.35777193307876587,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 533,
+          "valid_rows": 130
+        },
+        "N1_CNN": {
+          "best_epoch": 22,
+          "inner_valid_normalized_mse": 0.3686784505844116,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 558,
+          "valid_rows": 105
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 16,
+          "inner_valid_normalized_mse": 12.75550365447998,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 517,
+          "valid_rows": 146
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 8,
+          "inner_valid_normalized_mse": 0.19096451997756958,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 524,
+          "valid_rows": 139
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "fold": 4,
+      "train_rows": 682,
+      "test_rows": 151,
+      "train_groups": 103,
+      "test_groups": 25,
+      "outer_group_overlap": 0,
+      "pca95_dim": 30,
+      "mlp_dim": 32,
+      "cnn_bins": 512,
+      "neural": {
+        "N0_MLP": {
+          "best_epoch": 81,
+          "inner_valid_normalized_mse": 5.6056952476501465,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 442,
+          "valid_rows": 240
+        },
+        "N1_CNN": {
+          "best_epoch": 10,
+          "inner_valid_normalized_mse": 0.14789244532585144,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 527,
+          "valid_rows": 155
+        },
+        "N2_MLP_POLYMER": {
+          "best_epoch": 7,
+          "inner_valid_normalized_mse": 0.09374643862247467,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 559,
+          "valid_rows": 123
+        },
+        "N3_CNN_POLYMER": {
+          "best_epoch": 46,
+          "inner_valid_normalized_mse": 0.3433363437652588,
+          "train_groups": 82,
+          "valid_groups": 21,
+          "train_rows": 589,
+          "valid_rows": 93
+        }
+      }
+    }
+  ],
+  "paired_bootstrap": {
+    "MLP_vs_PCA_CB": {
+      "candidate": "N0_MLP",
+      "reference": "B0_PCA_CATBOOST",
+      "macro_MAE_improvement": -0.07950885178993995,
+      "ci95": [
+        -0.1249341966323842,
+        -0.03163739851093486
+      ],
+      "bootstrap_fraction_positive": 0.0,
+      "n_polymer_clusters": 128
+    },
+    "CNN_vs_PCA_CB": {
+      "candidate": "N1_CNN",
+      "reference": "B0_PCA_CATBOOST",
+      "macro_MAE_improvement": -0.09669980151499412,
+      "ci95": [
+        -0.15208524405564938,
+        -0.04172676460482616
+      ],
+      "bootstrap_fraction_positive": 0.002,
+      "n_polymer_clusters": 128
+    },
+    "MLP_fusion_vs_MLP": {
+      "candidate": "N2_MLP_POLYMER",
+      "reference": "N0_MLP",
+      "macro_MAE_improvement": -0.0359622940044997,
+      "ci95": [
+        -0.08244679375801077,
+        0.010601703303842943
+      ],
+      "bootstrap_fraction_positive": 0.065,
+      "n_polymer_clusters": 128
+    },
+    "CNN_fusion_vs_CNN": {
+      "candidate": "N3_CNN_POLYMER",
+      "reference": "N1_CNN",
+      "macro_MAE_improvement": -0.02325684402009428,
+      "ci95": [
+        -0.059081729461009744,
+        0.015075753962209408
+      ],
+      "bootstrap_fraction_positive": 0.118,
+      "n_polymer_clusters": 128
+    },
+    "MLP_fusion_vs_FTIR_Morgan": {
+      "candidate": "N2_MLP_POLYMER",
+      "reference": "B2_FTIR_MORGAN",
+      "macro_MAE_improvement": -0.1738608521289609,
+      "ci95": [
+        -0.23405528664793765,
+        -0.11292390949131542
+      ],
+      "bootstrap_fraction_positive": 0.0,
+      "n_polymer_clusters": 128
+    },
+    "CNN_fusion_vs_FTIR_Morgan": {
+      "candidate": "N3_CNN_POLYMER",
+      "reference": "B2_FTIR_MORGAN",
+      "macro_MAE_improvement": -0.17834635186960968,
+      "ci95": [
+        -0.23802015120569497,
+        -0.11731526634291096
+      ],
+      "bootstrap_fraction_positive": 0.0,
+      "n_polymer_clusters": 128
+    }
+  },
+  "protocol": "5-fold held-out-polymer outer CV per seed; inner train-only group validation for neural early stopping; no outer-test labels used in fitting/scaling/stopping; all preprocessing fitted on outer train only; frozen Stage1 embedding",
+  "warnings": [
+    "CNN and MLP learn CO2-regression representations; this is supervised spectral encoder BASELINE, not independent self-supervised pretraining.",
+    "Outer-train scalers/PCA include the inner validation features without labels; inner validation remains label-disjoint from gradient training.",
+    "Neural models train on inner-training subset without refitting after early stopping; compare with full-outer-train CatBoost cautiously.",
+    "Spectral bins are linearly resampled by Stage3, then uniformly downsampled to cnn-bins; verify spectral axis/orientation before physical peak interpretation.",
+    "Polymer SMILES are only a lexical proxy for pretrained WPSMILES; semantics of chain attachments have not been fully verified.",
+    "Bootstrap CIs condition on existing OOF predictions and do not include retraining variability or selection across repeated experiments.",
+    "Repeated spectra are correlated within polymer and may overweight high-replicate polymers in per-row training; polymer-macro MAE handles evaluation only."
+  ],
+  "environment": {
+    "python": "3.11.18",
+    "torch": "2.15.0+cpu",
+    "device": "cpu"
+  }
+}

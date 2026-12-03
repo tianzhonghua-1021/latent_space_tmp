@@ -1,0 +1,12 @@
+{
+  "workbook_sha256": "5e6cf0d77a7d42a0d8a846850589bd5f7546c25790909c8b4f6947c700a10b38",
+  "diblock_csv_sha256": "f4b3b88dd72b7ea277fe4a238af6aa858ea5086d7a8f986d7895d4caf6c9df0d",
+  "diblock_rows": 5386,
+  "diblock_columns": 151,
+  "other_sheet_rows": {
+    "triblock": 11,
+    "tetrablock": 5,
+    "hexablock": 5,
+    "undecablock": 1
+  }
+}

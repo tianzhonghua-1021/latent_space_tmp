@@ -1,0 +1,1392 @@
+{
+  "workbook_rows": 5386,
+  "workbook_columns": 151,
+  "other_sheet_rows": {
+    "triblock": 11,
+    "tetrablock": 5,
+    "hexablock": 5,
+    "undecablock": 1
+  },
+  "column_profile": {
+    "ind": {
+      "dtype": "int64",
+      "non_null": 5386,
+      "unique": 5386,
+      "numeric_valid": 5386,
+      "min": 0.0,
+      "max": 5385.0
+    },
+    "ORCID": {
+      "dtype": "object",
+      "non_null": 5386,
+      "unique": 64,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "DOI": {
+      "dtype": "object",
+      "non_null": 5386,
+      "unique": 111,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "phase1": {
+      "dtype": "object",
+      "non_null": 5386,
+      "unique": 14,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "phase2": {
+      "dtype": "object",
+      "non_null": 939,
+      "unique": 8,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "phase_method": {
+      "dtype": "object",
+      "non_null": 4768,
+      "unique": 4,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "T": {
+      "dtype": "float64",
+      "non_null": 5386,
+      "unique": 2792,
+      "numeric_valid": 5386,
+      "min": -48.0,
+      "max": 340.0
+    },
+    "T_meas": {
+      "dtype": "float64",
+      "non_null": 5245,
+      "unique": 2792,
+      "numeric_valid": 5245,
+      "min": -48.0,
+      "max": 340.0
+    },
+    "T_anneal": {
+      "dtype": "float64",
+      "non_null": 41,
+      "unique": 9,
+      "numeric_valid": 41,
+      "min": 30.0,
+      "max": 200.0
+    },
+    "T_alt": {
+      "dtype": "float64",
+      "non_null": 100,
+      "unique": 1,
+      "numeric_valid": 100,
+      "min": 25.0,
+      "max": 25.0
+    },
+    "T_describe": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "notes": {
+      "dtype": "object",
+      "non_null": 411,
+      "unique": 387,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "BigSMILES": {
+      "dtype": "object",
+      "non_null": 5386,
+      "unique": 81,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn": {
+      "dtype": "float64",
+      "non_null": 5386,
+      "unique": 463,
+      "numeric_valid": 5386,
+      "min": 1020.0,
+      "max": 1030000.0
+    },
+    "Mn_method": {
+      "dtype": "object",
+      "non_null": 38,
+      "unique": 3,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw": {
+      "dtype": "float64",
+      "non_null": 2383,
+      "unique": 343,
+      "numeric_valid": 2383,
+      "min": 1590.0,
+      "max": 1668600.0
+    },
+    "Mw_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D": {
+      "dtype": "float64",
+      "non_null": 2383,
+      "unique": 49,
+      "numeric_valid": 2383,
+      "min": 0.8849144634525661,
+      "max": 1.74
+    },
+    "D_method": {
+      "dtype": "object",
+      "non_null": 12,
+      "unique": 2,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N": {
+      "dtype": "float64",
+      "non_null": 759,
+      "unique": 87,
+      "numeric_valid": 759,
+      "min": 24.1,
+      "max": 1020.0
+    },
+    "N_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "name1": {
+      "dtype": "object",
+      "non_null": 5386,
+      "unique": 28,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn1": {
+      "dtype": "float64",
+      "non_null": 3,
+      "unique": 3,
+      "numeric_valid": 3,
+      "min": 20200.0,
+      "max": 52000.0
+    },
+    "Mn1_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw1": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw1_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D1": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D1_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N1": {
+      "dtype": "float64",
+      "non_null": 2,
+      "unique": 2,
+      "numeric_valid": 2,
+      "min": 79.0,
+      "max": 519.0
+    },
+    "N1_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f1": {
+      "dtype": "float64",
+      "non_null": 5386,
+      "unique": 288,
+      "numeric_valid": 5386,
+      "min": 0.06,
+      "max": 0.92
+    },
+    "f1_method": {
+      "dtype": "object",
+      "non_null": 36,
+      "unique": 2,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f_tot1": {
+      "dtype": "float64",
+      "non_null": 5386,
+      "unique": 288,
+      "numeric_valid": 5386,
+      "min": 0.06,
+      "max": 0.92
+    },
+    "f_tot1_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "w1": {
+      "dtype": "float64",
+      "non_null": 334,
+      "unique": 70,
+      "numeric_valid": 334,
+      "min": 0.082,
+      "max": 0.89
+    },
+    "w1_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "rho1": {
+      "dtype": "float64",
+      "non_null": 660,
+      "unique": 10,
+      "numeric_valid": 660,
+      "min": 0.97,
+      "max": 1.3
+    },
+    "rho1_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "name2": {
+      "dtype": "object",
+      "non_null": 5386,
+      "unique": 34,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn2": {
+      "dtype": "float64",
+      "non_null": 14,
+      "unique": 14,
+      "numeric_valid": 14,
+      "min": 4766.355140186915,
+      "max": 143308.27067669173
+    },
+    "Mn2_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw2": {
+      "dtype": "float64",
+      "non_null": 11,
+      "unique": 11,
+      "numeric_valid": 11,
+      "min": 5100.0,
+      "max": 190600.0
+    },
+    "Mw2_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D2": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D2_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N2": {
+      "dtype": "float64",
+      "non_null": 2,
+      "unique": 2,
+      "numeric_valid": 2,
+      "min": 62.0,
+      "max": 107.0
+    },
+    "N2_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f2": {
+      "dtype": "float64",
+      "non_null": 5386,
+      "unique": 288,
+      "numeric_valid": 5386,
+      "min": 0.0799999999999999,
+      "max": 0.94
+    },
+    "f2_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f_tot2": {
+      "dtype": "float64",
+      "non_null": 5386,
+      "unique": 288,
+      "numeric_valid": 5386,
+      "min": 0.0799999999999999,
+      "max": 0.94
+    },
+    "f_tot2_method": {
+      "dtype": "float64",
+      "non_null": 1,
+      "unique": 1,
+      "numeric_valid": 1,
+      "min": 0.83,
+      "max": 0.83
+    },
+    "w2": {
+      "dtype": "float64",
+      "non_null": 333,
+      "unique": 69,
+      "numeric_valid": 333,
+      "min": 0.1099999999999999,
+      "max": 0.918
+    },
+    "w2_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "rho2": {
+      "dtype": "float64",
+      "non_null": 660,
+      "unique": 16,
+      "numeric_valid": 660,
+      "min": 0.856,
+      "max": 1.3
+    },
+    "rho2_method": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Tstd": {
+      "dtype": "float64",
+      "non_null": 8,
+      "unique": 1,
+      "numeric_valid": 8,
+      "min": 2.0,
+      "max": 2.0
+    },
+    "measstd": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "annealstd": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Taltstd": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mnstd": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mwstd": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Dstd": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Nstd": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn1std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw1std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D1std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N1std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f1std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "ftot1std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "w1std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "rho1std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn2std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw2std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D2std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N2std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f2std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "ftot2std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "w2std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "rho2std": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Tse": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "measse": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "annealse": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Taltse": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mnse": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mwse": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Dse": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Nse": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn1se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw1se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D1se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N1se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f1se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "ftot1se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "w1se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "rho1se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn2se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw2se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D2se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N2se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f2se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "ftot2se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "w2se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "rho2se": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Tunc": {
+      "dtype": "float64",
+      "non_null": 15,
+      "unique": 3,
+      "numeric_valid": 15,
+      "min": 1.0,
+      "max": 5.0
+    },
+    "Tdesc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "measunc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "measdesc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "annealunc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "annealdesc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Taltunc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Taltdesc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mnunc": {
+      "dtype": "float64",
+      "non_null": 12,
+      "unique": 1,
+      "numeric_valid": 12,
+      "min": 8.0,
+      "max": 8.0
+    },
+    "Mndesc": {
+      "dtype": "object",
+      "non_null": 12,
+      "unique": 1,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mwunc": {
+      "dtype": "float64",
+      "non_null": 12,
+      "unique": 1,
+      "numeric_valid": 12,
+      "min": 5.0,
+      "max": 5.0
+    },
+    "Mwdesc": {
+      "dtype": "object",
+      "non_null": 12,
+      "unique": 1,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Dunc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Ddesc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Nunc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Ndesc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn1unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn1desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw1unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw1desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D1unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D1desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N1unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N1desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f1unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f1desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "ftot1unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "ftot1desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "w1unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "w1desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "rho1unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "rho1desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn2unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mn2desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw2unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "Mw2desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D2unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "D2desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N2unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "N2desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f2unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "f2desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "ftot2unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "ftot2desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "w2unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "w2desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "rho2unc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    },
+    "rho2desc": {
+      "dtype": "float64",
+      "non_null": 0,
+      "unique": 0,
+      "numeric_valid": 0,
+      "min": null,
+      "max": null
+    }
+  },
+  "phase_counts": {
+    "lamellar": 2758,
+    "cylinder": 971,
+    "gyroid": 666,
+    "disordered": 408,
+    "hpl": 299,
+    "pl": 116,
+    "sphere": 109,
+    "hml": 32,
+    "fddd": 13,
+    "sigma": 11,
+    "h(m/p)l": 1,
+    "tetrapod": 1,
+    "spherulite": 1
+  },
+  "phase_group_counts": {
+    "cylinder": 29,
+    "disordered": 32,
+    "fddd": 1,
+    "gyroid": 12,
+    "h(m/p)l": 1,
+    "hml": 1,
+    "hpl": 7,
+    "lamellar": 41,
+    "pl": 4,
+    "sigma": 2,
+    "sphere": 19,
+    "spherulite": 1,
+    "tetrapod": 1
+  },
+  "phase2_non_null": 939,
+  "phase2_counts": {
+    "disordered": 540,
+    "gyroid": 188,
+    "hpl": 89,
+    "cylinder": 62,
+    "pl": 30,
+    "sphere": 16,
+    "hml": 9,
+    "fddd": 5
+  },
+  "phase_method_counts": {
+    "rheology": 4484,
+    "missing": 618,
+    "SAXS": 258,
+    "TEM": 16,
+    "SANS": 10
+  },
+  "phase_method_by_phase": {
+    "SANS": {
+      "cylinder": 0,
+      "disordered": 0,
+      "fddd": 0,
+      "gyroid": 0,
+      "h(m/p)l": 0,
+      "hml": 0,
+      "hpl": 0,
+      "lamellar": 10,
+      "pl": 0,
+      "sigma": 0,
+      "sphere": 0,
+      "spherulite": 0,
+      "tetrapod": 0
+    },
+    "SAXS": {
+      "cylinder": 42,
+      "disordered": 44,
+      "fddd": 13,
+      "gyroid": 15,
+      "h(m/p)l": 1,
+      "hml": 2,
+      "hpl": 3,
+      "lamellar": 116,
+      "pl": 7,
+      "sigma": 0,
+      "sphere": 15,
+      "spherulite": 0,
+      "tetrapod": 0
+    },
+    "TEM": {
+      "cylinder": 1,
+      "disordered": 7,
+      "fddd": 0,
+      "gyroid": 0,
+      "h(m/p)l": 0,
+      "hml": 0,
+      "hpl": 0,
+      "lamellar": 8,
+      "pl": 0,
+      "sigma": 0,
+      "sphere": 0,
+      "spherulite": 0,
+      "tetrapod": 0
+    },
+    "missing": {
+      "cylinder": 108,
+      "disordered": 74,
+      "fddd": 0,
+      "gyroid": 40,
+      "h(m/p)l": 0,
+      "hml": 0,
+      "hpl": 16,
+      "lamellar": 331,
+      "pl": 4,
+      "sigma": 2,
+      "sphere": 41,
+      "spherulite": 1,
+      "tetrapod": 1
+    },
+    "rheology": {
+      "cylinder": 820,
+      "disordered": 283,
+      "fddd": 0,
+      "gyroid": 611,
+      "h(m/p)l": 0,
+      "hml": 30,
+      "hpl": 280,
+      "lamellar": 2293,
+      "pl": 105,
+      "sigma": 9,
+      "sphere": 53,
+      "spherulite": 0,
+      "tetrapod": 0
+    }
+  },
+  "unique_bigsmiles": 81,
+  "unique_chemical_groups": 54,
+  "parsed_rows": 5384,
+  "parse_failures": [
+    {
+      "BigSMILES": "[Si]15(O[Si]2(O[Si]4(O[Si]3(O[Si](O[Si](O1)(O[Si](O2)(O3)CCS)CCS)(O[Si](O4)(O5)CCS)CCS)CCS)CCS)CCS)CCS",
+      "reason": "expected exactly two non-nested BigSMILES blocks",
+      "rows": 1
+    },
+    {
+      "BigSMILES": "{[]C1(CC(C(C1)C(=O)OCC)C(=O)OCC)(C=[$])C=[$][$]}{[$]C1(CC(C(C1)C(=O)O[#A])C(=O)O[#A])(C=[$])C=[$][]}.{#A=CCC(C)CCCC(C)CCCC(C)C",
+      "reason": "expected exactly two non-nested BigSMILES blocks",
+      "rows": 1
+    }
+  ],
+  "duplicate_keys": 34,
+  "conflicting_keys": 3,
+  "conflicting_rows": 6,
+  "t_meas_matches_t": 5245,
+  "t_meas_non_null": 5245,
+  "temperature_interpretation": "T equals every non-missing T_meas; use T as measurement condition. Header does not state units.",
+  "fraction_sum_max_error": 4.440892098500626e-16,
+  "stage1_checkpoint_best_epoch": 60,
+  "stage1_encoder_shape_check": [
+    2,
+    128
+  ],
+  "adapter": {
+    "version": 1,
+    "projection": "connector-stripped repeat units; raw syntax and connector tokens retained separately",
+    "old_vocab_size": 186,
+    "new_tokens": {
+      "[C@@H]": 1,
+      "[C@H]": 1
+    },
+    "unknown_token_rate": 0.0005755395683453237,
+    "max_block_tokens": 64,
+    "truncated_unique_blocks": 0,
+    "block_token_length_percentiles": [
+      7.0,
+      17.0,
+      36.900000000000034,
+      54.0,
+      57.87000000000006,
+      64.0
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "Cp": {
+    "n_train": 31095,
+    "mean_train": 2734.724792280733,
+    "std_train": 463.26131098817444,
+    "median_train": 2690.0263516878103
+  },
+  "Cv": {
+    "n_train": 1413,
+    "mean_train": 1.1161853669086352,
+    "std_train": 0.15819610987141128,
+    "median_train": 1.1000319146658841
+  },
+  "Rg": {
+    "n_train": 31095,
+    "mean_train": 17.905372962446034,
+    "std_train": 7.534257103113902,
+    "median_train": 15.240124730000009
+  },
+  "density": {
+    "n_train": 31095,
+    "mean_train": 1.2222350680175142,
+    "std_train": 0.1322581495508234,
+    "median_train": 1.2251892380499998
+  },
+  "refractive_index": {
+    "n_train": 29802,
+    "mean_train": 1.5650285255816954,
+    "std_train": 0.11618910915386466,
+    "median_train": 1.5645234149259222
+  },
+  "Tg_K": {
+    "n_train": 5945,
+    "mean_train": 417.20861648444065,
+    "std_train": 112.71914760506178,
+    "median_train": 409.15
+  }
+}

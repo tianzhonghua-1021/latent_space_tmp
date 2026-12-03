@@ -1,0 +1,568 @@
+{
+  "stage": "2D.6-A",
+  "created_utc": "2026-11-08T00:58:39.527980+00:00",
+  "run": {
+    "seed": 42,
+    "device": "cpu",
+    "quick": false,
+    "stage1_checkpoint": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\20261107_075817_seed42_original\\1_3_P2_MD5_256_best.pt",
+    "stage1_sha256": "bea6f33b130e0d79d857c90068fed6428638d8384c472d483f7e28c366135318"
+  },
+  "target": {
+    "path": "D:\\TJU\\Automatic experiment\\DIRL-BO\\PEDOT_PSS_dataset.csv",
+    "sha256": "aa3c01a5e37297e8f9f79285c6a031273ef8e55a9229c23b43f4cf40a8dd50ea",
+    "total_rows": 75,
+    "used_rows": 75,
+    "used_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "process_columns": [
+      "DMSO concentration (Vol%)",
+      "EG concentration (Vol%)",
+      "Coating speed (mm/sec)",
+      "Coating temperature (Celsius)",
+      "Post-processing solvent No.",
+      "Post coating speed (mm/sec)",
+      "Post coating temperature (Celsius)"
+    ],
+    "process_coverage": {
+      "DMSO concentration (Vol%)": 1.0,
+      "EG concentration (Vol%)": 1.0,
+      "Coating speed (mm/sec)": 1.0,
+      "Coating temperature (Celsius)": 1.0,
+      "Post-processing solvent No.": 1.0,
+      "Post coating speed (mm/sec)": 1.0,
+      "Post coating temperature (Celsius)": 1.0
+    },
+    "conductivity_and_coverage_labels_accessed": false,
+    "selection_mode": "full_target_unlabeled_transductive"
+  },
+  "sources": {
+    "BCPs": {
+      "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\BCPs.xlsx",
+      "sha256": "5e6cf0d77a7d42a0d8a846850589bd5f7546c25790909c8b4f6947c700a10b38"
+    },
+    "SelfAssembly": {
+      "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\Enabling data-driven design of block copolymer self-assembly - Database.csv",
+      "sha256": "6b34775b4cfb7d0d051d056be2d16165fe149ec48657ef602bb1f1dc1a1b3c69"
+    },
+    "SpinDB": {
+      "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\Cogni-e-SpinDB 1.0.csv",
+      "sha256": "6df5198653b7dfad83dd002fc582cc84de137a7aea45366ae349cdcd209a7dc5"
+    }
+  },
+  "stage1": {
+    "representation_dim": 128,
+    "source_units": 62,
+    "tokenization_issues": {
+      "*C=CC1CC(*)C2C[N](C(C)(C)C)[Sn]([Cl])([Cl])[N](C(C)(C)C)CC12": {
+        "origin": "BCPs",
+        "truncated": false,
+        "oov": [
+          "[Cl]"
+        ],
+        "n_tokens": 52
+      },
+      "*C[C@@H](C)C[C@@H](*)C": {
+        "origin": "BCPs",
+        "truncated": false,
+        "oov": [
+          "[C@@H]"
+        ],
+        "n_tokens": 17
+      }
+    }
+  },
+  "pedot_structural_proxy": {
+    "PEDOT": {
+      "supplied": false,
+      "tokenized": false
+    },
+    "PSS": {
+      "supplied": false,
+      "tokenized": false
+    },
+    "available": false,
+    "reason": "Both PEDOT and PSS candidate PSMILES must tokenize",
+    "target_repeat_units_assumed_unvalidated": true
+  },
+  "semantic_category_importance": {
+    "composition": 0.17999999999999997,
+    "solvent": 0.19999999999999996,
+    "temperature": 0.21999999999999995,
+    "processing_rate": 0.19999999999999996,
+    "time": 0.039999999999999994,
+    "surface": 0.039999999999999994,
+    "electric_field": 0.039999999999999994,
+    "environment": 0.039999999999999994,
+    "molecular_weight": 0.039999999999999994
+  },
+  "process_semantic_audit": {
+    "BCPs": {
+      "category_alignment": {
+        "composition": 1.0,
+        "solvent": 0.0,
+        "temperature": 0.65,
+        "processing_rate": 0.0,
+        "time": 0.0,
+        "surface": 0.0,
+        "electric_field": 0.0,
+        "environment": 0.0,
+        "molecular_weight": 0.0
+      },
+      "score": 0.32299999999999995,
+      "caution": "Semantic overlap is a user-auditable heuristic; e.g. electrospinning rpm is not coating mm/sec."
+    },
+    "SelfAssembly": {
+      "category_alignment": {
+        "composition": 0.5,
+        "solvent": 1.0,
+        "temperature": 1.0,
+        "processing_rate": 0.0,
+        "time": 0.0,
+        "surface": 0.0,
+        "electric_field": 0.0,
+        "environment": 0.0,
+        "molecular_weight": 0.0
+      },
+      "score": 0.5099999999999999,
+      "caution": "Semantic overlap is a user-auditable heuristic; e.g. electrospinning rpm is not coating mm/sec."
+    },
+    "SpinDB": {
+      "category_alignment": {
+        "composition": 1.0,
+        "solvent": 1.0,
+        "temperature": 1.0,
+        "processing_rate": 0.5,
+        "time": 0.0,
+        "surface": 0.0,
+        "electric_field": 0.0,
+        "environment": 0.0,
+        "molecular_weight": 0.0
+      },
+      "score": 0.6999999999999998,
+      "caution": "Semantic overlap is a user-auditable heuristic; e.g. electrospinning rpm is not coating mm/sec."
+    }
+  },
+  "temperature_celsius_range_overlap": {
+    "BCPs": {
+      "available": false,
+      "reason": "Source T units not certified in BCPs",
+      "target_coverage": null
+    },
+    "SelfAssembly": {
+      "available": true,
+      "source_p05_p95": [
+        190.0,
+        310.0
+      ],
+      "target_p05_p95": [
+        60.0,
+        95.0
+      ],
+      "target_coverage": 0.0
+    },
+    "SpinDB": {
+      "available": true,
+      "source_p05_p95": [
+        20.0,
+        27.0
+      ],
+      "target_p05_p95": [
+        60.0,
+        95.0
+      ],
+      "target_coverage": 0.0
+    }
+  },
+  "source_structure_reliability": {
+    "BCPs": {
+      "groups_with_structure": 53,
+      "total_groups": 55,
+      "coverage_block_A": 0.9975596070289612,
+      "coverage_block_B": 0.9994368553161621,
+      "effective_rank": 8.845930713331564,
+      "top5_variance_fraction": 0.8055748903888538
+    },
+    "SelfAssembly": {
+      "groups_with_structure": 217,
+      "total_groups": 217,
+      "coverage_block_A": 1.0,
+      "coverage_block_B": 0.9324556589126587,
+      "effective_rank": 1.0000000003864113,
+      "top5_variance_fraction": 0.9999999999990948
+    },
+    "SpinDB": {
+      "groups_with_structure": 46,
+      "total_groups": 54,
+      "coverage_block_A": 0.877734899520874,
+      "coverage_block_B": 0.0,
+      "effective_rank": 1.878141338646503,
+      "top5_variance_fraction": 0.9999999999998704
+    }
+  },
+  "source_reliability_scores": {
+    "BCPs": {
+      "coverage_component": 0.9975596070289612,
+      "rank_component": 0.9537773689361377,
+      "score": 0.9756684879825495
+    },
+    "SelfAssembly": {
+      "coverage_component": 1.0,
+      "rank_component": 0.2890648263984609,
+      "score": 0.6445324131992305
+    },
+    "SpinDB": {
+      "coverage_component": 0.877734899520874,
+      "rank_component": 0.44086358952979876,
+      "score": 0.6592992445253364
+    }
+  },
+  "target_polymer_to_sources": null,
+  "selected_weight_formula": {
+    "coefficients": {
+      "polymer": 0.0,
+      "process": 0.7,
+      "reliability": 0.3
+    },
+    "softmax_temperature": 0.5,
+    "score_inputs": {
+      "BCPs": {
+        "polymer": null,
+        "process": 0.32299999999999995,
+        "reliability": 0.9756684879825495,
+        "raw_semantic_score": 0.32299999999999995,
+        "temperature_overlap": {
+          "available": false,
+          "reason": "Source T units not certified in BCPs",
+          "target_coverage": null
+        }
+      },
+      "SelfAssembly": {
+        "polymer": null,
+        "process": 0.4334999999999999,
+        "reliability": 0.6445324131992305,
+        "raw_semantic_score": 0.5099999999999999,
+        "temperature_overlap": {
+          "available": true,
+          "source_p05_p95": [
+            190.0,
+            310.0
+          ],
+          "target_p05_p95": [
+            60.0,
+            95.0
+          ],
+          "target_coverage": 0.0
+        }
+      },
+      "SpinDB": {
+        "polymer": null,
+        "process": 0.5949999999999999,
+        "reliability": 0.6592992445253364,
+        "raw_semantic_score": 0.6999999999999998,
+        "temperature_overlap": {
+          "available": true,
+          "source_p05_p95": [
+            20.0,
+            27.0
+          ],
+          "target_p05_p95": [
+            60.0,
+            95.0
+          ],
+          "target_coverage": 0.0
+        }
+      }
+    },
+    "raw_scores": {
+      "BCPs": 0.5188005463947648,
+      "SelfAssembly": 0.496809723959769,
+      "SpinDB": 0.6142897733576008
+    },
+    "source_training_weights": {
+      "BCPs": 0.3157158725681602,
+      "SelfAssembly": 0.3021310992958689,
+      "SpinDB": 0.38215302813597096
+    }
+  },
+  "policy_weights": {
+    "equal": {
+      "BCPs": 0.3333333333333333,
+      "SelfAssembly": 0.3333333333333333,
+      "SpinDB": 0.3333333333333333
+    },
+    "process_only": {
+      "BCPs": 0.2518759680176378,
+      "SelfAssembly": 0.3141707965044046,
+      "SpinDB": 0.43395323547795767
+    },
+    "process_reliability": {
+      "BCPs": 0.3157158725681602,
+      "SelfAssembly": 0.3021310992958689,
+      "SpinDB": 0.38215302813597096
+    },
+    "full": {
+      "BCPs": 0.3157158725681602,
+      "SelfAssembly": 0.3021310992958689,
+      "SpinDB": 0.38215302813597096
+    }
+  },
+  "sensitivity": {
+    "equal": {
+      "available": true,
+      "per_temperature": {
+        "0.15": {
+          "BCPs": 0.3333333333333333,
+          "SelfAssembly": 0.3333333333333333,
+          "SpinDB": 0.3333333333333333
+        },
+        "0.3": {
+          "BCPs": 0.3333333333333333,
+          "SelfAssembly": 0.3333333333333333,
+          "SpinDB": 0.3333333333333333
+        },
+        "0.5": {
+          "BCPs": 0.3333333333333333,
+          "SelfAssembly": 0.3333333333333333,
+          "SpinDB": 0.3333333333333333
+        },
+        "1.0": {
+          "BCPs": 0.3333333333333333,
+          "SelfAssembly": 0.3333333333333333,
+          "SpinDB": 0.3333333333333333
+        },
+        "2.0": {
+          "BCPs": 0.3333333333333333,
+          "SelfAssembly": 0.3333333333333333,
+          "SpinDB": 0.3333333333333333
+        }
+      }
+    },
+    "process_only": {
+      "available": true,
+      "coefficients": {
+        "polymer": 0.0,
+        "process": 1.0,
+        "reliability": 0.0
+      },
+      "per_temperature": {
+        "0.15": {
+          "BCPs": 0.10846210180343877,
+          "SelfAssembly": 0.22657306744933692,
+          "SpinDB": 0.6649648307472242
+        },
+        "0.3": {
+          "BCPs": 0.20319508098619163,
+          "SelfAssembly": 0.2936826730320041,
+          "SpinDB": 0.5031222459818042
+        },
+        "0.5": {
+          "BCPs": 0.2518759680176378,
+          "SelfAssembly": 0.3141707965044046,
+          "SpinDB": 0.43395323547795767
+        },
+        "1.0": {
+          "BCPs": 0.29159421215642134,
+          "SelfAssembly": 0.32566301530950637,
+          "SpinDB": 0.3827427725340722
+        },
+        "2.0": {
+          "BCPs": 0.3122573490642871,
+          "SelfAssembly": 0.3299950599708286,
+          "SpinDB": 0.3577475909648842
+        }
+      }
+    },
+    "process_reliability": {
+      "available": true,
+      "coefficients": {
+        "polymer": 0.0,
+        "process": 0.7,
+        "reliability": 0.3
+      },
+      "per_temperature": {
+        "0.15": {
+          "BCPs": 0.2664060375951184,
+          "SelfAssembly": 0.23007747940046058,
+          "SpinDB": 0.503516483004421
+        },
+        "0.3": {
+          "BCPs": 0.3026538624002418,
+          "SelfAssembly": 0.2812621191055398,
+          "SpinDB": 0.4160840184942185
+        },
+        "0.5": {
+          "BCPs": 0.3157158725681602,
+          "SelfAssembly": 0.3021310992958689,
+          "SpinDB": 0.38215302813597096
+        },
+        "1.0": {
+          "BCPs": 0.3248392015740613,
+          "SelfAssembly": 0.3177736932770012,
+          "SpinDB": 0.35738710514893746
+        },
+        "2.0": {
+          "BCPs": 0.329167438199193,
+          "SelfAssembly": 0.3255679321460703,
+          "SpinDB": 0.34526462965473675
+        }
+      }
+    },
+    "polymer_only": {
+      "available": false,
+      "reason": "Target PSMILES missing or incompatible"
+    },
+    "polymer_process": {
+      "available": false,
+      "reason": "Target PSMILES missing or incompatible"
+    },
+    "full": {
+      "available": true,
+      "coefficients": {
+        "polymer": 0.0,
+        "process": 0.7,
+        "reliability": 0.3
+      },
+      "per_temperature": {
+        "0.15": {
+          "BCPs": 0.2664060375951184,
+          "SelfAssembly": 0.23007747940046058,
+          "SpinDB": 0.503516483004421
+        },
+        "0.3": {
+          "BCPs": 0.3026538624002418,
+          "SelfAssembly": 0.2812621191055398,
+          "SpinDB": 0.4160840184942185
+        },
+        "0.5": {
+          "BCPs": 0.3157158725681602,
+          "SelfAssembly": 0.3021310992958689,
+          "SpinDB": 0.38215302813597096
+        },
+        "1.0": {
+          "BCPs": 0.3248392015740613,
+          "SelfAssembly": 0.3177736932770012,
+          "SpinDB": 0.35738710514893746
+        },
+        "2.0": {
+          "BCPs": 0.329167438199193,
+          "SelfAssembly": 0.3255679321460703,
+          "SpinDB": 0.34526462965473675
+        }
+      }
+    }
+  },
+  "target_temperature_bootstrap": {
+    "available": true,
+    "n_bootstrap": 100,
+    "source": "unlabeled_target_temperature_rows",
+    "intervals": {
+      "BCPs": {
+        "p05": 0.3157158725681602,
+        "median": 0.3157158725681602,
+        "p95": 0.3157158725681602
+      },
+      "SelfAssembly": {
+        "p05": 0.3021310992958689,
+        "median": 0.3021310992958689,
+        "p95": 0.3021310992958689
+      },
+      "SpinDB": {
+        "p05": 0.38215302813597096,
+        "median": 0.38215302813597096,
+        "p95": 0.38215302813597096
+      }
+    },
+    "caution": "Does not quantify uncertainty in PSMILES, process meaning or model transfer"
+  },
+  "readiness": {
+    "target_polymer_distance_available": false,
+    "can_claim_learned_weights": false,
+    "can_claim_process_numerical_alignment": false,
+    "transductive_if_full_target_used": true,
+    "recommended_next_step": "Use fold-specific target train rows and compare fixed source weights against equal-weight and process-only baselines, no test labels in selection.",
+    "warnings": [
+      "PEDOT/PSS is a conductive complex, NOT a diblock polymer; A/B concatenation is proxy only",
+      "Structure OOV or absent PSMILES means polymer similarity is unavailable, NOT zero",
+      "Semantic process mapping is manually defined and unit-conservative",
+      "Temperature range overlap is descriptive, not validated transferable process similarity",
+      "Source effective rank and missing chemistry are crude reliability proxies",
+      "Softmax probabilities are proposed fixed training weights, NOT calibrated transfer benefit"
+    ]
+  }
+}

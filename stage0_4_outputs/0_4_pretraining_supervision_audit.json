@@ -1,0 +1,694 @@
+{
+  "stage": "0_4_pretraining_supervision_audit",
+  "created_utc": "2026-11-07T07:11:20.776463+00:00",
+  "inputs": {
+    "master": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\PolymerBenchmark2026\\stage0_2_outputs\\0_2_master.csv",
+    "master_sha256": "725745231eb9308a5c4514a93ffd75ba68321f09efd476307ddce0cba5dd0652",
+    "bcp": "D:\\TJU\\Automatic experiment\\meso_encoder\\BCPs.xlsx"
+  },
+  "configuration": {
+    "seed": 42,
+    "sampled_scaffold_monomers_max": 2500,
+    "rdkit_available": true,
+    "read_only": true
+  },
+  "integrity": {
+    "n_rows": 46300,
+    "n_groups": 46300,
+    "split_rows": {
+      "train": 37040,
+      "val": 4630,
+      "test": 4630
+    },
+    "sources_by_split": {
+      "MD_5000": {
+        "test": 3897,
+        "train": 31095,
+        "val": 3941
+      },
+      "PolyMetriX": {
+        "test": 733,
+        "train": 5945,
+        "val": 689
+      }
+    },
+    "duplicate_record_ids": 0,
+    "chemistry_group_intersection": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    }
+  },
+  "multitask_supervision": {
+    "property_order": [
+      "Cp",
+      "Cv",
+      "Rg",
+      "density",
+      "refractive_index",
+      "Tg_K"
+    ],
+    "source_order": [
+      "MD_5000",
+      "PolyMetriX"
+    ],
+    "source_row_counts": {
+      "MD_5000": 38933,
+      "PolyMetriX": 7367
+    },
+    "task_coverage": {
+      "Cp": {
+        "labels": 38933,
+        "label_fraction": 0.8408855291576673,
+        "labeled_groups_by_split": {
+          "train": 31095,
+          "val": 3941,
+          "test": 3897
+        },
+        "source_label_counts": {
+          "MD_5000": 38933,
+          "PolyMetriX": 0
+        },
+        "source_entropy_bits_given_labeled": -0.0,
+        "source_effective_count_perplexity": 1.0,
+        "train_std": 463.26876029650344,
+        "train_n": 31095
+      },
+      "Cv": {
+        "labels": 1788,
+        "label_fraction": 0.038617710583153345,
+        "labeled_groups_by_split": {
+          "train": 1413,
+          "val": 184,
+          "test": 191
+        },
+        "source_label_counts": {
+          "MD_5000": 1788,
+          "PolyMetriX": 0
+        },
+        "source_entropy_bits_given_labeled": -0.0,
+        "source_effective_count_perplexity": 1.0,
+        "train_std": 0.15825211840914466,
+        "train_n": 1413
+      },
+      "Rg": {
+        "labels": 38933,
+        "label_fraction": 0.8408855291576673,
+        "labeled_groups_by_split": {
+          "train": 31095,
+          "val": 3941,
+          "test": 3897
+        },
+        "source_label_counts": {
+          "MD_5000": 38933,
+          "PolyMetriX": 0
+        },
+        "source_entropy_bits_given_labeled": -0.0,
+        "source_effective_count_perplexity": 1.0,
+        "train_std": 7.534378255048803,
+        "train_n": 31095
+      },
+      "density": {
+        "labels": 38933,
+        "label_fraction": 0.8408855291576673,
+        "labeled_groups_by_split": {
+          "train": 31095,
+          "val": 3941,
+          "test": 3897
+        },
+        "source_label_counts": {
+          "MD_5000": 38933,
+          "PolyMetriX": 0
+        },
+        "source_entropy_bits_given_labeled": -0.0,
+        "source_effective_count_perplexity": 1.0,
+        "train_std": 0.13226027628083875,
+        "train_n": 31095
+      },
+      "refractive_index": {
+        "labels": 37343,
+        "label_fraction": 0.8065442764578834,
+        "labeled_groups_by_split": {
+          "train": 29802,
+          "val": 3795,
+          "test": 3746
+        },
+        "source_label_counts": {
+          "MD_5000": 37343,
+          "PolyMetriX": 0
+        },
+        "source_entropy_bits_given_labeled": -0.0,
+        "source_effective_count_perplexity": 1.0,
+        "train_std": 0.11619105855379187,
+        "train_n": 29802
+      },
+      "Tg_K": {
+        "labels": 7367,
+        "label_fraction": 0.1591144708423326,
+        "labeled_groups_by_split": {
+          "train": 5945,
+          "val": 689,
+          "test": 733
+        },
+        "source_label_counts": {
+          "MD_5000": 0,
+          "PolyMetriX": 7367
+        },
+        "source_entropy_bits_given_labeled": -0.0,
+        "source_effective_count_perplexity": 1.0,
+        "train_std": 112.72862896501503,
+        "train_n": 5945
+      }
+    },
+    "co_observed_label_matrix": [
+      [
+        38933,
+        1788,
+        38933,
+        38933,
+        37343,
+        0
+      ],
+      [
+        1788,
+        1788,
+        1788,
+        1788,
+        1703,
+        0
+      ],
+      [
+        38933,
+        1788,
+        38933,
+        38933,
+        37343,
+        0
+      ],
+      [
+        38933,
+        1788,
+        38933,
+        38933,
+        37343,
+        0
+      ],
+      [
+        37343,
+        1703,
+        37343,
+        37343,
+        37343,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7367
+      ]
+    ],
+    "observation_patterns": {
+      "101110": 35640,
+      "000001": 7367,
+      "111110": 1703,
+      "101100": 1505,
+      "111100": 85
+    },
+    "property_presence_pattern_predicts_source_accuracy": 1.0,
+    "source_confounding_warning": "If source is predictable from which labels are present, multitask heads have dataset-specific supervision. This is a risk signal, not direct proof of encoder source learning."
+  },
+  "monomer_connected_split_feasibility": {
+    "definition": "Two rows connected if at least one identical constituent monomer appears in both (transitive closure).",
+    "n_exact_unique_monomers": 36807,
+    "monomers_repeated_across_splits": {
+      "train-val": 1060,
+      "train-test": 1047,
+      "val-test": 596
+    },
+    "n_row_components": 34842,
+    "component_size_stats": {
+      "n": 34842,
+      "min": 1.0,
+      "median": 1.0,
+      "p95": 1.0,
+      "max": 10074.0,
+      "mean": 1.3288559784168532
+    },
+    "largest_components": [
+      {
+        "rank": 1,
+        "n_rows": 10074,
+        "fraction_rows": 0.21758099352051835,
+        "split_rows": {
+          "test": 1024,
+          "train": 8034,
+          "val": 1016
+        },
+        "source_rows": {
+          "MD_5000": 9691,
+          "PolyMetriX": 383
+        },
+        "property_labeled_rows": {
+          "Cp": 9691,
+          "Rg": 9691,
+          "density": 9691,
+          "refractive_index": 9408,
+          "Cv": 1427,
+          "Tg_K": 383
+        }
+      },
+      {
+        "rank": 2,
+        "n_rows": 1337,
+        "fraction_rows": 0.028876889848812096,
+        "split_rows": {
+          "train": 1061,
+          "val": 148,
+          "test": 128
+        },
+        "source_rows": {
+          "MD_5000": 1335,
+          "PolyMetriX": 2
+        },
+        "property_labeled_rows": {
+          "Cp": 1335,
+          "Cv": 261,
+          "Rg": 1335,
+          "density": 1335,
+          "refractive_index": 1335,
+          "Tg_K": 2
+        }
+      },
+      {
+        "rank": 3,
+        "n_rows": 4,
+        "fraction_rows": 8.639308855291577e-05,
+        "split_rows": {
+          "test": 1,
+          "train": 3
+        },
+        "source_rows": {
+          "MD_5000": 4
+        },
+        "property_labeled_rows": {
+          "Cp": 4,
+          "Cv": 2,
+          "Rg": 4,
+          "density": 4,
+          "refractive_index": 4
+        }
+      },
+      {
+        "rank": 4,
+        "n_rows": 3,
+        "fraction_rows": 6.479481641468682e-05,
+        "split_rows": {
+          "train": 3
+        },
+        "source_rows": {
+          "MD_5000": 3
+        },
+        "property_labeled_rows": {
+          "Cp": 3,
+          "Cv": 2,
+          "Rg": 3,
+          "density": 3,
+          "refractive_index": 3
+        }
+      },
+      {
+        "rank": 5,
+        "n_rows": 2,
+        "fraction_rows": 4.3196544276457885e-05,
+        "split_rows": {
+          "train": 2
+        },
+        "source_rows": {
+          "MD_5000": 1,
+          "PolyMetriX": 1
+        },
+        "property_labeled_rows": {
+          "Cp": 1,
+          "Rg": 1,
+          "density": 1,
+          "refractive_index": 1,
+          "Tg_K": 1
+        }
+      },
+      {
+        "rank": 6,
+        "n_rows": 2,
+        "fraction_rows": 4.3196544276457885e-05,
+        "split_rows": {
+          "test": 1,
+          "train": 1
+        },
+        "source_rows": {
+          "MD_5000": 1,
+          "PolyMetriX": 1
+        },
+        "property_labeled_rows": {
+          "Cp": 1,
+          "Rg": 1,
+          "density": 1,
+          "refractive_index": 1,
+          "Tg_K": 1
+        }
+      },
+      {
+        "rank": 7,
+        "n_rows": 2,
+        "fraction_rows": 4.3196544276457885e-05,
+        "split_rows": {
+          "val": 1,
+          "train": 1
+        },
+        "source_rows": {
+          "MD_5000": 1,
+          "PolyMetriX": 1
+        },
+        "property_labeled_rows": {
+          "Cp": 1,
+          "Rg": 1,
+          "density": 1,
+          "refractive_index": 1,
+          "Tg_K": 1
+        }
+      },
+      {
+        "rank": 8,
+        "n_rows": 2,
+        "fraction_rows": 4.3196544276457885e-05,
+        "split_rows": {
+          "train": 2
+        },
+        "source_rows": {
+          "MD_5000": 1,
+          "PolyMetriX": 1
+        },
+        "property_labeled_rows": {
+          "Cp": 1,
+          "Cv": 1,
+          "Rg": 1,
+          "density": 1,
+          "refractive_index": 1,
+          "Tg_K": 1
+        }
+      },
+      {
+        "rank": 9,
+        "n_rows": 2,
+        "fraction_rows": 4.3196544276457885e-05,
+        "split_rows": {
+          "train": 2
+        },
+        "source_rows": {
+          "MD_5000": 1,
+          "PolyMetriX": 1
+        },
+        "property_labeled_rows": {
+          "Cp": 1,
+          "Cv": 1,
+          "Rg": 1,
+          "density": 1,
+          "refractive_index": 1,
+          "Tg_K": 1
+        }
+      },
+      {
+        "rank": 10,
+        "n_rows": 2,
+        "fraction_rows": 4.3196544276457885e-05,
+        "split_rows": {
+          "train": 1,
+          "val": 1
+        },
+        "source_rows": {
+          "MD_5000": 1,
+          "PolyMetriX": 1
+        },
+        "property_labeled_rows": {
+          "Cp": 1,
+          "Cv": 1,
+          "Rg": 1,
+          "density": 1,
+          "refractive_index": 1,
+          "Tg_K": 1
+        }
+      }
+    ],
+    "largest_component_fraction": 0.21758099352051835,
+    "rows_in_components_size_at_least_2": 0.2485097192224622,
+    "n_components_with_multiple_existing_splits": 21,
+    "n_monomer_disjoint_components_covering_at_least_1_percent": 2,
+    "caution": "A giant connected component makes a fully monomer-disjoint 80/10/10 split impossible without dropping rows. Use graded scaffold/fingerprint splits and report sample retention."
+  },
+  "sampled_murcko_scaffold_analysis": {
+    "status": "ok",
+    "sample_size": 2500,
+    "parsed": 2500,
+    "unique_murcko_scaffolds_including_acyclic_class": 1756,
+    "fraction_acyclic_scaffold": 0.0924,
+    "most_common_scaffolds": [
+      {
+        "scaffold": "<ACYCLIC>",
+        "count": 231
+      },
+      {
+        "scaffold": "c1ccccc1",
+        "count": 188
+      },
+      {
+        "scaffold": "c1ccc(-c2ccccc2)cc1",
+        "count": 44
+      },
+      {
+        "scaffold": "c1ccc(-c2cccc3nsnc23)cc1",
+        "count": 26
+      },
+      {
+        "scaffold": "c1ccc(-c2cc3cc4sccc4cc3s2)cc1",
+        "count": 23
+      },
+      {
+        "scaffold": "c1ccc(-c2ccc3c(c2)Cc2ccccc2-3)cc1",
+        "count": 23
+      },
+      {
+        "scaffold": "c1ccc(-c2ccc(-c3cccs3)s2)cc1",
+        "count": 18
+      },
+      {
+        "scaffold": "c1ccc(-c2cc3ccc4cccc5ccc(c2)c3c45)cc1",
+        "count": 17
+      },
+      {
+        "scaffold": "c1ccc(-c2ccc3c(c2)[nH]c2ccccc23)cc1",
+        "count": 12
+      },
+      {
+        "scaffold": "O=S1(=O)c2ccccc2-c2ccc(-c3ccccc3)cc21",
+        "count": 12
+      }
+    ],
+    "limitation": "Murcko scaffold is not an adequate universal descriptor for polymer chains; acyclic monomers collapse to one scaffold."
+  },
+  "bcp_bigsmiles_block_and_phase_audit": {
+    "status": "ok",
+    "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\BCPs.xlsx",
+    "sha256": "5e6cf0d77a7d42a0d8a846850589bd5f7546c25790909c8b4f6947c700a10b38",
+    "rows": 5386,
+    "unique_bigsmiles": 81,
+    "unique_smiles_per_phase": {
+      "sphere": 23,
+      "cylinder": 36,
+      "lamellar": 60,
+      "disordered": 44,
+      "pl": 4,
+      "fddd": 1,
+      "gyroid": 14,
+      "h(m/p)l": 1,
+      "hml": 1,
+      "hpl": 9,
+      "tetrapod": 1,
+      "sigma": 2,
+      "spherulite": 1
+    },
+    "phase_distribution": {
+      "lamellar": 2758,
+      "cylinder": 971,
+      "gyroid": 666,
+      "disordered": 408,
+      "hpl": 299,
+      "pl": 116,
+      "sphere": 109,
+      "hml": 32,
+      "fddd": 13,
+      "sigma": 11,
+      "h(m/p)l": 1,
+      "tetrapod": 1,
+      "spherulite": 1
+    },
+    "n_phase_categories": 13,
+    "unique_structures_frequency": {
+      "n": 81,
+      "min": 1.0,
+      "median": 13.0,
+      "p95": 266.0,
+      "max": 694.0,
+      "mean": 66.49382716049382
+    },
+    "block_syntax_audit_unique_bigsmiles": {
+      "block_count_2": 79,
+      "has_nonempty_outside_fragments": 37,
+      "all_blocks_parseable_after_lossy_removal": 42,
+      "two_blocks_plus_external_structure": 37,
+      "two_blocks_but_probe_not_parseable": 21,
+      "two_blocks_parseable_lossy_probe": 21,
+      "no_top_level_braces": 1,
+      "unmatched_opening_brace": 1
+    },
+    "representative_examples": {
+      "two_blocks_plus_external_structure": [
+        {
+          "bigsmiles": "CCC(C){[$][$]CCCC[$],[$]CC(CC)[$][$]}{[$][$]CCCC[$],[$]CC(CC)[$][]}",
+          "n_rows": 694
+        },
+        {
+          "bigsmiles": "CCC(C){[$][$]CCC(C)C[$],[$]CC(C(C)C)[$],[$]CC(C)(CC)[$][$]}{[>][<][Si](C)(C)O[>][<]}[Si](C)(C)(C)",
+          "n_rows": 288
+        },
+        {
+          "bigsmiles": "[H]{[>][>]CCO[<][<]}{[$][$]C\\C=C(C)/C[$],[$]C\\C=C(C)\\C[$],[$]CC(C(C)=C)[$],[$]CC(C)(C=C)[$][$]}C(C)CC",
+          "n_rows": 266
+        },
+        {
+          "bigsmiles": "CCC(C){[$][$]CC(C1CCCCC1)[$][$]}{[$][$]CCCC[$],[$]CC(CC)[$][$]}[H]",
+          "n_rows": 239
+        },
+        {
+          "bigsmiles": "CCC(C){[$][$]CC(c1ccccc1)[$][$]}{[$][$]CC(c1ncccc1)[$][$]}[H]",
+          "n_rows": 232
+        }
+      ],
+      "two_blocks_but_probe_not_parseable": [
+        {
+          "bigsmiles": "{[][$]C\\C=C(C)/C[$],[$]C\\C=C(C)\\C[$],[$]CC(C(C)=C)[$],[$]CC(C)(C=C)[$][$]}{[$][$]CC(c1ccccc1)[$][]}",
+          "n_rows": 650
+        },
+        {
+          "bigsmiles": "{[][<]CCO[>][<]}{[$][$]CCCC[$],[$]CC(CC)[$][]}",
+          "n_rows": 474
+        },
+        {
+          "bigsmiles": "{[][<]C(C)C(=O)O[>][<]}{[$][$]CCC(C)C[$],[$]CC(C(C)C)[$],[$]CC(C)(CC)[$][]}",
+          "n_rows": 201
+        },
+        {
+          "bigsmiles": "{[][$]CC(c1ccccc1)[$][$]}{[$][$]C\\C=C(C)/C[$],[$]C\\C=C(C)\\C[$],[$]CC(C(C)=C)[$],[$]CC(C)(C=C)[$][]}",
+          "n_rows": 158
+        },
+        {
+          "bigsmiles": "{[][$]CC(CC)[$],[$]CCCC[$][$]}{[>][<][Si](C)(C)O[>][]}",
+          "n_rows": 127
+        }
+      ],
+      "two_blocks_parseable_lossy_probe": [
+        {
+          "bigsmiles": "{[][<]CCO[>][<]}{[>][<]C(CC)CO[>][]}",
+          "n_rows": 47
+        },
+        {
+          "bigsmiles": "{[][$]CC(c1ccccc1)[$][$]}{[$][$]CC(C)(C(=O)OC)[$][]}",
+          "n_rows": 40
+        },
+        {
+          "bigsmiles": "{[][$]CC(c1ncccc1)[$][$]}{[$][$]CC(C)(C(=O)OCCOC)[$][]}",
+          "n_rows": 35
+        },
+        {
+          "bigsmiles": "{[][$]CC(c1ccccc1)[$][$]}{[$][$]CC(C)(C(=O)OCCCC)[$][]}",
+          "n_rows": 26
+        },
+        {
+          "bigsmiles": "{[][$]CC(c1ccccc1)[$][$]}{[>][<]CCO[>][]}",
+          "n_rows": 22
+        }
+      ],
+      "no_top_level_braces": [
+        {
+          "bigsmiles": "[Si]15(O[Si]2(O[Si]4(O[Si]3(O[Si](O[Si](O1)(O[Si](O2)(O3)CCS)CCS)(O[Si](O4)(O5)CCS)CCS)CCS)CCS)CCS)CCS",
+          "n_rows": 1
+        }
+      ],
+      "unmatched_opening_brace": [
+        {
+          "bigsmiles": "{[]C1(CC(C(C1)C(=O)OCC)C(=O)OCC)(C=[$])C=[$][$]}{[$]C1(CC(C(C1)C(=O)O[#A])C(=O)O[#A])(C=[$])C=[$][]}.{#A=CCC(C)CCCC(C)CCCC(C)C",
+          "n_rows": 1
+        }
+      ]
+    },
+    "predictor_coverage": {
+      "T": {
+        "count": 5386,
+        "fraction": 1.0
+      },
+      "T_meas": {
+        "count": 5245,
+        "fraction": 0.973821017452655
+      },
+      "T_anneal": {
+        "count": 41,
+        "fraction": 0.007612328258447828
+      },
+      "Mn": {
+        "count": 5386,
+        "fraction": 1.0
+      },
+      "f1": {
+        "count": 5386,
+        "fraction": 1.0
+      },
+      "f2": {
+        "count": 5386,
+        "fraction": 1.0
+      },
+      "D": {
+        "count": 2383,
+        "fraction": 0.4424433717044189
+      },
+      "N": {
+        "count": 759,
+        "fraction": 0.1409209060527293
+      }
+    },
+    "major_phases_ge20_rows": [
+      "lamellar",
+      "cylinder",
+      "gyroid",
+      "disordered",
+      "hpl",
+      "pl",
+      "sphere",
+      "hml"
+    ],
+    "phase_by_bigsmiles_conflicting_fraction": 0.5802469135802469,
+    "methodological_warning": "A parseable descriptor-stripped fragment is NOT chemically equivalent to BigSMILES. Validate attachment atoms, sequence architecture and external groups before applying Stage 1 tokenizer."
+  },
+  "findings_and_next_experiments": [
+    "Current group split leaves identical monomers across train and test. Evaluate a stricter cluster split as sensitivity analysis.",
+    "Label availability strongly identifies source dataset. Include MD-only and Tg-only pretraining ablations.",
+    "BCPs has fewer than 100 unique BigSMILES: report held-out chemistry/group count and per-class group support before any transfer experiment.",
+    "Stage 0.4 is a data-only audit; it does not determine whether 60 epochs or architecture size caused downstream failure.",
+    "Do not treat descriptor-deleted BigSMILES as a lossless PSMILES translation.",
+    "For Stage 1.3 compare original six-target, MD-five-target and Tg-only, max_len=160/256 where feasible; use early stop with validation-only selection.",
+    "For transfer, compare pretrained, random-weight and Morgan baselines under identical chemistry-held-out splits; never tune on test labels."
+  ],
+  "outputs": {
+    "json": "0_4_pretraining_supervision_audit.json",
+    "png": "0_4_pretraining_supervision_audit.png"
+  }
+}

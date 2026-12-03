@@ -1,0 +1,1025 @@
+{
+  "stage": "2_spec_4_representation_contribution_audit",
+  "target": "CO2",
+  "data_root": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\2_spec_stage1_reproduction",
+  "checkpoint": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\weight\\1r_a_polymer_encoder.pt",
+  "n_spectra": 833,
+  "n_polymers": 128,
+  "n_excluded_missing_smiles": 21,
+  "n_ft_ir_grid_points": 714,
+  "n_invalid_morgan_polymers": 0,
+  "invalid_morgan_polymer_ids": [],
+  "seeds": [
+    40,
+    42,
+    123,
+    2025,
+    2026
+  ],
+  "iterations": 400,
+  "representation_pca_dim": 16,
+  "bootstrap_n": 2000,
+  "bootstrap_seed": 20261109,
+  "encoder": {
+    "checkpoint": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\weight\\1r_a_polymer_encoder.pt",
+    "checkpoint_sha256": "ef43577f2c26c47ea7a795319696b402e3430ff882a65c5fd3415f316e4b3b05",
+    "config": {
+      "vocab_size": 96,
+      "n_targets": 6,
+      "d_model": 128,
+      "heads": 4,
+      "layers": 2,
+      "ffn": 256,
+      "dropout": 0.15,
+      "max_len": 256
+    },
+    "tokenization": {
+      "indexed": {
+        "n_polymers": 128,
+        "raw_oov_count": 256,
+        "mapped_wildcard_count": 256,
+        "remaining_oov_count": 0,
+        "truncated_count": 0,
+        "failed_polymer_ids": []
+      },
+      "raw": {
+        "n_polymers": 128,
+        "raw_oov_count": 256,
+        "mapped_wildcard_count": 0,
+        "remaining_oov_count": 256,
+        "truncated_count": 0,
+        "failed_polymer_ids": []
+      }
+    },
+    "random_model_seed": 3407,
+    "device": "cpu",
+    "smiles_proxy_warning": "SMILES lexical tokens are NOT canonical pretrained WPSMILES"
+  },
+  "protocol": "5-fold shuffled polymer-group holdout per seed; identical rows/folds for every model; spectra and representation PCA fitted on training fold only; frozen encoders; CatBoost fixed hyperparameters",
+  "model_names": {
+    "S_FTIR_FAMILY": "FTIR+Family",
+    "T_FTIR_TRAINED": "FTIR+Trained",
+    "U_FTIR_UNTRAINED": "FTIR+Untrained",
+    "G_FTIR_MORGAN": "FTIR+Morgan",
+    "F_FTIR_TRAINED_MORGAN": "FTIR+Trained+Morgan",
+    "P_TRAINED_ONLY": "Trained only",
+    "R_FTIR_RANDOM_VECTOR": "FTIR+Random",
+    "H_FTIR_RAW_TOKENS": "FTIR+Raw tokens"
+  },
+  "runs": [
+    {
+      "seed": 40,
+      "model": "S_FTIR_FAMILY",
+      "R2": 0.04367420014507695,
+      "MAE": 0.9404895157090085,
+      "RMSE": 1.58021876459072,
+      "polymer_macro_MAE": 0.6890015664417413,
+      "lowest_10pct_MAE": 4.01174334807219,
+      "above_lowest_10pct_MAE": 0.5914833983950106
+    },
+    {
+      "seed": 40,
+      "model": "T_FTIR_TRAINED",
+      "R2": 0.11072240328913274,
+      "MAE": 0.9769546550182411,
+      "RMSE": 1.5238174904418005,
+      "polymer_macro_MAE": 0.7369656953575117,
+      "lowest_10pct_MAE": 3.6667758889194775,
+      "above_lowest_10pct_MAE": 0.6712931511658278
+    },
+    {
+      "seed": 40,
+      "model": "U_FTIR_UNTRAINED",
+      "R2": 0.08724292072445594,
+      "MAE": 0.9940403249107906,
+      "RMSE": 1.5438030101925673,
+      "polymer_macro_MAE": 0.7400696311426541,
+      "lowest_10pct_MAE": 3.868932311819411,
+      "above_lowest_10pct_MAE": 0.6673480536711749
+    },
+    {
+      "seed": 40,
+      "model": "G_FTIR_MORGAN",
+      "R2": 0.10979190867901834,
+      "MAE": 0.8687185867752525,
+      "RMSE": 1.5246145043636994,
+      "polymer_macro_MAE": 0.6601148746026606,
+      "lowest_10pct_MAE": 3.9013792218123933,
+      "above_lowest_10pct_MAE": 0.5240980600664866
+    },
+    {
+      "seed": 40,
+      "model": "F_FTIR_TRAINED_MORGAN",
+      "R2": 0.18095934069571185,
+      "MAE": 0.9037108949565585,
+      "RMSE": 1.4624027979660172,
+      "polymer_macro_MAE": 0.6680805764751381,
+      "lowest_10pct_MAE": 3.6573902450144984,
+      "above_lowest_10pct_MAE": 0.590792786995429
+    },
+    {
+      "seed": 40,
+      "model": "P_TRAINED_ONLY",
+      "R2": 0.09610904144348942,
+      "MAE": 0.9771070054133969,
+      "RMSE": 1.5362868017286875,
+      "polymer_macro_MAE": 0.7489470491272289,
+      "lowest_10pct_MAE": 3.5748234122841422,
+      "above_lowest_10pct_MAE": 0.6819119591780851
+    },
+    {
+      "seed": 40,
+      "model": "R_FTIR_RANDOM_VECTOR",
+      "R2": 0.004938690243000754,
+      "MAE": 0.955375948578104,
+      "RMSE": 1.6119040946791834,
+      "polymer_macro_MAE": 0.7339316007564782,
+      "lowest_10pct_MAE": 3.967109693512156,
+      "above_lowest_10pct_MAE": 0.613133477562871
+    },
+    {
+      "seed": 40,
+      "model": "H_FTIR_RAW_TOKENS",
+      "R2": 0.19200230600827384,
+      "MAE": 0.9068292120129826,
+      "RMSE": 1.4525106957768439,
+      "polymer_macro_MAE": 0.7020371489966435,
+      "lowest_10pct_MAE": 3.557213203448686,
+      "above_lowest_10pct_MAE": 0.6056492129861983
+    },
+    {
+      "seed": 42,
+      "model": "S_FTIR_FAMILY",
+      "R2": 0.08034768740336784,
+      "MAE": 0.9369556770001807,
+      "RMSE": 1.549623208216732,
+      "polymer_macro_MAE": 0.6763949115730306,
+      "lowest_10pct_MAE": 3.8018663344352923,
+      "above_lowest_10pct_MAE": 0.6113976477461908
+    },
+    {
+      "seed": 42,
+      "model": "T_FTIR_TRAINED",
+      "R2": 0.1315054462840537,
+      "MAE": 0.9262734992279822,
+      "RMSE": 1.505905876652582,
+      "polymer_macro_MAE": 0.7058448427404438,
+      "lowest_10pct_MAE": 3.5640787007053225,
+      "above_lowest_10pct_MAE": 0.6265229081510116
+    },
+    {
+      "seed": 42,
+      "model": "U_FTIR_UNTRAINED",
+      "R2": 0.13551562417694174,
+      "MAE": 0.9034360394865424,
+      "RMSE": 1.5024251768501895,
+      "polymer_macro_MAE": 0.6694007636125836,
+      "lowest_10pct_MAE": 3.6827765787360236,
+      "above_lowest_10pct_MAE": 0.5876018872991015
+    },
+    {
+      "seed": 42,
+      "model": "G_FTIR_MORGAN",
+      "R2": 0.22988196040080655,
+      "MAE": 0.8050330091903839,
+      "RMSE": 1.4180545141793484,
+      "polymer_macro_MAE": 0.6501074069920031,
+      "lowest_10pct_MAE": 3.554236620240763,
+      "above_lowest_10pct_MAE": 0.492623507934659
+    },
+    {
+      "seed": 42,
+      "model": "F_FTIR_TRAINED_MORGAN",
+      "R2": 0.23054907979150385,
+      "MAE": 0.849398761602162,
+      "RMSE": 1.4174401819759197,
+      "polymer_macro_MAE": 0.6696823877864821,
+      "lowest_10pct_MAE": 3.442131616753697,
+      "above_lowest_10pct_MAE": 0.5547700280622145
+    },
+    {
+      "seed": 42,
+      "model": "P_TRAINED_ONLY",
+      "R2": 0.1794601654488217,
+      "MAE": 0.917014270892907,
+      "RMSE": 1.4637405799945429,
+      "polymer_macro_MAE": 0.7097291316919057,
+      "lowest_10pct_MAE": 3.4832401447815977,
+      "above_lowest_10pct_MAE": 0.6253976943146464
+    },
+    {
+      "seed": 42,
+      "model": "R_FTIR_RANDOM_VECTOR",
+      "R2": 0.02596918017037242,
+      "MAE": 0.9422208290402367,
+      "RMSE": 1.594779439108287,
+      "polymer_macro_MAE": 0.7352743891988425,
+      "lowest_10pct_MAE": 3.8788524233896275,
+      "above_lowest_10pct_MAE": 0.608512693318715
+    },
+    {
+      "seed": 42,
+      "model": "H_FTIR_RAW_TOKENS",
+      "R2": 0.22427662111719593,
+      "MAE": 0.8845108978787072,
+      "RMSE": 1.4232058448613494,
+      "polymer_macro_MAE": 0.6889270754516124,
+      "lowest_10pct_MAE": 3.369819846392644,
+      "above_lowest_10pct_MAE": 0.6020894264566691
+    },
+    {
+      "seed": 123,
+      "model": "S_FTIR_FAMILY",
+      "R2": 0.08995437749769819,
+      "MAE": 0.9011804286851293,
+      "RMSE": 1.5415082767016683,
+      "polymer_macro_MAE": 0.6696209228759058,
+      "lowest_10pct_MAE": 3.923352875857146,
+      "above_lowest_10pct_MAE": 0.557751741506491
+    },
+    {
+      "seed": 123,
+      "model": "T_FTIR_TRAINED",
+      "R2": 0.2506688968843659,
+      "MAE": 0.8697487935671104,
+      "RMSE": 1.3987856175763376,
+      "polymer_macro_MAE": 0.6884537279630095,
+      "lowest_10pct_MAE": 3.3554408343984363,
+      "above_lowest_10pct_MAE": 0.587283788927187
+    },
+    {
+      "seed": 123,
+      "model": "U_FTIR_UNTRAINED",
+      "R2": 0.09758081183735767,
+      "MAE": 0.9758835793224252,
+      "RMSE": 1.53503555424165,
+      "polymer_macro_MAE": 0.7601926490284898,
+      "lowest_10pct_MAE": 3.624498432064858,
+      "above_lowest_10pct_MAE": 0.6749046187835124
+    },
+    {
+      "seed": 123,
+      "model": "G_FTIR_MORGAN",
+      "R2": 0.1981215071077319,
+      "MAE": 0.8601695453018896,
+      "RMSE": 1.447000100030187,
+      "polymer_macro_MAE": 0.6478946446161236,
+      "lowest_10pct_MAE": 3.628889211927193,
+      "above_lowest_10pct_MAE": 0.5455423104581051
+    },
+    {
+      "seed": 123,
+      "model": "F_FTIR_TRAINED_MORGAN",
+      "R2": 0.2835324720312672,
+      "MAE": 0.8435286118734632,
+      "RMSE": 1.3677683007937118,
+      "polymer_macro_MAE": 0.6596110377443754,
+      "lowest_10pct_MAE": 3.3705222351880892,
+      "above_lowest_10pct_MAE": 0.5563702455877103
+    },
+    {
+      "seed": 123,
+      "model": "P_TRAINED_ONLY",
+      "R2": 0.22680257341064003,
+      "MAE": 0.8969299160418698,
+      "RMSE": 1.4208867956629894,
+      "polymer_macro_MAE": 0.733433219812468,
+      "lowest_10pct_MAE": 3.35219445214451,
+      "above_lowest_10pct_MAE": 0.6179225823938423
+    },
+    {
+      "seed": 123,
+      "model": "R_FTIR_RANDOM_VECTOR",
+      "R2": 0.012466046345511073,
+      "MAE": 0.9743970301567867,
+      "RMSE": 1.6057957224641677,
+      "polymer_macro_MAE": 0.7675060380178801,
+      "lowest_10pct_MAE": 3.9457146353412353,
+      "above_lowest_10pct_MAE": 0.6367473022949174
+    },
+    {
+      "seed": 123,
+      "model": "H_FTIR_RAW_TOKENS",
+      "R2": 0.24792789018243766,
+      "MAE": 0.90125525149337,
+      "RMSE": 1.4013416178058293,
+      "polymer_macro_MAE": 0.7051277722064295,
+      "lowest_10pct_MAE": 3.3187388842352656,
+      "above_lowest_10pct_MAE": 0.6265412023181548
+    },
+    {
+      "seed": 2025,
+      "model": "S_FTIR_FAMILY",
+      "R2": 0.11374215751561223,
+      "MAE": 0.9216221699912679,
+      "RMSE": 1.5212280473985214,
+      "polymer_macro_MAE": 0.689175039939494,
+      "lowest_10pct_MAE": 3.8722817340917586,
+      "above_lowest_10pct_MAE": 0.5863199467980303
+    },
+    {
+      "seed": 2025,
+      "model": "T_FTIR_TRAINED",
+      "R2": 0.2270367805948379,
+      "MAE": 0.8681639956613916,
+      "RMSE": 1.4206715808366273,
+      "polymer_macro_MAE": 0.6948438059119834,
+      "lowest_10pct_MAE": 3.40921616583848,
+      "above_lowest_10pct_MAE": 0.579408067232177
+    },
+    {
+      "seed": 2025,
+      "model": "U_FTIR_UNTRAINED",
+      "R2": 0.02569678800512709,
+      "MAE": 0.9521929573805726,
+      "RMSE": 1.5950024171953483,
+      "polymer_macro_MAE": 0.7023868890923879,
+      "lowest_10pct_MAE": 3.937153351829809,
+      "above_lowest_10pct_MAE": 0.6129929125567959
+    },
+    {
+      "seed": 2025,
+      "model": "G_FTIR_MORGAN",
+      "R2": 0.16135897420130407,
+      "MAE": 0.8672888178967167,
+      "RMSE": 1.4797976401537634,
+      "polymer_macro_MAE": 0.6319103688820711,
+      "lowest_10pct_MAE": 3.785461311049608,
+      "above_lowest_10pct_MAE": 0.5356783073111608
+    },
+    {
+      "seed": 2025,
+      "model": "F_FTIR_TRAINED_MORGAN",
+      "R2": 0.20448403423246275,
+      "MAE": 0.8485689957745904,
+      "RMSE": 1.4412480361315692,
+      "polymer_macro_MAE": 0.665946010675774,
+      "lowest_10pct_MAE": 3.665526282010117,
+      "above_lowest_10pct_MAE": 0.5284602132478261
+    },
+    {
+      "seed": 2025,
+      "model": "P_TRAINED_ONLY",
+      "R2": 0.2179911297550271,
+      "MAE": 0.8924293714711754,
+      "RMSE": 1.4289601513905914,
+      "polymer_macro_MAE": 0.7300263830970857,
+      "lowest_10pct_MAE": 3.321762778933728,
+      "above_lowest_10pct_MAE": 0.6163687569867945
+    },
+    {
+      "seed": 2025,
+      "model": "R_FTIR_RANDOM_VECTOR",
+      "R2": 0.1045619738663025,
+      "MAE": 0.9466727937355742,
+      "RMSE": 1.5290864686349672,
+      "polymer_macro_MAE": 0.7544507427556677,
+      "lowest_10pct_MAE": 3.616977180265238,
+      "above_lowest_10pct_MAE": 0.6432291134481123
+    },
+    {
+      "seed": 2025,
+      "model": "H_FTIR_RAW_TOKENS",
+      "R2": 0.0795041284112471,
+      "MAE": 0.9349622617135629,
+      "RMSE": 1.550333747923642,
+      "polymer_macro_MAE": 0.6966447205727913,
+      "lowest_10pct_MAE": 3.7643932824880024,
+      "above_lowest_10pct_MAE": 0.6134360093528312
+    },
+    {
+      "seed": 2026,
+      "model": "S_FTIR_FAMILY",
+      "R2": 0.1270556284519353,
+      "MAE": 0.9306643112383638,
+      "RMSE": 1.509758776705547,
+      "polymer_macro_MAE": 0.6858182629405515,
+      "lowest_10pct_MAE": 3.7756091849580597,
+      "above_lowest_10pct_MAE": 0.6073751210429438
+    },
+    {
+      "seed": 2026,
+      "model": "T_FTIR_TRAINED",
+      "R2": 0.17040687770907081,
+      "MAE": 0.9213283809970005,
+      "RMSE": 1.4717933958710179,
+      "polymer_macro_MAE": 0.7079514008377094,
+      "lowest_10pct_MAE": 3.485365391536552,
+      "above_lowest_10pct_MAE": 0.6299605388902334
+    },
+    {
+      "seed": 2026,
+      "model": "U_FTIR_UNTRAINED",
+      "R2": 0.11326609227844897,
+      "MAE": 0.9331727112386836,
+      "RMSE": 1.5216365665272837,
+      "polymer_macro_MAE": 0.7193202470633844,
+      "lowest_10pct_MAE": 3.8237836272072188,
+      "above_lowest_10pct_MAE": 0.6046941980604408
+    },
+    {
+      "seed": 2026,
+      "model": "G_FTIR_MORGAN",
+      "R2": 0.21833316592606344,
+      "MAE": 0.8286183057986666,
+      "RMSE": 1.428647616883476,
+      "polymer_macro_MAE": 0.6458226186757157,
+      "lowest_10pct_MAE": 3.6328472304361625,
+      "above_lowest_10pct_MAE": 0.5099559279989511
+    },
+    {
+      "seed": 2026,
+      "model": "F_FTIR_TRAINED_MORGAN",
+      "R2": 0.2412419396755595,
+      "MAE": 0.852793990223424,
+      "RMSE": 1.407556825938438,
+      "polymer_macro_MAE": 0.6569250999362741,
+      "lowest_10pct_MAE": 3.4716923713952803,
+      "above_lowest_10pct_MAE": 0.5551919014538947
+    },
+    {
+      "seed": 2026,
+      "model": "P_TRAINED_ONLY",
+      "R2": 0.14580792457953684,
+      "MAE": 0.9198477583660284,
+      "RMSE": 1.493454677527289,
+      "polymer_macro_MAE": 0.7346861647955863,
+      "lowest_10pct_MAE": 3.5911221003257965,
+      "above_lowest_10pct_MAE": 0.6162938558705997
+    },
+    {
+      "seed": 2026,
+      "model": "R_FTIR_RANDOM_VECTOR",
+      "R2": 0.11347610850859202,
+      "MAE": 0.9415985863257871,
+      "RMSE": 1.5214563617913155,
+      "polymer_macro_MAE": 0.7745226558811302,
+      "lowest_10pct_MAE": 3.6605911972542873,
+      "above_lowest_10pct_MAE": 0.6326221532657301
+    },
+    {
+      "seed": 2026,
+      "model": "H_FTIR_RAW_TOKENS",
+      "R2": 0.1783772431686138,
+      "MAE": 0.9162160963192255,
+      "RMSE": 1.4647061605598188,
+      "polymer_macro_MAE": 0.7169011194073678,
+      "lowest_10pct_MAE": 3.452683437491313,
+      "above_lowest_10pct_MAE": 0.6279811711860338
+    }
+  ],
+  "folds": [
+    {
+      "seed": 40,
+      "fold": 0,
+      "train_rows": 703,
+      "test_rows": 130,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 30,
+      "group_overlap": 0
+    },
+    {
+      "seed": 40,
+      "fold": 1,
+      "train_rows": 671,
+      "test_rows": 162,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 30,
+      "group_overlap": 0
+    },
+    {
+      "seed": 40,
+      "fold": 2,
+      "train_rows": 678,
+      "test_rows": 155,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 28,
+      "group_overlap": 0
+    },
+    {
+      "seed": 40,
+      "fold": 3,
+      "train_rows": 600,
+      "test_rows": 233,
+      "train_polymers": 103,
+      "test_polymers": 25,
+      "pca_spectrum_dim": 33,
+      "group_overlap": 0
+    },
+    {
+      "seed": 40,
+      "fold": 4,
+      "train_rows": 680,
+      "test_rows": 153,
+      "train_polymers": 103,
+      "test_polymers": 25,
+      "pca_spectrum_dim": 29,
+      "group_overlap": 0
+    },
+    {
+      "seed": 42,
+      "fold": 0,
+      "train_rows": 678,
+      "test_rows": 155,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 29,
+      "group_overlap": 0
+    },
+    {
+      "seed": 42,
+      "fold": 1,
+      "train_rows": 656,
+      "test_rows": 177,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 30,
+      "group_overlap": 0
+    },
+    {
+      "seed": 42,
+      "fold": 2,
+      "train_rows": 705,
+      "test_rows": 128,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 33,
+      "group_overlap": 0
+    },
+    {
+      "seed": 42,
+      "fold": 3,
+      "train_rows": 670,
+      "test_rows": 163,
+      "train_polymers": 103,
+      "test_polymers": 25,
+      "pca_spectrum_dim": 29,
+      "group_overlap": 0
+    },
+    {
+      "seed": 42,
+      "fold": 4,
+      "train_rows": 623,
+      "test_rows": 210,
+      "train_polymers": 103,
+      "test_polymers": 25,
+      "pca_spectrum_dim": 30,
+      "group_overlap": 0
+    },
+    {
+      "seed": 123,
+      "fold": 0,
+      "train_rows": 647,
+      "test_rows": 186,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 29,
+      "group_overlap": 0
+    },
+    {
+      "seed": 123,
+      "fold": 1,
+      "train_rows": 624,
+      "test_rows": 209,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 33,
+      "group_overlap": 0
+    },
+    {
+      "seed": 123,
+      "fold": 2,
+      "train_rows": 684,
+      "test_rows": 149,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 30,
+      "group_overlap": 0
+    },
+    {
+      "seed": 123,
+      "fold": 3,
+      "train_rows": 704,
+      "test_rows": 129,
+      "train_polymers": 103,
+      "test_polymers": 25,
+      "pca_spectrum_dim": 29,
+      "group_overlap": 0
+    },
+    {
+      "seed": 123,
+      "fold": 4,
+      "train_rows": 673,
+      "test_rows": 160,
+      "train_polymers": 103,
+      "test_polymers": 25,
+      "pca_spectrum_dim": 29,
+      "group_overlap": 0
+    },
+    {
+      "seed": 2025,
+      "fold": 0,
+      "train_rows": 626,
+      "test_rows": 207,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 29,
+      "group_overlap": 0
+    },
+    {
+      "seed": 2025,
+      "fold": 1,
+      "train_rows": 732,
+      "test_rows": 101,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 30,
+      "group_overlap": 0
+    },
+    {
+      "seed": 2025,
+      "fold": 2,
+      "train_rows": 643,
+      "test_rows": 190,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 33,
+      "group_overlap": 0
+    },
+    {
+      "seed": 2025,
+      "fold": 3,
+      "train_rows": 689,
+      "test_rows": 144,
+      "train_polymers": 103,
+      "test_polymers": 25,
+      "pca_spectrum_dim": 29,
+      "group_overlap": 0
+    },
+    {
+      "seed": 2025,
+      "fold": 4,
+      "train_rows": 642,
+      "test_rows": 191,
+      "train_polymers": 103,
+      "test_polymers": 25,
+      "pca_spectrum_dim": 30,
+      "group_overlap": 0
+    },
+    {
+      "seed": 2026,
+      "fold": 0,
+      "train_rows": 716,
+      "test_rows": 117,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 29,
+      "group_overlap": 0
+    },
+    {
+      "seed": 2026,
+      "fold": 1,
+      "train_rows": 557,
+      "test_rows": 276,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 32,
+      "group_overlap": 0
+    },
+    {
+      "seed": 2026,
+      "fold": 2,
+      "train_rows": 714,
+      "test_rows": 119,
+      "train_polymers": 102,
+      "test_polymers": 26,
+      "pca_spectrum_dim": 30,
+      "group_overlap": 0
+    },
+    {
+      "seed": 2026,
+      "fold": 3,
+      "train_rows": 663,
+      "test_rows": 170,
+      "train_polymers": 103,
+      "test_polymers": 25,
+      "pca_spectrum_dim": 30,
+      "group_overlap": 0
+    },
+    {
+      "seed": 2026,
+      "fold": 4,
+      "train_rows": 682,
+      "test_rows": 151,
+      "train_polymers": 103,
+      "test_polymers": 25,
+      "pca_spectrum_dim": 30,
+      "group_overlap": 0
+    }
+  ],
+  "summary": {
+    "S_FTIR_FAMILY": {
+      "R2": {
+        "mean": 0.0909548102027381,
+        "sd": 0.03229357630753353
+      },
+      "MAE": {
+        "mean": 0.9261824205247902,
+        "sd": 0.015706199834318656
+      },
+      "RMSE": {
+        "mean": 1.5404674147226376,
+        "sd": 0.027286697621723872
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.6820021407541447,
+        "sd": 0.008656512092911878
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.876970695482889,
+        "sd": 0.09519950336713529
+      },
+      "above_lowest_10pct_MAE": {
+        "mean": 0.5908655710977333,
+        "sd": 0.021282043674966215
+      }
+    },
+    "T_FTIR_TRAINED": {
+      "R2": {
+        "mean": 0.1780680809522922,
+        "sd": 0.06006460126600498
+      },
+      "MAE": {
+        "mean": 0.9124938648943453,
+        "sd": 0.04531941882216422
+      },
+      "RMSE": {
+        "mean": 1.464194792275673,
+        "sd": 0.053677391753702994
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.7068118945621316,
+        "sd": 0.01865303455878093
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.4961753962796536,
+        "sd": 0.12369354036310955
+      },
+      "above_lowest_10pct_MAE": {
+        "mean": 0.6188936908732874,
+        "sd": 0.03702932586349609
+      }
+    },
+    "U_FTIR_UNTRAINED": {
+      "R2": {
+        "mean": 0.09186044740446628,
+        "sd": 0.04121786638857173
+      },
+      "MAE": {
+        "mean": 0.9517451224678029,
+        "sd": 0.035533265268191665
+      },
+      "RMSE": {
+        "mean": 1.5395805450014077,
+        "sd": 0.034686372744604996
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.7182740359879001,
+        "sd": 0.034908132412671974
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.7874288603314645,
+        "sd": 0.1302692687587403
+      },
+      "above_lowest_10pct_MAE": {
+        "mean": 0.629508334074205,
+        "sd": 0.03917051767563099
+      }
+    },
+    "G_FTIR_MORGAN": {
+      "R2": {
+        "mean": 0.18349750326298486,
+        "sd": 0.048737900774418676
+      },
+      "MAE": {
+        "mean": 0.845965652992582,
+        "sd": 0.028064816484727775
+      },
+      "RMSE": {
+        "mean": 1.4596228751220948,
+        "sd": 0.04323673993549259
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.6471699827537147,
+        "sd": 0.010141437600529825
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.7005627190932238,
+        "sd": 0.1402398346756892
+      },
+      "above_lowest_10pct_MAE": {
+        "mean": 0.5215796227538726,
+        "sd": 0.020933780714034508
+      }
+    },
+    "F_FTIR_TRAINED_MORGAN": {
+      "R2": {
+        "mean": 0.22815337328530103,
+        "sd": 0.03883107287018014
+      },
+      "MAE": {
+        "mean": 0.8596002508860396,
+        "sd": 0.024880367049226727
+      },
+      "RMSE": {
+        "mean": 1.4192832285611312,
+        "sd": 0.035834491622375356
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.6640490225236088,
+        "sd": 0.005523422341029594
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.521452550072336,
+        "sd": 0.13302644749845643
+      },
+      "above_lowest_10pct_MAE": {
+        "mean": 0.557117035069415,
+        "sd": 0.022164397017267187
+      }
+    },
+    "P_TRAINED_ONLY": {
+      "R2": {
+        "mean": 0.173234166927503,
+        "sd": 0.05387951072190766
+      },
+      "MAE": {
+        "mean": 0.9206656644370754,
+        "sd": 0.03376499892158105
+      },
+      "RMSE": {
+        "mean": 1.46866580126082,
+        "sd": 0.04762015829164721
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.731364389704855,
+        "sd": 0.014092008472003602
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.464628577693955,
+        "sd": 0.1240382726329809
+      },
+      "above_lowest_10pct_MAE": {
+        "mean": 0.6315789697487937,
+        "sd": 0.028386177027758912
+      }
+    },
+    "R_FTIR_RANDOM_VECTOR": {
+      "R2": {
+        "mean": 0.052282399826755754,
+        "sd": 0.05243323901489715
+      },
+      "MAE": {
+        "mean": 0.9520530375672978,
+        "sd": 0.013649273253496033
+      },
+      "RMSE": {
+        "mean": 1.5726044173355842,
+        "sd": 0.043725834500723676
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.7531370853219996,
+        "sd": 0.01839471171120772
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.8138490259525084,
+        "sd": 0.16382101400634078
+      },
+      "above_lowest_10pct_MAE": {
+        "mean": 0.6268489479780692,
+        "sd": 0.01519826883187852
+      }
+    },
+    "H_FTIR_RAW_TOKENS": {
+      "R2": {
+        "mean": 0.18441763777755366,
+        "sd": 0.06465900695215991
+      },
+      "MAE": {
+        "mean": 0.9087547438835697,
+        "sd": 0.018642826362848496
+      },
+      "RMSE": {
+        "mean": 1.4584196133854967,
+        "sd": 0.057053814911103604
+      },
+      "polymer_macro_MAE": {
+        "mean": 0.7019275673269689,
+        "sd": 0.010384866876212312
+      },
+      "lowest_10pct_MAE": {
+        "mean": 3.4925697308111823,
+        "sd": 0.17673598639050536
+      },
+      "above_lowest_10pct_MAE": {
+        "mean": 0.6151394044599774,
+        "sd": 0.011812908003875017
+      }
+    }
+  },
+  "paired_bootstrap": {
+    "trained_vs_untrained": {
+      "candidate": "T_FTIR_TRAINED",
+      "reference": "U_FTIR_UNTRAINED",
+      "mean_improvement": 0.01146214142576835,
+      "ci95": [
+        -0.031133656256450044,
+        0.05716103236125325
+      ],
+      "p_improvement_bootstrap": 0.704,
+      "n_clusters": 128
+    },
+    "trained_vs_random_vector": {
+      "candidate": "T_FTIR_TRAINED",
+      "reference": "R_FTIR_RANDOM_VECTOR",
+      "mean_improvement": 0.046325190759868184,
+      "ci95": [
+        -0.005971133156247217,
+        0.0984483061833292
+      ],
+      "p_improvement_bootstrap": 0.962,
+      "n_clusters": 128
+    },
+    "trained_vs_morgan": {
+      "candidate": "T_FTIR_TRAINED",
+      "reference": "G_FTIR_MORGAN",
+      "mean_improvement": -0.059641911808416805,
+      "ci95": [
+        -0.11027888956621724,
+        -0.0123507196785614
+      ],
+      "p_improvement_bootstrap": 0.0085,
+      "n_clusters": 128
+    },
+    "fusion_vs_morgan": {
+      "candidate": "F_FTIR_TRAINED_MORGAN",
+      "reference": "G_FTIR_MORGAN",
+      "mean_improvement": -0.016879039769893942,
+      "ci95": [
+        -0.047106839647769516,
+        0.01172483127190952
+      ],
+      "p_improvement_bootstrap": 0.145,
+      "n_clusters": 128
+    },
+    "fusion_vs_trained": {
+      "candidate": "F_FTIR_TRAINED_MORGAN",
+      "reference": "T_FTIR_TRAINED",
+      "mean_improvement": 0.04276287203852285,
+      "ci95": [
+        0.014118598751356293,
+        0.07215270834897534
+      ],
+      "p_improvement_bootstrap": 0.9975,
+      "n_clusters": 128
+    },
+    "indexed_vs_raw": {
+      "candidate": "T_FTIR_TRAINED",
+      "reference": "H_FTIR_RAW_TOKENS",
+      "mean_improvement": -0.0048843272351626905,
+      "ci95": [
+        -0.030195142398945562,
+        0.020956490305676468
+      ],
+      "p_improvement_bootstrap": 0.3635,
+      "n_clusters": 128
+    },
+    "trained_vs_original": {
+      "candidate": "T_FTIR_TRAINED",
+      "reference": "S_FTIR_FAMILY",
+      "mean_improvement": -0.02480975380798692,
+      "ci95": [
+        -0.0696873458120859,
+        0.02231914769401443
+      ],
+      "p_improvement_bootstrap": 0.1525,
+      "n_clusters": 128
+    }
+  },
+  "environment": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "torch": "2.15.0+cpu"
+  },
+  "warnings": [
+    "Stage1 pretraining polymer overlap with Bath has not been audited; this is not proof of chemical novelty.",
+    "Bath SMILES mapped to proxy WPSMILES attachments; indexed versus raw is an input-sensitivity test.",
+    "Cluster bootstrap conditions on fitted out-of-fold predictions and CV seeds; it does not retrain models and is not a full training-uncertainty CI.",
+    "This is unseen-polymer validation, NOT the paper's row-wise KFold comparison.",
+    "Correlated repeated FTIR spectra are aggregated at polymer level in paired inference.",
+    "Model selection using these test results would require a fresh external test set."
+  ]
+}

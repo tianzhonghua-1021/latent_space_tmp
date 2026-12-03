@@ -1,0 +1,2658 @@
+{
+  "script": "0_clean.py",
+  "generated_utc": "2026-11-07T00:34:01.188444+00:00",
+  "dataset_root": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\PolymerBenchmark2026\\Datasets",
+  "output": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\PolymerBenchmark2026\\stage0_outputs",
+  "policy": {
+    "no_source_mutation": true,
+    "subsets_included": false,
+    "rdkit_max_unique_per_file": 20000,
+    "rdkit_version": "2026.09.1",
+    "important": "Counts of property records are not counts of unique polymer structures; PSMILES and wPSMILES are parallel representations. Units in MD output require source confirmation."
+  },
+  "n_files": 66,
+  "n_errors": 0,
+  "clean_export": null,
+  "figure_created": false,
+  "files": [
+    {
+      "file": "PSMILES/MD_300/Cp/alternating_Cp.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 20475,
+      "columns": [
+        "smiles",
+        "Cp"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 20475,
+          "missing_or_nonnumeric": 0,
+          "min": 1351.349984104874,
+          "p01": 1976.1452128092951,
+          "median": 2772.119955317355,
+          "p99": 3918.015879181494,
+          "max": 4813.1669495637325,
+          "std": 407.7944222710922
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 20475,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "sampled",
+        "unique_total": 20475,
+        "checked": 20000,
+        "valid": 20000,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/Cp/homopolymer_Cp.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 276,
+      "columns": [
+        "smiles",
+        "Cp"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 276,
+          "missing_or_nonnumeric": 0,
+          "min": 1466.857983335344,
+          "p01": 1663.6631030662493,
+          "median": 2845.0291310786497,
+          "p99": 4314.526481528169,
+          "max": 4408.104543869948,
+          "std": 636.7511187408511
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 276,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 276,
+        "checked": 276,
+        "valid": 276,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/Cp/random_Cp.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 0,
+      "columns": [
+        "smiles_list",
+        "copolymer_ratio",
+        "copolymer_architecture",
+        "Cp"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles_list": 0,
+        "copolymer_ratio": 0,
+        "copolymer_architecture": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 0,
+          "missing_or_nonnumeric": 0,
+          "min": null,
+          "p01": null,
+          "median": null,
+          "p99": null,
+          "max": null,
+          "std": null
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 0,
+      "rdkit": {
+        "status": "not_applicable",
+        "reason": "smiles_list is multi-component, not a single molecule"
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/Cv/homopolymer_Cv.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 0,
+      "columns": [
+        "smiles",
+        "Cv"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cv": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cv"
+      ],
+      "properties": {
+        "Cv": {
+          "valid_numeric": 0,
+          "missing_or_nonnumeric": 0,
+          "min": null,
+          "p01": null,
+          "median": null,
+          "p99": null,
+          "max": null,
+          "std": null
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 0,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 0,
+        "checked": 0,
+        "valid": 0,
+        "invalid": 0,
+        "valid_rate": null,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/density/alternating_density.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 20475,
+      "columns": [
+        "smiles",
+        "density"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 20475,
+          "missing_or_nonnumeric": 0,
+          "min": 0.8186158627350001,
+          "p01": 0.9451772584541,
+          "median": 1.21524490915,
+          "p99": 1.5537667030029996,
+          "max": 2.0083082113,
+          "std": 0.12737672574551442
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 20475,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "sampled",
+        "unique_total": 20475,
+        "checked": 20000,
+        "valid": 20000,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/density/homopolymer_density.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 276,
+      "columns": [
+        "smiles",
+        "density"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 276,
+          "missing_or_nonnumeric": 0,
+          "min": 0.8516694641400001,
+          "p01": 0.8708789102912501,
+          "median": 1.1852759372500001,
+          "p99": 1.6433929200000001,
+          "max": 1.79172397225,
+          "std": 0.19467597244749188
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 276,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 276,
+        "checked": 276,
+        "valid": 276,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/density/random_density.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 0,
+      "columns": [
+        "smiles_list",
+        "copolymer_ratio",
+        "copolymer_architecture",
+        "density"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles_list": 0,
+        "copolymer_ratio": 0,
+        "copolymer_architecture": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 0,
+          "missing_or_nonnumeric": 0,
+          "min": null,
+          "p01": null,
+          "median": null,
+          "p99": null,
+          "max": null,
+          "std": null
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 0,
+      "rdkit": {
+        "status": "not_applicable",
+        "reason": "smiles_list is multi-component, not a single molecule"
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/refractive_index/alternating_refractive_index.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 19314,
+      "columns": [
+        "smiles",
+        "refractive_index"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 19314,
+          "missing_or_nonnumeric": 0,
+          "min": 1.1881866619330217,
+          "p01": 1.2481320460453915,
+          "median": 1.55662874440495,
+          "p99": 1.8648882195604892,
+          "max": 2.244550923282884,
+          "std": 0.12316633543396471
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 19314,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 19314,
+        "checked": 19314,
+        "valid": 19314,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/refractive_index/homopolymer_refractive_index.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 244,
+      "columns": [
+        "smiles",
+        "refractive_index"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 244,
+          "missing_or_nonnumeric": 0,
+          "min": 1.3650723281289683,
+          "p01": 1.3935864773666198,
+          "median": 1.5496201040424846,
+          "p99": 1.7206512843787332,
+          "max": 1.8399553506122526,
+          "std": 0.07116617084443531
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 244,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 244,
+        "checked": 244,
+        "valid": 244,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/refractive_index/random_refractive_index.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 0,
+      "columns": [
+        "smiles_list",
+        "copolymer_ratio",
+        "copolymer_architecture",
+        "refractive_index"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles_list": 0,
+        "copolymer_ratio": 0,
+        "copolymer_architecture": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 0,
+          "missing_or_nonnumeric": 0,
+          "min": null,
+          "p01": null,
+          "median": null,
+          "p99": null,
+          "max": null,
+          "std": null
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 0,
+      "rdkit": {
+        "status": "not_applicable",
+        "reason": "smiles_list is multi-component, not a single molecule"
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/Rg/alternating_Rg.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 20475,
+      "columns": [
+        "smiles",
+        "Rg"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 20475,
+          "missing_or_nonnumeric": 0,
+          "min": 3.9486015333333353,
+          "p01": 4.594282279,
+          "median": 6.3103495616666665,
+          "p99": 11.461768778666608,
+          "max": 22.484766025000013,
+          "std": 1.4356010670711379
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 20475,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "sampled",
+        "unique_total": 20475,
+        "checked": 20000,
+        "valid": 20000,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/Rg/homopolymer_Rg.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 276,
+      "columns": [
+        "smiles",
+        "Rg"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 276,
+          "missing_or_nonnumeric": 0,
+          "min": 4.456835405000002,
+          "p01": 4.56972824333333,
+          "median": 5.851692565,
+          "p99": 12.386100574999992,
+          "max": 15.135053533333325,
+          "std": 1.5276657514906067
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 276,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 276,
+        "checked": 276,
+        "valid": 276,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_300/Rg/random_Rg.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 0,
+      "columns": [
+        "smiles_list",
+        "copolymer_ratio",
+        "copolymer_architecture",
+        "Rg"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles_list": 0,
+        "copolymer_ratio": 0,
+        "copolymer_architecture": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 0,
+          "missing_or_nonnumeric": 0,
+          "min": null,
+          "p01": null,
+          "median": null,
+          "p99": null,
+          "max": null,
+          "std": null
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 0,
+      "rdkit": {
+        "status": "not_applicable",
+        "reason": "smiles_list is multi-component, not a single molecule"
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/Cp/alternating_Cp.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 27802,
+      "columns": [
+        "smiles",
+        "Cp"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 27802,
+          "missing_or_nonnumeric": 0,
+          "min": 1075.4239896340657,
+          "p01": 1912.0944687062984,
+          "median": 2706.0717584408285,
+          "p99": 4039.5321354589337,
+          "max": 5129.058789576579,
+          "std": 411.60591530222547
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 27802,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "sampled",
+        "unique_total": 27802,
+        "checked": 20000,
+        "valid": 20000,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/Cp/homopolymer_Cp.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 1800,
+      "columns": [
+        "smiles",
+        "Cp"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 1800,
+          "missing_or_nonnumeric": 0,
+          "min": 701.3558893234766,
+          "p01": 1598.6172706581592,
+          "median": 2739.32164730992,
+          "p99": 4590.5583071277915,
+          "max": 5025.191659605032,
+          "std": 674.409664367445
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 1800,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 1800,
+        "checked": 1800,
+        "valid": 1800,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/Cp/random_Cp.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 9331,
+      "columns": [
+        "smiles_list",
+        "copolymer_ratio",
+        "copolymer_architecture",
+        "Cp"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles_list": 0,
+        "copolymer_ratio": 0,
+        "copolymer_architecture": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 9331,
+          "missing_or_nonnumeric": 0,
+          "min": 991.482095838647,
+          "p01": 1817.3931735476392,
+          "median": 2605.383320462017,
+          "p99": 4254.456009143366,
+          "max": 5276.565188341297,
+          "std": 552.1648342407061
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 9331,
+      "rdkit": {
+        "status": "not_applicable",
+        "reason": "smiles_list is multi-component, not a single molecule"
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/Cv/homopolymer_Cv.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 1788,
+      "columns": [
+        "smiles",
+        "Cv"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cv": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cv"
+      ],
+      "properties": {
+        "Cv": {
+          "valid_numeric": 1788,
+          "missing_or_nonnumeric": 0,
+          "min": 0.5988726169137621,
+          "p01": 0.7943520340987923,
+          "median": 1.0986702912563044,
+          "p99": 1.4962260001388676,
+          "max": 1.5356531898365422,
+          "std": 0.1605107039211944
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 1788,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 1788,
+        "checked": 1788,
+        "valid": 1788,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/density/alternating_density.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 27802,
+      "columns": [
+        "smiles",
+        "density"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 27802,
+          "missing_or_nonnumeric": 0,
+          "min": 0.809331555245,
+          "p01": 0.9263920030996,
+          "median": 1.22986039815,
+          "p99": 1.5593952741135,
+          "max": 1.9746346670000001,
+          "std": 0.11996801471413084
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 27802,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "sampled",
+        "unique_total": 27802,
+        "checked": 20000,
+        "valid": 20000,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/density/homopolymer_density.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 1800,
+      "columns": [
+        "smiles",
+        "density"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 1800,
+          "missing_or_nonnumeric": 0,
+          "min": 0.802999278055,
+          "p01": 0.8289990564516,
+          "median": 1.2023196895750001,
+          "p99": 1.8631028959395,
+          "max": 2.3280591566499997,
+          "std": 0.2070252570588436
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 1800,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 1800,
+        "checked": 1800,
+        "valid": 1800,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/density/random_density.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 9331,
+      "columns": [
+        "smiles_list",
+        "copolymer_ratio",
+        "copolymer_architecture",
+        "density"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles_list": 0,
+        "copolymer_ratio": 0,
+        "copolymer_architecture": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 9331,
+          "missing_or_nonnumeric": 0,
+          "min": 0.82093570251,
+          "p01": 0.8857132798385,
+          "median": 1.2100784630499999,
+          "p99": 1.6482786515000016,
+          "max": 2.15525575135,
+          "std": 0.1466829265216954
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 9331,
+      "rdkit": {
+        "status": "not_applicable",
+        "reason": "smiles_list is multi-component, not a single molecule"
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/refractive_index/alternating_refractive_index.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 26509,
+      "columns": [
+        "smiles",
+        "refractive_index"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 26509,
+          "missing_or_nonnumeric": 0,
+          "min": 1.1803361510953132,
+          "p01": 1.2443296993309143,
+          "median": 1.568404185812313,
+          "p99": 1.8482117898204162,
+          "max": 2.432577535909315,
+          "std": 0.12007333577142187
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 26509,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "sampled",
+        "unique_total": 26509,
+        "checked": 20000,
+        "valid": 20000,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/refractive_index/homopolymer_refractive_index.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 1715,
+      "columns": [
+        "smiles",
+        "refractive_index"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 1715,
+          "missing_or_nonnumeric": 0,
+          "min": 1.2959474223133747,
+          "p01": 1.3245506706414678,
+          "median": 1.5309595080460277,
+          "p99": 1.7389876439134042,
+          "max": 1.8537779548252618,
+          "std": 0.08945913602248351
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 1715,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 1715,
+        "checked": 1715,
+        "valid": 1715,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/refractive_index/random_refractive_index.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 9119,
+      "columns": [
+        "smiles_list",
+        "copolymer_ratio",
+        "copolymer_architecture",
+        "refractive_index"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles_list": 0,
+        "copolymer_ratio": 0,
+        "copolymer_architecture": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 9119,
+          "missing_or_nonnumeric": 0,
+          "min": 1.1840304144953178,
+          "p01": 1.2762945146021851,
+          "median": 1.5588673069803876,
+          "p99": 1.802251052033857,
+          "max": 2.5743327351288863,
+          "std": 0.10638568440741529
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 9119,
+      "rdkit": {
+        "status": "not_applicable",
+        "reason": "smiles_list is multi-component, not a single molecule"
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/Rg/alternating_Rg.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 27802,
+      "columns": [
+        "smiles",
+        "Rg"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 27802,
+          "missing_or_nonnumeric": 0,
+          "min": 8.1254159665,
+          "p01": 10.502990334160001,
+          "median": 14.773574102500001,
+          "p99": 43.84558399399991,
+          "max": 59.34790732500003,
+          "std": 6.032338880423453
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 27802,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "sampled",
+        "unique_total": 27802,
+        "checked": 20000,
+        "valid": 20000,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/Rg/homopolymer_Rg.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 1800,
+      "columns": [
+        "smiles",
+        "Rg"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 1800,
+          "missing_or_nonnumeric": 0,
+          "min": 7.787668795500001,
+          "p01": 9.662042777074998,
+          "median": 14.707716492499998,
+          "p99": 50.05575809175003,
+          "max": 58.75617350500005,
+          "std": 8.244526735828034
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 1800,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 1800,
+        "checked": 1800,
+        "valid": 1800,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/MD_5000/Rg/random_Rg.csv",
+      "representation": "PSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 9331,
+      "columns": [
+        "smiles_list",
+        "copolymer_ratio",
+        "copolymer_architecture",
+        "Rg"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles_list": 0,
+        "copolymer_ratio": 0,
+        "copolymer_architecture": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 9331,
+          "missing_or_nonnumeric": 0,
+          "min": 9.512600971,
+          "p01": 10.47875472595,
+          "median": 19.505793059999995,
+          "p99": 49.16803248150001,
+          "max": 56.236602219999995,
+          "std": 9.48966998619338
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 9331,
+      "rdkit": {
+        "status": "not_applicable",
+        "reason": "smiles_list is multi-component, not a single molecule"
+      }
+    },
+    {
+      "file": "PSMILES/PolyMetriX/Tg/Tg.csv",
+      "representation": "PSMILES",
+      "dataset": "PolyMetriX",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 7367,
+      "columns": [
+        "smiles",
+        "Tg_K"
+      ],
+      "architecture": "unspecified",
+      "missing_by_column": {
+        "smiles": 0,
+        "Tg_K": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Tg_K"
+      ],
+      "properties": {
+        "Tg_K": {
+          "valid_numeric": 7367,
+          "missing_or_nonnumeric": 0,
+          "min": 134.15,
+          "p01": 195.15,
+          "median": 410.15,
+          "p99": 663.15,
+          "max": 768.15,
+          "std": 112.70422047435241
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 7367,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 7367,
+        "checked": 7367,
+        "valid": 7367,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/polyVERSE/electron_affinity/electron_affinity_data_polymers_v4.csv",
+      "representation": "PSMILES",
+      "dataset": "polyVERSE",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 368,
+      "columns": [
+        "smiles",
+        "electron_aff"
+      ],
+      "architecture": "unspecified",
+      "missing_by_column": {
+        "smiles": 0,
+        "electron_aff": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "electron_aff"
+      ],
+      "properties": {
+        "electron_aff": {
+          "valid_numeric": 368,
+          "missing_or_nonnumeric": 0,
+          "min": 0.3936,
+          "p01": 0.477174,
+          "median": 2.3113,
+          "p99": 4.715565999999996,
+          "max": 5.1781,
+          "std": 1.089103368801061
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 368,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 368,
+        "checked": 368,
+        "valid": 368,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/polyVERSE/ionization_energy/ionization_energy_data_polymers_v4.csv",
+      "representation": "PSMILES",
+      "dataset": "polyVERSE",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 370,
+      "columns": [
+        "smiles",
+        "ionization_energy"
+      ],
+      "architecture": "unspecified",
+      "missing_by_column": {
+        "smiles": 0,
+        "ionization_energy": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "ionization_energy"
+      ],
+      "properties": {
+        "ionization_energy": {
+          "valid_numeric": 370,
+          "missing_or_nonnumeric": 0,
+          "min": 3.5577,
+          "p01": 4.363415,
+          "median": 6.11595,
+          "p99": 9.046161999999999,
+          "max": 9.8385,
+          "std": 0.9914143546350487
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 370,
+      "duplicate_structure_strings": 0,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 370,
+        "checked": 370,
+        "valid": 370,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/Vipea/EA/alternating_EA.csv",
+      "representation": "PSMILES",
+      "dataset": "Vipea",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 6138,
+      "columns": [
+        "smiles",
+        "EA"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "EA": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "EA"
+      ],
+      "properties": {
+        "EA": {
+          "valid_numeric": 6138,
+          "missing_or_nonnumeric": 0,
+          "min": 1.0226220198698064,
+          "p01": 1.4523358022757362,
+          "median": 2.6860068934534063,
+          "p99": 4.197400178043456,
+          "max": 5.26635546529352,
+          "std": 0.6479311907856873
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 6110,
+      "duplicate_structure_strings": 28,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 6110,
+        "checked": 6110,
+        "valid": 6110,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "PSMILES/Vipea/IP/alternating_IP.csv",
+      "representation": "PSMILES",
+      "dataset": "Vipea",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 6138,
+      "columns": [
+        "smiles",
+        "IP"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "IP": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "IP"
+      ],
+      "properties": {
+        "IP": {
+          "valid_numeric": 6138,
+          "missing_or_nonnumeric": 0,
+          "min": 4.530381128628554,
+          "p01": 4.949433672981811,
+          "median": 5.854327449204659,
+          "p99": 7.208548828794019,
+          "max": 8.203617790047382,
+          "std": 0.5061218394718927
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 6110,
+      "duplicate_structure_strings": 28,
+      "rdkit": {
+        "status": "complete",
+        "unique_total": 6110,
+        "checked": 6110,
+        "valid": 6110,
+        "invalid": 0,
+        "valid_rate": 1.0,
+        "examples_invalid": []
+      }
+    },
+    {
+      "file": "wPSMILES/MD_300/Cp/alternating_Cp.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 20475,
+      "columns": [
+        "smiles",
+        "Cp"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 20475,
+          "missing_or_nonnumeric": 0,
+          "min": 1351.349984104874,
+          "p01": 1976.1452128092951,
+          "median": 2772.119955317355,
+          "p99": 3918.015879181494,
+          "max": 4813.1669495637325,
+          "std": 407.7944222710922
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 20475,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/Cp/homopolymer_Cp.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 276,
+      "columns": [
+        "smiles",
+        "Cp"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 276,
+          "missing_or_nonnumeric": 0,
+          "min": 1466.857983335344,
+          "p01": 1663.6631030662493,
+          "median": 2845.0291310786497,
+          "p99": 4314.526481528169,
+          "max": 4408.104543869948,
+          "std": 636.7511187408511
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 276,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/Cp/random_Cp.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 0,
+      "columns": [
+        "smiles",
+        "Cp"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 0,
+          "missing_or_nonnumeric": 0,
+          "min": null,
+          "p01": null,
+          "median": null,
+          "p99": null,
+          "max": null,
+          "std": null
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 0,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/Cv/homopolymer_Cv.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 0,
+      "columns": [
+        "smiles",
+        "Cv"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cv": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cv"
+      ],
+      "properties": {
+        "Cv": {
+          "valid_numeric": 0,
+          "missing_or_nonnumeric": 0,
+          "min": null,
+          "p01": null,
+          "median": null,
+          "p99": null,
+          "max": null,
+          "std": null
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 0,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/density/alternating_density.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 20475,
+      "columns": [
+        "smiles",
+        "density"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 20475,
+          "missing_or_nonnumeric": 0,
+          "min": 0.8186158627350001,
+          "p01": 0.9451772584541,
+          "median": 1.21524490915,
+          "p99": 1.5537667030029996,
+          "max": 2.0083082113,
+          "std": 0.12737672574551442
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 20475,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/density/homopolymer_density.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 276,
+      "columns": [
+        "smiles",
+        "density"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 276,
+          "missing_or_nonnumeric": 0,
+          "min": 0.8516694641400001,
+          "p01": 0.8708789102912501,
+          "median": 1.1852759372500001,
+          "p99": 1.6433929200000001,
+          "max": 1.79172397225,
+          "std": 0.19467597244749188
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 276,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/density/random_density.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 0,
+      "columns": [
+        "smiles",
+        "density"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 0,
+          "missing_or_nonnumeric": 0,
+          "min": null,
+          "p01": null,
+          "median": null,
+          "p99": null,
+          "max": null,
+          "std": null
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 0,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/refractive_index/alternating_refractive_index.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 19314,
+      "columns": [
+        "smiles",
+        "refractive_index"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 19314,
+          "missing_or_nonnumeric": 0,
+          "min": 1.1881866619330217,
+          "p01": 1.2481320460453915,
+          "median": 1.55662874440495,
+          "p99": 1.8648882195604892,
+          "max": 2.244550923282884,
+          "std": 0.12316633543396471
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 19314,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/refractive_index/homopolymer_refractive_index.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 244,
+      "columns": [
+        "smiles",
+        "refractive_index"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 244,
+          "missing_or_nonnumeric": 0,
+          "min": 1.3650723281289683,
+          "p01": 1.3935864773666198,
+          "median": 1.5496201040424846,
+          "p99": 1.7206512843787332,
+          "max": 1.8399553506122526,
+          "std": 0.07116617084443531
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 244,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/refractive_index/random_refractive_index.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 0,
+      "columns": [
+        "smiles",
+        "refractive_index"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 0,
+          "missing_or_nonnumeric": 0,
+          "min": null,
+          "p01": null,
+          "median": null,
+          "p99": null,
+          "max": null,
+          "std": null
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 0,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/Rg/alternating_Rg.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 20475,
+      "columns": [
+        "smiles",
+        "Rg"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 20475,
+          "missing_or_nonnumeric": 0,
+          "min": 3.9486015333333353,
+          "p01": 4.594282279,
+          "median": 6.3103495616666665,
+          "p99": 11.461768778666608,
+          "max": 22.484766025000013,
+          "std": 1.4356010670711379
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 20475,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/Rg/homopolymer_Rg.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 276,
+      "columns": [
+        "smiles",
+        "Rg"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 276,
+          "missing_or_nonnumeric": 0,
+          "min": 4.456835405000002,
+          "p01": 4.56972824333333,
+          "median": 5.851692565,
+          "p99": 12.386100574999992,
+          "max": 15.135053533333325,
+          "std": 1.5276657514906067
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 276,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_300/Rg/random_Rg.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_300",
+      "simulation_scale": "MD_300",
+      "status": "ok",
+      "rows": 0,
+      "columns": [
+        "smiles",
+        "Rg"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 0,
+          "missing_or_nonnumeric": 0,
+          "min": null,
+          "p01": null,
+          "median": null,
+          "p99": null,
+          "max": null,
+          "std": null
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 0,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/Cp/alternating_Cp.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 27802,
+      "columns": [
+        "smiles",
+        "Cp"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 27802,
+          "missing_or_nonnumeric": 0,
+          "min": 1075.4239896340657,
+          "p01": 1912.0944687062984,
+          "median": 2706.0717584408285,
+          "p99": 4039.5321354589337,
+          "max": 5129.058789576579,
+          "std": 411.60591530222547
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 27802,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/Cp/homopolymer_Cp.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 1800,
+      "columns": [
+        "smiles",
+        "Cp"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 1800,
+          "missing_or_nonnumeric": 0,
+          "min": 701.3558893234766,
+          "p01": 1598.6172706581592,
+          "median": 2739.32164730992,
+          "p99": 4590.5583071277915,
+          "max": 5025.191659605032,
+          "std": 674.409664367445
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 1800,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/Cp/random_Cp.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 9331,
+      "columns": [
+        "smiles",
+        "Cp"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cp": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cp"
+      ],
+      "properties": {
+        "Cp": {
+          "valid_numeric": 9331,
+          "missing_or_nonnumeric": 0,
+          "min": 991.482095838647,
+          "p01": 1817.3931735476392,
+          "median": 2605.383320462017,
+          "p99": 4254.456009143366,
+          "max": 5276.565188341297,
+          "std": 552.1648342407061
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 9331,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/Cv/homopolymer_Cv.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 1788,
+      "columns": [
+        "smiles",
+        "Cv"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Cv": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Cv"
+      ],
+      "properties": {
+        "Cv": {
+          "valid_numeric": 1788,
+          "missing_or_nonnumeric": 0,
+          "min": 0.5988726169137621,
+          "p01": 0.7943520340987923,
+          "median": 1.0986702912563044,
+          "p99": 1.4962260001388676,
+          "max": 1.5356531898365422,
+          "std": 0.1605107039211944
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 1788,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/density/alternating_density.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 27802,
+      "columns": [
+        "smiles",
+        "density"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 27802,
+          "missing_or_nonnumeric": 0,
+          "min": 0.809331555245,
+          "p01": 0.9263920030996,
+          "median": 1.22986039815,
+          "p99": 1.5593952741135,
+          "max": 1.9746346670000001,
+          "std": 0.11996801471413084
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 27802,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/density/homopolymer_density.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 1800,
+      "columns": [
+        "smiles",
+        "density"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 1800,
+          "missing_or_nonnumeric": 0,
+          "min": 0.802999278055,
+          "p01": 0.8289990564516,
+          "median": 1.2023196895750001,
+          "p99": 1.8631028959395,
+          "max": 2.3280591566499997,
+          "std": 0.2070252570588436
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 1800,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/density/random_density.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 9331,
+      "columns": [
+        "smiles",
+        "density"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles": 0,
+        "density": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "density"
+      ],
+      "properties": {
+        "density": {
+          "valid_numeric": 9331,
+          "missing_or_nonnumeric": 0,
+          "min": 0.82093570251,
+          "p01": 0.8857132798385,
+          "median": 1.2100784630499999,
+          "p99": 1.6482786515000016,
+          "max": 2.15525575135,
+          "std": 0.1466829265216954
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 9331,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/refractive_index/alternating_refractive_index.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 26509,
+      "columns": [
+        "smiles",
+        "refractive_index"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 26509,
+          "missing_or_nonnumeric": 0,
+          "min": 1.1803361510953132,
+          "p01": 1.2443296993309143,
+          "median": 1.568404185812313,
+          "p99": 1.8482117898204162,
+          "max": 2.432577535909315,
+          "std": 0.12007333577142187
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 26509,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/refractive_index/homopolymer_refractive_index.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 1715,
+      "columns": [
+        "smiles",
+        "refractive_index"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 1715,
+          "missing_or_nonnumeric": 0,
+          "min": 1.2959474223133747,
+          "p01": 1.3245506706414678,
+          "median": 1.5309595080460277,
+          "p99": 1.7389876439134042,
+          "max": 1.8537779548252618,
+          "std": 0.08945913602248351
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 1715,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/refractive_index/random_refractive_index.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 9119,
+      "columns": [
+        "smiles",
+        "refractive_index"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles": 0,
+        "refractive_index": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "refractive_index"
+      ],
+      "properties": {
+        "refractive_index": {
+          "valid_numeric": 9119,
+          "missing_or_nonnumeric": 0,
+          "min": 1.1840304144953178,
+          "p01": 1.2762945146021851,
+          "median": 1.5588673069803876,
+          "p99": 1.802251052033857,
+          "max": 2.5743327351288863,
+          "std": 0.10638568440741529
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 9119,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/Rg/alternating_Rg.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 27802,
+      "columns": [
+        "smiles",
+        "Rg"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 27802,
+          "missing_or_nonnumeric": 0,
+          "min": 8.1254159665,
+          "p01": 10.502990334160001,
+          "median": 14.773574102500001,
+          "p99": 43.84558399399991,
+          "max": 59.34790732500003,
+          "std": 6.032338880423453
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 27802,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/Rg/homopolymer_Rg.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 1800,
+      "columns": [
+        "smiles",
+        "Rg"
+      ],
+      "architecture": "homopolymer",
+      "missing_by_column": {
+        "smiles": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 1800,
+          "missing_or_nonnumeric": 0,
+          "min": 7.787668795500001,
+          "p01": 9.662042777074998,
+          "median": 14.707716492499998,
+          "p99": 50.05575809175003,
+          "max": 58.75617350500005,
+          "std": 8.244526735828034
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 1800,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/MD_5000/Rg/random_Rg.csv",
+      "representation": "wPSMILES",
+      "dataset": "MD_5000",
+      "simulation_scale": "MD_5000",
+      "status": "ok",
+      "rows": 9331,
+      "columns": [
+        "smiles",
+        "Rg"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles": 0,
+        "Rg": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Rg"
+      ],
+      "properties": {
+        "Rg": {
+          "valid_numeric": 9331,
+          "missing_or_nonnumeric": 0,
+          "min": 9.512600971,
+          "p01": 10.47875472595,
+          "median": 19.505793059999995,
+          "p99": 49.16803248150001,
+          "max": 56.236602219999995,
+          "std": 9.48966998619338
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 9331,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/PolyMetriX/Tg/Tg.csv",
+      "representation": "wPSMILES",
+      "dataset": "PolyMetriX",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 7367,
+      "columns": [
+        "smiles",
+        "Tg_K"
+      ],
+      "architecture": "unspecified",
+      "missing_by_column": {
+        "smiles": 0,
+        "Tg_K": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "Tg_K"
+      ],
+      "properties": {
+        "Tg_K": {
+          "valid_numeric": 7367,
+          "missing_or_nonnumeric": 0,
+          "min": 134.15,
+          "p01": 195.15,
+          "median": 410.15,
+          "p99": 663.15,
+          "max": 768.15,
+          "std": 112.70422047435241
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 7367,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/polyVERSE/electron_affinity/electron_affinity_data_polymers_v4.csv",
+      "representation": "wPSMILES",
+      "dataset": "polyVERSE",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 368,
+      "columns": [
+        "smiles",
+        "electron_aff"
+      ],
+      "architecture": "unspecified",
+      "missing_by_column": {
+        "smiles": 0,
+        "electron_aff": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "electron_aff"
+      ],
+      "properties": {
+        "electron_aff": {
+          "valid_numeric": 368,
+          "missing_or_nonnumeric": 0,
+          "min": 0.3936,
+          "p01": 0.477174,
+          "median": 2.3113,
+          "p99": 4.715565999999996,
+          "max": 5.1781,
+          "std": 1.089103368801061
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 368,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/polyVERSE/ionization_energy/ionization_energy_data_polymers_v4.csv",
+      "representation": "wPSMILES",
+      "dataset": "polyVERSE",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 370,
+      "columns": [
+        "smiles",
+        "ionization_energy"
+      ],
+      "architecture": "unspecified",
+      "missing_by_column": {
+        "smiles": 0,
+        "ionization_energy": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "ionization_energy"
+      ],
+      "properties": {
+        "ionization_energy": {
+          "valid_numeric": 370,
+          "missing_or_nonnumeric": 0,
+          "min": 3.5577,
+          "p01": 4.363415,
+          "median": 6.11595,
+          "p99": 9.046161999999999,
+          "max": 9.8385,
+          "std": 0.9914143546350487
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 370,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/Vipea/EA/alternating_EA.csv",
+      "representation": "wPSMILES",
+      "dataset": "Vipea",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 6138,
+      "columns": [
+        "smiles",
+        "EA"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "EA": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "EA"
+      ],
+      "properties": {
+        "EA": {
+          "valid_numeric": 6138,
+          "missing_or_nonnumeric": 0,
+          "min": 1.0226220198698064,
+          "p01": 1.4523358022757362,
+          "median": 2.6860068934534063,
+          "p99": 4.197400178043456,
+          "max": 5.26635546529352,
+          "std": 0.6479311907856873
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 6138,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/Vipea/EA/block_EA.csv",
+      "representation": "wPSMILES",
+      "dataset": "Vipea",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 18414,
+      "columns": [
+        "smiles",
+        "EA"
+      ],
+      "architecture": "block",
+      "missing_by_column": {
+        "smiles": 0,
+        "EA": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "EA"
+      ],
+      "properties": {
+        "EA": {
+          "valid_numeric": 18414,
+          "missing_or_nonnumeric": 0,
+          "min": 1.162049527584056,
+          "p01": 1.6562598524302103,
+          "median": 2.8273429563602206,
+          "p99": 4.357044042582534,
+          "max": 6.266253602804037,
+          "std": 0.6539854625777513
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 18414,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/Vipea/EA/random_EA.csv",
+      "representation": "wPSMILES",
+      "dataset": "Vipea",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 18414,
+      "columns": [
+        "smiles",
+        "EA"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles": 0,
+        "EA": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "EA"
+      ],
+      "properties": {
+        "EA": {
+          "valid_numeric": 18414,
+          "missing_or_nonnumeric": 0,
+          "min": 1.080461488771082,
+          "p01": 1.5620183761408761,
+          "median": 2.7575009415498344,
+          "p99": 4.258049810930951,
+          "max": 6.008108879551298,
+          "std": 0.6501425668028538
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 18414,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/Vipea/IP/alternating_IP.csv",
+      "representation": "wPSMILES",
+      "dataset": "Vipea",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 6138,
+      "columns": [
+        "smiles",
+        "IP"
+      ],
+      "architecture": "alternating",
+      "missing_by_column": {
+        "smiles": 0,
+        "IP": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "IP"
+      ],
+      "properties": {
+        "IP": {
+          "valid_numeric": 6138,
+          "missing_or_nonnumeric": 0,
+          "min": 4.530381128628554,
+          "p01": 4.949433672981811,
+          "median": 5.854327449204659,
+          "p99": 7.208548828794019,
+          "max": 8.203617790047382,
+          "std": 0.5061218394718927
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 6138,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/Vipea/IP/block_IP.csv",
+      "representation": "wPSMILES",
+      "dataset": "Vipea",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 18414,
+      "columns": [
+        "smiles",
+        "IP"
+      ],
+      "architecture": "block",
+      "missing_by_column": {
+        "smiles": 0,
+        "IP": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "IP"
+      ],
+      "properties": {
+        "IP": {
+          "valid_numeric": 18414,
+          "missing_or_nonnumeric": 0,
+          "min": 4.207267361773649,
+          "p01": 4.8528040386180935,
+          "median": 5.787153714494841,
+          "p99": 7.1450973568961595,
+          "max": 8.239513924104035,
+          "std": 0.5332810751505436
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 18414,
+      "duplicate_structure_strings": 0
+    },
+    {
+      "file": "wPSMILES/Vipea/IP/random_IP.csv",
+      "representation": "wPSMILES",
+      "dataset": "Vipea",
+      "simulation_scale": "not_MD",
+      "status": "ok",
+      "rows": 18414,
+      "columns": [
+        "smiles",
+        "IP"
+      ],
+      "architecture": "random",
+      "missing_by_column": {
+        "smiles": 0,
+        "IP": 0
+      },
+      "duplicate_full_rows": 0,
+      "property_columns": [
+        "IP"
+      ],
+      "properties": {
+        "IP": {
+          "valid_numeric": 18414,
+          "missing_or_nonnumeric": 0,
+          "min": 4.29910050043837,
+          "p01": 4.888984739586558,
+          "median": 5.832094056613332,
+          "p99": 7.196829348183872,
+          "max": 8.644311911720663,
+          "std": 0.5303251424173101
+        }
+      },
+      "missing_structure": 0,
+      "unique_structure_strings": 18414,
+      "duplicate_structure_strings": 0
+    }
+  ]
+}

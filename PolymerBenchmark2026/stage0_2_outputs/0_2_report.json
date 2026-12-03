@@ -1,0 +1,57 @@
+{
+  "version": "0_2",
+  "created_utc": "2026-11-07T00:48:02.262888+00:00",
+  "source": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\PolymerBenchmark2026\\Datasets",
+  "n_source_files": 28,
+  "n_samples": 46300,
+  "n_unique_chemistry_groups": 46300,
+  "split_group_counts": {
+    "train": 37040,
+    "val": 4630,
+    "test": 4630
+  },
+  "split_row_counts": {
+    "val": 4630,
+    "train": 37040,
+    "test": 4630
+  },
+  "properties": [
+    "Cp",
+    "Cv",
+    "Rg",
+    "density",
+    "refractive_index",
+    "Tg_K"
+  ],
+  "labeled_rows_per_property": {
+    "Cp": 38933,
+    "Cv": 1788,
+    "Rg": 38933,
+    "density": 38933,
+    "refractive_index": 37343,
+    "Tg_K": 7367
+  },
+  "architecture_counts": {
+    "alternating": 27802,
+    "homopolymer": 1800,
+    "random": 9331,
+    "unspecified": 7367
+  },
+  "source_counts": {
+    "MD_5000": 38933,
+    "PolyMetriX": 7367
+  },
+  "n_label_conflicts_excluded": 0,
+  "pairing_policy": "PSMILES to wPSMILES paired only if entire corresponding ordered property arrays agree exactly",
+  "cautions": [
+    "No invented BigSMILES",
+    "Atom graphs are repeat-unit graphs, not polymer networks",
+    "Monomer composition ratios may be missing for alternating copolymers",
+    "No target scaling before splitting",
+    "MD properties are simulation-derived",
+    "Experimental Tg and MD inputs may have distinct label domains",
+    "Group keys use architecture and canonical monomer structure; related scaffold leakage is still possible"
+  ],
+  "rdkit_version": "2026.09.1",
+  "seed": 42
+}

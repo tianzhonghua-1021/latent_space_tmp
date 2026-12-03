@@ -1,0 +1,930 @@
+{
+  "stage": "0_3_pretraining_reliability_audit",
+  "created_utc": "2026-11-07T07:05:45.775162+00:00",
+  "inputs": {
+    "master_path": "D:\\TJU\\Automatic experiment\\meso_encoder\\polybench2026\\PolymerBenchmark2026\\stage0_2_outputs\\0_2_master.csv",
+    "master_sha256": "725745231eb9308a5c4514a93ffd75ba68321f09efd476307ddce0cba5dd0652",
+    "optional_bcp": "D:\\TJU\\Automatic experiment\\meso_encoder\\BCPs.xlsx"
+  },
+  "config": {
+    "seed": 42,
+    "max_fp_monomers": 3000,
+    "max_neighbor_train": 800,
+    "max_neighbor_holdout": 200,
+    "rdkit_available": true
+  },
+  "split_integrity": {
+    "rows": 46300,
+    "duplicate_record_id_count": 0,
+    "duplicate_full_row_count": 0,
+    "split_row_counts": {
+      "train": 37040,
+      "val": 4630,
+      "test": 4630
+    },
+    "split_chemical_group_counts": {
+      "train": 37040,
+      "val": 4630,
+      "test": 4630
+    },
+    "group_overlap_counts": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "passed_group_isolation": true,
+    "source_by_split": {
+      "MD_5000": {
+        "test": 3897,
+        "train": 31095,
+        "val": 3941
+      },
+      "PolyMetriX": {
+        "test": 733,
+        "train": 5945,
+        "val": 689
+      }
+    },
+    "largest_group_size": 1,
+    "top_10_group_share": 0.00021598272138228941,
+    "warnings": []
+  },
+  "chemical_diversity": {
+    "unique_chemistry_groups": 46300,
+    "rows_per_group": {
+      "n": 46300,
+      "mean": 1.0,
+      "std": 0.0,
+      "unique_values": 1,
+      "quantiles": {
+        "0.0": 1.0,
+        "0.01": 1.0,
+        "0.05": 1.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.95": 1.0,
+        "0.99": 1.0,
+        "1.0": 1.0
+      },
+      "iqr": 0.0,
+      "fraction_identical_to_mode": 1.0,
+      "outside_1p5_iqr_fraction": 0.0
+    },
+    "architectures": {
+      "alternating": 27802,
+      "homopolymer": 1800,
+      "random": 9331,
+      "unspecified": 7367
+    },
+    "unique_group_architectures": {
+      "alternating": 27802,
+      "homopolymer": 1800,
+      "random": 9331,
+      "unspecified": 7367
+    },
+    "monomers_per_row": {
+      "1": 36969,
+      "2": 9331
+    },
+    "rows_with_unspecified_fraction": 36969,
+    "rows_with_invalid_fraction": 0,
+    "monomers": {
+      "unique_monomers": 36807,
+      "singleton_monomers": 34827,
+      "top_10_monomers": [
+        {
+          "smiles": "*c1ccc2c(c1)C(C)(C)c1cc(*)ccc1-2",
+          "row_frequency": 663
+        },
+        {
+          "smiles": "*c1cc2cc3sc(*)cc3cc2s1",
+          "row_frequency": 658
+        },
+        {
+          "smiles": "*c1ccc2c(c1)S(=O)(=O)c1cc(*)ccc1-2",
+          "row_frequency": 655
+        },
+        {
+          "smiles": "*c1ccc(*)c2nsnc12",
+          "row_frequency": 648
+        },
+        {
+          "smiles": "*c1ccc(-c2ccc(*)s2)s1",
+          "row_frequency": 642
+        },
+        {
+          "smiles": "*c1ccc2c(c1)[nH]c1cc(*)ccc12",
+          "row_frequency": 628
+        },
+        {
+          "smiles": "*c1cc2ccc3cc(*)cc4ccc(c1)c2c34",
+          "row_frequency": 615
+        },
+        {
+          "smiles": "*c1ccc(*)cc1",
+          "row_frequency": 609
+        },
+        {
+          "smiles": "*c1cc(F)c(*)cc1F",
+          "row_frequency": 589
+        },
+        {
+          "smiles": "*CC(*)(C)OC",
+          "row_frequency": 20
+        }
+      ],
+      "effective_monomer_diversity_inverse_simpson": 815.0946029576965,
+      "fraction_of_monomer_occurrences_top_10": 0.10296470757447726,
+      "monomer_overlap_between_splits": {
+        "train_val": {
+          "count": 1060,
+          "fraction_of_smaller_set": 0.23446140234461402
+        },
+        "train_test": {
+          "count": 1047,
+          "fraction_of_smaller_set": 0.2313300927971719
+        },
+        "val_test": {
+          "count": 596,
+          "fraction_of_smaller_set": 0.1318292413182924
+        }
+      }
+    },
+    "chemistry_group_components_example": [
+      {
+        "group": "5a630c279d81fd9c3048",
+        "monomers": [
+          "*CC(CC(*)c1ccc(Cl)c(F)c1)c1ccccc1C(=O)OCCCCC"
+        ]
+      },
+      {
+        "group": "1966aabbd8702ed9ec04",
+        "monomers": [
+          "*CC(CCCC=C(*)c1ccc(Cl)cc1)c1ccccc1C(=O)OCCCCC"
+        ]
+      },
+      {
+        "group": "9730bc04f2014eb2c5eb",
+        "monomers": [
+          "*CC(CC(*)C(=O)OC(C)C)c1ccccc1C(=O)OCCCCC"
+        ]
+      }
+    ]
+  },
+  "property_quality": {
+    "Cp": {
+      "status": "ok",
+      "n_observed": 38933,
+      "fraction_observed": 0.8408855291576673,
+      "labeled_chemistry_groups": 38933,
+      "source_dataset_counts": {
+        "MD_5000": 38933
+      },
+      "per_split": {
+        "train": {
+          "n": 31095,
+          "mean": 2734.724792280733,
+          "std": 463.26876029650344,
+          "unique_values": 31095,
+          "quantiles": {
+            "0.0": 701.3558893234766,
+            "0.01": 1851.1728622268517,
+            "0.05": 2069.456642398352,
+            "0.25": 2429.3758671420396,
+            "0.5": 2690.0263516878103,
+            "0.75": 2967.8007895426954,
+            "0.95": 3612.245874269588,
+            "0.99": 4157.124675553739,
+            "1.0": 5276.565188341297
+          },
+          "iqr": 538.4249224006558,
+          "fraction_identical_to_mode": 3.215951117543013e-05,
+          "outside_1p5_iqr_fraction": 0.0335102106447982
+        },
+        "val": {
+          "n": 3941,
+          "mean": 2734.1503800704213,
+          "std": 467.26005352210467,
+          "unique_values": 3941,
+          "quantiles": {
+            "0.0": 1174.6571191986404,
+            "0.01": 1850.6111976832517,
+            "0.05": 2058.981744057384,
+            "0.25": 2416.8201907342223,
+            "0.5": 2692.9376441921936,
+            "0.75": 2977.0512957004835,
+            "0.95": 3590.6626661283267,
+            "0.99": 4193.640226644562,
+            "1.0": 4811.861368828684
+          },
+          "iqr": 560.2311049662612,
+          "fraction_identical_to_mode": 0.0002537427048972342,
+          "outside_1p5_iqr_fraction": 0.029180411063181935
+        },
+        "test": {
+          "n": 3897,
+          "mean": 2746.8709287397546,
+          "std": 473.20628507367024,
+          "unique_values": 3897,
+          "quantiles": {
+            "0.0": 1075.4239896340657,
+            "0.01": 1855.3995005789693,
+            "0.05": 2076.2788389289467,
+            "0.25": 2437.2079394659186,
+            "0.5": 2703.2331765861645,
+            "0.75": 2975.7020480688025,
+            "0.95": 3608.5059344264487,
+            "0.99": 4225.166218368287,
+            "1.0": 5119.2098576507515
+          },
+          "iqr": 538.4941086028839,
+          "fraction_identical_to_mode": 0.00025660764690787786,
+          "outside_1p5_iqr_fraction": 0.037721324095458045
+        }
+      },
+      "test_outside_train_target_range_fraction": 0.0,
+      "groups_with_repeated_target_measurements": 0,
+      "repeated_groups_nonzero_std_fraction": null,
+      "within_group_target_std": {
+        "n": 0
+      },
+      "repeated_group_note": "Variation may reflect distinct composition, simulation condition or source; not necessarily measurement noise."
+    },
+    "Cv": {
+      "status": "ok",
+      "n_observed": 1788,
+      "fraction_observed": 0.038617710583153345,
+      "labeled_chemistry_groups": 1788,
+      "source_dataset_counts": {
+        "MD_5000": 1788
+      },
+      "per_split": {
+        "train": {
+          "n": 1413,
+          "mean": 1.1161853669086352,
+          "std": 0.15825211840914466,
+          "unique_values": 1413,
+          "quantiles": {
+            "0.0": 0.5988726169137621,
+            "0.01": 0.7940371473569897,
+            "0.05": 0.8772749006187015,
+            "0.25": 0.9989204348589522,
+            "0.5": 1.1000319146658841,
+            "0.75": 1.2347511725469902,
+            "0.95": 1.382621008767446,
+            "0.99": 1.4941320621825258,
+            "1.0": 1.5356531898365422
+          },
+          "iqr": 0.23583073768803797,
+          "fraction_identical_to_mode": 0.0007077140835102619,
+          "outside_1p5_iqr_fraction": 0.0014154281670205238
+        },
+        "val": {
+          "n": 184,
+          "mean": 1.1207124567694244,
+          "std": 0.17332295696035438,
+          "unique_values": 184,
+          "quantiles": {
+            "0.0": 0.7895993693593594,
+            "0.01": 0.8194757784053698,
+            "0.05": 0.8672163380616718,
+            "0.25": 0.975532097353121,
+            "0.5": 1.1001985166342316,
+            "0.75": 1.2534600139843577,
+            "0.95": 1.441499861602343,
+            "0.99": 1.5109038923568094,
+            "1.0": 1.5168529152605008
+          },
+          "iqr": 0.2779279166312367,
+          "fraction_identical_to_mode": 0.005434782608695652,
+          "outside_1p5_iqr_fraction": 0.0
+        },
+        "test": {
+          "n": 191,
+          "mean": 1.1216050759276255,
+          "std": 0.1650048097025006,
+          "unique_values": 191,
+          "quantiles": {
+            "0.0": 0.6302882614782053,
+            "0.01": 0.7942464387628967,
+            "0.05": 0.8893455120259957,
+            "0.25": 0.9934329098742923,
+            "0.5": 1.0918004235570893,
+            "0.75": 1.2512320970620785,
+            "0.95": 1.422580113498253,
+            "0.99": 1.46250871288674,
+            "1.0": 1.5075007704665246
+          },
+          "iqr": 0.25779918718778616,
+          "fraction_identical_to_mode": 0.005235602094240838,
+          "outside_1p5_iqr_fraction": 0.0
+        }
+      },
+      "test_outside_train_target_range_fraction": 0.0,
+      "groups_with_repeated_target_measurements": 0,
+      "repeated_groups_nonzero_std_fraction": null,
+      "within_group_target_std": {
+        "n": 0
+      },
+      "repeated_group_note": "Variation may reflect distinct composition, simulation condition or source; not necessarily measurement noise."
+    },
+    "Rg": {
+      "status": "ok",
+      "n_observed": 38933,
+      "fraction_observed": 0.8408855291576673,
+      "labeled_chemistry_groups": 38933,
+      "source_dataset_counts": {
+        "MD_5000": 38933
+      },
+      "per_split": {
+        "train": {
+          "n": 31095,
+          "mean": 17.905372962446034,
+          "std": 7.534378255048803,
+          "unique_values": 31095,
+          "quantiles": {
+            "0.0": 8.1254159665,
+            "0.01": 10.423131671719998,
+            "0.05": 11.5060189154,
+            "0.25": 13.532574064249998,
+            "0.5": 15.240124730000009,
+            "0.75": 19.035707350000003,
+            "0.95": 36.27473870899998,
+            "0.99": 46.38046822480004,
+            "1.0": 59.34790732500003
+          },
+          "iqr": 5.503133285750005,
+          "fraction_identical_to_mode": 3.215951117543013e-05,
+          "outside_1p5_iqr_fraction": 0.10284611673902556
+        },
+        "val": {
+          "n": 3941,
+          "mean": 18.006578699862473,
+          "std": 7.707059613732089,
+          "unique_values": 3941,
+          "quantiles": {
+            "0.0": 7.787668795500001,
+            "0.01": 10.371947472300004,
+            "0.05": 11.409955644999991,
+            "0.25": 13.465656980000002,
+            "0.5": 15.237069853000005,
+            "0.75": 19.252435695,
+            "0.95": 37.39823788499999,
+            "0.99": 46.14670651999999,
+            "1.0": 54.47295395
+          },
+          "iqr": 5.786778714999997,
+          "fraction_identical_to_mode": 0.0002537427048972342,
+          "outside_1p5_iqr_fraction": 0.10378076630296879
+        },
+        "test": {
+          "n": 3897,
+          "mean": 17.786762113937005,
+          "std": 7.395463131852266,
+          "unique_values": 3897,
+          "quantiles": {
+            "0.0": 9.376267689499993,
+            "0.01": 10.360013309639998,
+            "0.05": 11.478560981199992,
+            "0.25": 13.465666258000002,
+            "0.5": 15.223487924999992,
+            "0.75": 18.8790847,
+            "0.95": 35.73790963000001,
+            "0.99": 44.86123798280002,
+            "1.0": 58.75617350500005
+          },
+          "iqr": 5.4134184419999976,
+          "fraction_identical_to_mode": 0.00025660764690787786,
+          "outside_1p5_iqr_fraction": 0.1067487811136772
+        }
+      },
+      "test_outside_train_target_range_fraction": 0.0,
+      "groups_with_repeated_target_measurements": 0,
+      "repeated_groups_nonzero_std_fraction": null,
+      "within_group_target_std": {
+        "n": 0
+      },
+      "repeated_group_note": "Variation may reflect distinct composition, simulation condition or source; not necessarily measurement noise."
+    },
+    "density": {
+      "status": "ok",
+      "n_observed": 38933,
+      "fraction_observed": 0.8408855291576673,
+      "labeled_chemistry_groups": 38933,
+      "source_dataset_counts": {
+        "MD_5000": 38933
+      },
+      "per_split": {
+        "train": {
+          "n": 31095,
+          "mean": 1.2222350680175142,
+          "std": 0.13226027628083875,
+          "unique_values": 31095,
+          "quantiles": {
+            "0.0": 0.8086521519000001,
+            "0.01": 0.9051123924069,
+            "0.05": 1.002951096378,
+            "0.25": 1.1461497101,
+            "0.5": 1.2251892380499998,
+            "0.75": 1.2958629815,
+            "0.95": 1.42682712463,
+            "0.99": 1.6074683239590004,
+            "1.0": 2.3280591566499997
+          },
+          "iqr": 0.14971327140000001,
+          "fraction_identical_to_mode": 3.215951117543013e-05,
+          "outside_1p5_iqr_fraction": 0.03621160958353433
+        },
+        "val": {
+          "n": 3941,
+          "mean": 1.22108807119525,
+          "std": 0.13235644380845454,
+          "unique_values": 3941,
+          "quantiles": {
+            "0.0": 0.810744505025,
+            "0.01": 0.9074451951060001,
+            "0.05": 1.00527374285,
+            "0.25": 1.1452013493,
+            "0.5": 1.2232699954,
+            "0.75": 1.2926637462500001,
+            "0.95": 1.4225089672499998,
+            "0.99": 1.6255248904399997,
+            "1.0": 1.92361836765
+          },
+          "iqr": 0.14746239695000019,
+          "fraction_identical_to_mode": 0.0002537427048972342,
+          "outside_1p5_iqr_fraction": 0.03983760466886577
+        },
+        "test": {
+          "n": 3897,
+          "mean": 1.2198810523925916,
+          "std": 0.13355635163142762,
+          "unique_values": 3897,
+          "quantiles": {
+            "0.0": 0.802999278055,
+            "0.01": 0.898700061042,
+            "0.05": 1.0015336247739999,
+            "0.25": 1.1410550937000001,
+            "0.5": 1.22160588485,
+            "0.75": 1.29649910105,
+            "0.95": 1.42055640157,
+            "0.99": 1.596613987198,
+            "1.0": 1.9531777458000001
+          },
+          "iqr": 0.15544400734999986,
+          "fraction_identical_to_mode": 0.00025660764690787786,
+          "outside_1p5_iqr_fraction": 0.03387220939183987
+        }
+      },
+      "test_outside_train_target_range_fraction": 0.00025660764690787786,
+      "groups_with_repeated_target_measurements": 0,
+      "repeated_groups_nonzero_std_fraction": null,
+      "within_group_target_std": {
+        "n": 0
+      },
+      "repeated_group_note": "Variation may reflect distinct composition, simulation condition or source; not necessarily measurement noise."
+    },
+    "refractive_index": {
+      "status": "ok",
+      "n_observed": 37343,
+      "fraction_observed": 0.8065442764578834,
+      "labeled_chemistry_groups": 37343,
+      "source_dataset_counts": {
+        "MD_5000": 37343
+      },
+      "per_split": {
+        "train": {
+          "n": 29802,
+          "mean": 1.5650285255816954,
+          "std": 0.11619105855379187,
+          "unique_values": 29802,
+          "quantiles": {
+            "0.0": 1.1803361510953132,
+            "0.01": 1.2521376530116999,
+            "0.05": 1.3705674127623355,
+            "0.25": 1.491908721125962,
+            "0.5": 1.5645234149259222,
+            "0.75": 1.6393190927143002,
+            "0.95": 1.7514883063148703,
+            "0.99": 1.84157198755677,
+            "1.0": 2.5743327351288863
+          },
+          "iqr": 0.14741037158833814,
+          "fraction_identical_to_mode": 3.355479498020267e-05,
+          "outside_1p5_iqr_fraction": 0.022146164686933763
+        },
+        "val": {
+          "n": 3795,
+          "mean": 1.5632084704734834,
+          "std": 0.11592474801481618,
+          "unique_values": 3795,
+          "quantiles": {
+            "0.0": 1.188892253425507,
+            "0.01": 1.2563145274534828,
+            "0.05": 1.3713599159374048,
+            "0.25": 1.4905259816250676,
+            "0.5": 1.562516671391859,
+            "0.75": 1.6405620295849528,
+            "0.95": 1.7492665801184288,
+            "0.99": 1.8329376616038786,
+            "1.0": 2.106646857947455
+          },
+          "iqr": 0.15003604795988523,
+          "fraction_identical_to_mode": 0.00026350461133069827,
+          "outside_1p5_iqr_fraction": 0.017918313570487482
+        },
+        "test": {
+          "n": 3746,
+          "mean": 1.5639626481204563,
+          "std": 0.11286005659372117,
+          "unique_values": 3746,
+          "quantiles": {
+            "0.0": 1.1840304144953178,
+            "0.01": 1.2578161331067361,
+            "0.05": 1.382106842012662,
+            "0.25": 1.4923186378216033,
+            "0.5": 1.5617406134200393,
+            "0.75": 1.635411686502128,
+            "0.95": 1.7488777337029577,
+            "0.99": 1.8338127408560048,
+            "1.0": 2.056756331336733
+          },
+          "iqr": 0.14309304868052464,
+          "fraction_identical_to_mode": 0.00026695141484249865,
+          "outside_1p5_iqr_fraction": 0.0200213561131874
+        }
+      },
+      "test_outside_train_target_range_fraction": 0.0,
+      "groups_with_repeated_target_measurements": 0,
+      "repeated_groups_nonzero_std_fraction": null,
+      "within_group_target_std": {
+        "n": 0
+      },
+      "repeated_group_note": "Variation may reflect distinct composition, simulation condition or source; not necessarily measurement noise."
+    },
+    "Tg_K": {
+      "status": "ok",
+      "n_observed": 7367,
+      "fraction_observed": 0.1591144708423326,
+      "labeled_chemistry_groups": 7367,
+      "source_dataset_counts": {
+        "PolyMetriX": 7367
+      },
+      "per_split": {
+        "train": {
+          "n": 5945,
+          "mean": 417.20861648444065,
+          "std": 112.72862896501503,
+          "unique_values": 1267,
+          "quantiles": {
+            "0.0": 134.15,
+            "0.01": 195.87,
+            "0.05": 236.22,
+            "0.25": 328.15,
+            "0.5": 409.15,
+            "0.75": 508.15,
+            "0.95": 600.15,
+            "0.99": 663.15,
+            "1.0": 768.15
+          },
+          "iqr": 180.0,
+          "fraction_identical_to_mode": 0.0063919259882254,
+          "outside_1p5_iqr_fraction": 0.0
+        },
+        "val": {
+          "n": 689,
+          "mean": 416.9562119013063,
+          "std": 110.39441743798675,
+          "unique_values": 403,
+          "quantiles": {
+            "0.0": 144.15,
+            "0.01": 184.91,
+            "0.05": 233.15,
+            "0.25": 336.15,
+            "0.5": 413.15,
+            "0.75": 502.15,
+            "0.95": 594.15,
+            "0.99": 660.23,
+            "1.0": 733.15
+          },
+          "iqr": 166.0,
+          "fraction_identical_to_mode": 0.008708272859216255,
+          "outside_1p5_iqr_fraction": 0.0
+        },
+        "test": {
+          "n": 733,
+          "mean": 415.98173260572986,
+          "std": 114.78349472850877,
+          "unique_values": 441,
+          "quantiles": {
+            "0.0": 148.15,
+            "0.01": 195.79000000000002,
+            "0.05": 231.65,
+            "0.25": 326.15,
+            "0.5": 413.15,
+            "0.75": 505.15,
+            "0.95": 597.39,
+            "0.99": 665.5499999999997,
+            "1.0": 739.15
+          },
+          "iqr": 179.0,
+          "fraction_identical_to_mode": 0.009549795361527967,
+          "outside_1p5_iqr_fraction": 0.0
+        }
+      },
+      "test_outside_train_target_range_fraction": 0.0,
+      "groups_with_repeated_target_measurements": 0,
+      "repeated_groups_nonzero_std_fraction": null,
+      "within_group_target_std": {
+        "n": 0
+      },
+      "repeated_group_note": "Variation may reflect distinct composition, simulation condition or source; not necessarily measurement noise."
+    }
+  },
+  "multi_target_support": {
+    "properties_per_row": {
+      "1": 7367,
+      "3": 1505,
+      "4": 35725,
+      "5": 1703
+    },
+    "co_observed_counts": {
+      "Cp": {
+        "Cp": 38933,
+        "Cv": 1788,
+        "Rg": 38933,
+        "density": 38933,
+        "refractive_index": 37343,
+        "Tg_K": 0
+      },
+      "Cv": {
+        "Cp": 1788,
+        "Cv": 1788,
+        "Rg": 1788,
+        "density": 1788,
+        "refractive_index": 1703,
+        "Tg_K": 0
+      },
+      "Rg": {
+        "Cp": 38933,
+        "Cv": 1788,
+        "Rg": 38933,
+        "density": 38933,
+        "refractive_index": 37343,
+        "Tg_K": 0
+      },
+      "density": {
+        "Cp": 38933,
+        "Cv": 1788,
+        "Rg": 38933,
+        "density": 38933,
+        "refractive_index": 37343,
+        "Tg_K": 0
+      },
+      "refractive_index": {
+        "Cp": 37343,
+        "Cv": 1703,
+        "Rg": 37343,
+        "density": 37343,
+        "refractive_index": 37343,
+        "Tg_K": 0
+      },
+      "Tg_K": {
+        "Cp": 0,
+        "Cv": 0,
+        "Rg": 0,
+        "density": 0,
+        "refractive_index": 0,
+        "Tg_K": 7367
+      }
+    },
+    "pearson_correlation_pairwise_complete": {
+      "Cp": {
+        "Cp": 1.0,
+        "Cv": 0.9550169637704569,
+        "Rg": -0.38461503562740035,
+        "density": -0.8337127404837181,
+        "refractive_index": -0.21980853257210853,
+        "Tg_K": null
+      },
+      "Cv": {
+        "Cp": 0.9550169637704569,
+        "Cv": 1.0,
+        "Rg": -0.3484228933008482,
+        "density": -0.8331720090536916,
+        "refractive_index": -0.287832717043002,
+        "Tg_K": null
+      },
+      "Rg": {
+        "Cp": -0.38461503562740035,
+        "Cv": -0.3484228933008482,
+        "Rg": 1.0,
+        "density": 0.07032491662899422,
+        "refractive_index": 0.1633248156778307,
+        "Tg_K": null
+      },
+      "density": {
+        "Cp": -0.8337127404837181,
+        "Cv": -0.8331720090536916,
+        "Rg": 0.07032491662899422,
+        "density": 1.0,
+        "refractive_index": 0.11731259625244035,
+        "Tg_K": null
+      },
+      "refractive_index": {
+        "Cp": -0.21980853257210853,
+        "Cv": -0.287832717043002,
+        "Rg": 0.1633248156778307,
+        "density": 0.11731259625244035,
+        "refractive_index": 1.0,
+        "Tg_K": null
+      },
+      "Tg_K": {
+        "Cp": null,
+        "Cv": null,
+        "Rg": null,
+        "density": null,
+        "refractive_index": null,
+        "Tg_K": 1.0
+      }
+    },
+    "important_warning": "Pairwise correlations are not a common-sample multi-task validation; verify provenance and condition confounding."
+  },
+  "stage1_tokenizer_compatibility": {
+    "reference": "1_2_transformer.py::record_tokens; max_monomers=4",
+    "invalid_round_trip_example": [],
+    "max_length_coverage": {
+      "val": {
+        "n": 4630,
+        "median": 62.0,
+        "p95": 209.0,
+        "p99": 233.0,
+        "max": 268,
+        "fraction_truncated_at_160": 0.2788336933045356,
+        "fraction_truncated_at_256": 0.0010799136069114472,
+        "fraction_truncated_at_384": 0.0
+      },
+      "train": {
+        "n": 37040,
+        "median": 64.0,
+        "p95": 210.0,
+        "p99": 234.0,
+        "max": 319,
+        "fraction_truncated_at_160": 0.28563714902807774,
+        "fraction_truncated_at_256": 0.0014308855291576673,
+        "fraction_truncated_at_384": 0.0
+      },
+      "test": {
+        "n": 4630,
+        "median": 63.0,
+        "p95": 209.0,
+        "p99": 232.71000000000004,
+        "max": 261,
+        "fraction_truncated_at_160": 0.2842332613390929,
+        "fraction_truncated_at_256": 0.0008639308855291577,
+        "fraction_truncated_at_384": 0.0
+      }
+    },
+    "unseen_token_rate": {
+      "val": {
+        "rate": 4.395082781384188e-06,
+        "unknown_token_types": [
+          "[K]",
+          "[SiH2]"
+        ]
+      },
+      "train": {
+        "rate": 0.0,
+        "unknown_token_types": []
+      },
+      "test": {
+        "rate": 0.0,
+        "unknown_token_types": []
+      }
+    }
+  },
+  "fingerprint_diversity_and_novelty": {
+    "status": "ok",
+    "fingerprint": "Morgan radius 2, 1024 bits; chemistry-group OR-union",
+    "note": "Sample-based diagnostics, NOT a formal scaffold split or exact chemical distance.",
+    "monomer_diversity": {
+      "sampled_monomers": 3000,
+      "invalid_in_sample": 0,
+      "sampled_pairwise_tanimoto": {
+        "n": 29984,
+        "mean": 0.12484069340949774,
+        "std": 0.05550162665225193,
+        "unique_values": 3219,
+        "quantiles": {
+          "0.0": 0.006756756756756757,
+          "0.01": 0.025917415917415913,
+          "0.05": 0.04838709677419355,
+          "0.25": 0.08571428571428572,
+          "0.5": 0.11602209944751381,
+          "0.75": 0.16,
+          "0.95": 0.21782178217821782,
+          "0.99": 0.2702702702702703,
+          "1.0": 0.59375
+        },
+        "iqr": 0.07428571428571429,
+        "fraction_identical_to_mode": 0.008771344717182498,
+        "outside_1p5_iqr_fraction": 0.00963847385272145
+      }
+    },
+    "holdout_to_train": {
+      "val": {
+        "n_holdout_groups_sampled": 200,
+        "n_training_groups_sampled": 800,
+        "nearest_train_tanimoto": {
+          "n": 200,
+          "mean": 0.40080864488293627,
+          "std": 0.1387997185341345,
+          "unique_values": 184,
+          "quantiles": {
+            "0.0": 0.21153846153846154,
+            "0.01": 0.223475935828877,
+            "0.05": 0.25923161967938085,
+            "0.25": 0.28902307137707284,
+            "0.5": 0.35370370370370374,
+            "0.75": 0.4936440677966102,
+            "0.95": 0.651710526315789,
+            "0.99": 0.8077635327635327,
+            "1.0": 0.8846153846153846
+          },
+          "iqr": 0.20462099641953735,
+          "fraction_identical_to_mode": 0.03,
+          "outside_1p5_iqr_fraction": 0.015
+        },
+        "fraction_nearest_above_0p8": 0.015,
+        "fraction_nearest_above_0p6": 0.095
+      },
+      "test": {
+        "n_holdout_groups_sampled": 200,
+        "n_training_groups_sampled": 800,
+        "nearest_train_tanimoto": {
+          "n": 200,
+          "mean": 0.3947794752989563,
+          "std": 0.12735079678311434,
+          "unique_values": 178,
+          "quantiles": {
+            "0.0": 0.2,
+            "0.01": 0.238,
+            "0.05": 0.25591865975972666,
+            "0.25": 0.28339254952627047,
+            "0.5": 0.360303805316593,
+            "0.75": 0.48525798525798525,
+            "0.95": 0.6287218045112781,
+            "0.99": 0.7039393939393938,
+            "1.0": 0.7333333333333333
+          },
+          "iqr": 0.20186543573171478,
+          "fraction_identical_to_mode": 0.015,
+          "outside_1p5_iqr_fraction": 0.0
+        },
+        "fraction_nearest_above_0p8": 0.0,
+        "fraction_nearest_above_0p6": 0.095
+      }
+    },
+    "invalid_smiles_examples": []
+  },
+  "bcp_domain_comparison": {
+    "status": "ok",
+    "path": "D:\\TJU\\Automatic experiment\\meso_encoder\\BCPs.xlsx",
+    "sha256": "5e6cf0d77a7d42a0d8a846850589bd5f7546c25790909c8b4f6947c700a10b38",
+    "n_rows": 5386,
+    "n_labeled_bigsmiles": 5386,
+    "unique_bigsmiles_strings": 81,
+    "fraction_bigsmiles_tokens_not_seen_in_sampled_stage1_monomers": 0.2890148212728858,
+    "unseen_lexical_tokens_top_20": {
+      "[$]": 553,
+      "{": 161,
+      "}": 160,
+      "[": 93,
+      "]": 93,
+      ",": 83,
+      "[>]": 80,
+      "[<]": 80,
+      "[H]": 16,
+      "[#A]": 2,
+      "[N]": 1,
+      ".": 1,
+      "A": 1,
+      "[C@@H]": 1,
+      "[C@H]": 1
+    },
+    "important_limitation": "Lexical shift is only an approximate domain signal; use exact Stage 1 tokenizer and a validated BigSMILES block parser before transfer conclusions."
+  },
+  "interpretation_flags": [
+    "One or more targets have <10% label coverage",
+    "Train/test share constituent monomers despite group-disjoint split; inspect near-neighbor leakage",
+    "The six target types have unequal coverage and originate from possibly different simulation/experimental sources.",
+    "Group isolation does not imply scaffold/monomer isolation; validate chemical-neighbor novelty.",
+    "This data-only audit CANNOT prove the pretrained encoder learned transferable chemistry: next test pretrained vs random weights using frozen embeddings and chemically disjoint splits.",
+    "Density, Rg, Cp, Cv may depend on simulation temperature, molecular weight or morphology not represented in the master CSV; verify source provenance."
+  ],
+  "outputs": {
+    "json": "0_3_dataset_audit.json",
+    "png": "0_3_dataset_audit.png"
+  }
+}
